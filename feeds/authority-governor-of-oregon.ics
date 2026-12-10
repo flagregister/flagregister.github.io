@@ -4,22 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Governor of Oregon Half-Staff Events
-BEGIN:VEVENT
-UID:or-2026-silver-rail-shooting@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:Half-staff: Victims and survivors of the Silver Rail Elementary School shooting — October 15\, 2026
-DESCRIPTION:Governor of Oregon — OR. Window: 2026-10-16 to 2026-10-16. Source (official press release): https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-the-victims-and-survivors-of-the-silver-rail-elementary-school-shooting
-URL:https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-the-victims-and-survivors-of-the-silver-rail-elementary-school-shooting
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-david-taylor-u-s-fish-and-wildlife-service-officer-and-volunteer-firefighter-who-died-august-29-2026-aiding-railroad-sou@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:Half-staff: David Taylor — U.S. Fish and Wildlife Service officer and volunteer firefighter who died August 29\, 2026 aiding Railroad South Fire evacuation efforts
-DESCRIPTION:Governor of Oregon — OR. Window: 2026-10-17 to 2026-10-17. Source (official press release): https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-david-taylor
-URL:https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-david-taylor
-END:VEVENT
 END:VCALENDAR

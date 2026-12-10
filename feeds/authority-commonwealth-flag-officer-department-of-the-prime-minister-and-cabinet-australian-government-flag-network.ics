@@ -5,26 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) Half-Staff Events
 BEGIN:VEVENT
-UID:intl-the-honourable-neil-andrew-ao-former-speaker-of-the-house-of-representatives-state-memorial-service-2026-10-20@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:Half-staff: Neil Andrew — former Speaker of the House of Representatives\, State Memorial Service
-DESCRIPTION:Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Window: 2026-10-20 to 2026-10-20. Source (official flag network announcement): https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-10-20
-URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-10-20
-END:VEVENT
-BEGIN:VEVENT
-UID:intl-dr-tim-read-former-victorian-greens-mp-for-brunswick-state-memorial-service-2026-10-28@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Half-staff: Tim Read — former Victorian Greens MP for Brunswick\, State Memorial Service
-DESCRIPTION:Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Window: 2026-10-28 to 2026-10-28. Source (official flag network announcement): https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-10-26
-URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-10-26
-END:VEVENT
-BEGIN:VEVENT
 UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Half-staff: Remembrance Day — commemoration of Australians who died or suffered in wars\, conflicts and peace operations
@@ -33,7 +15,7 @@ URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/austr
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-mrs-patricia-pat-miller-ao-central-australian-leader-and-former-deputy-of-the-administrator-of-the-nt-state-funeral-2026@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Half-staff: Patricia 'Pat' Miller — Central Australian leader and former Deputy of the Administrator of the NT\, State Funeral
@@ -42,7 +24,7 @@ URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/austr
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-the-honourable-dr-sharman-stone-am-former-federal-member-for-murray-1996-2016-and-former-minister-for-workforce-particip@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Half-staff: Sharman Stone — former federal Member for Murray (1996–2016) and former Minister for Workforce Participation\; State Memorial Service Dec. 10\, 2026\, Shepparton\, Victoria
@@ -51,7 +33,7 @@ URL:http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Half-staff: Bondi Beach Attack – Commemoration — victims of the antisemitic terrorist attack at Bondi Beach\, one year on

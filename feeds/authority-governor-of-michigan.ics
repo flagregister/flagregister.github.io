@@ -5,26 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Governor of Michigan Half-Staff Events
 BEGIN:VEVENT
-UID:watch-former-state-senator-john-pappageorge-governor-2026-10-13@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:Half-staff: John Pappageorge — Former State Senator
-DESCRIPTION:Governor of Michigan — MI. Window: 2026-10-13 to 2026-10-13. Source (news (aggregator republishing official release)): https://www.metrodetroittoday.com/news/government-and-politics?start=10
-URL:https://www.metrodetroittoday.com/news/government-and-politics?start=10
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-former-state-representative-and-livonia-mayor-jack-kirksey-governor-2026-11-05@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Half-staff: Jack Kirksey — Former State Representative and Livonia Mayor
-DESCRIPTION:Governor of Michigan — MI. Window: 2026-11-05 to 2026-11-05. Source (official press release): https://www.michigan.gov/whitmer/news/press-releases/2026/11/04/whitmer-lowers-flags-to-honor-former-state-representative-and-livonia-mayor-jack-kirksey
-URL:https://www.michigan.gov/whitmer/news/press-releases/2026/11/04/whitmer-lowers-flags-to-honor-former-state-representative-and-livonia-mayor-jack-kirksey
-END:VEVENT
-BEGIN:VEVENT
 UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Half-staff: John Reilly — Former State Representative
@@ -33,7 +15,7 @@ URL:https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Half-staff: David Hollister — Former State Representative and Lansing Mayor
@@ -42,7 +24,7 @@ URL:https://politicalemails.org/messages/2522716
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Half-staff: Glenn Anderson — former state Senator and Wayne County Commissioner

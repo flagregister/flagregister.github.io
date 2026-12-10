@@ -4,13 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Austria Half-Staff Events
-BEGIN:VEVENT
-UID:intl-norbert-nemeth-fp-national-council-member-deputy-parliamentary-group-leader-and-long-time-group-director-died-unexpected@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:Half-staff: Norbert Nemeth — FPÖ National Council member\, deputy parliamentary-group leader and long-time group director\, died unexpectedly aged 57
-DESCRIPTION:Parliament of Austria — Austria. Window: 2026-11-04 to 2026-11-04. Source (official announcement): https://www.parlament.gv.at/aktuelles/news/FPOe-Abgeordneter-Norbert-Nemeth-unerwartet-verstorben
-URL:https://www.parlament.gv.at/aktuelles/news/FPOe-Abgeordneter-Norbert-Nemeth-unerwartet-verstorben
-END:VEVENT
 END:VCALENDAR

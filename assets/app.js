@@ -366,8 +366,33 @@
     }).sort(function (a, b) { return (b.count - a.count) || (a.country < b.country ? -1 : 1); });
   }
 
-  function usRollupHTML(r) {
-    return '<details class="rollup"><summary>' +
+  /* Single-authority auto-expand (Bill, 2026-12-10): when the active
+     filters resolve the Past Year rows to exactly ONE authority —
+     whether it was picked in the Authority dropdown or the filtered
+     results simply contain no other authority — that authority's
+     drill-down starts expanded, so its events are visible without a
+     click. The `open` attribute is only the initial state set at
+     render time; the user can still collapse or expand any row by
+     hand, and the next render follows the then-current filter state. */
+  function singleUSAuthority(rows) {
+    var seen = {};
+    (rows || []).forEach(function (r) { if (r.authority) seen[r.authority] = 1; });
+    var names = Object.keys(seen);
+    return names.length === 1 ? names[0] : null;
+  }
+  function singleIntlAuthority(countries) {
+    var seen = {};
+    (countries || []).forEach(function (c) {
+      c.levels.forEach(function (l) {
+        l.authorities.forEach(function (a) { if (a.authority) seen[a.authority] = 1; });
+      });
+    });
+    var names = Object.keys(seen);
+    return names.length === 1 ? names[0] : null;
+  }
+
+  function usRollupHTML(r, openAuth) {
+    return '<details class="rollup"' + (openAuth && r.authority === openAuth ? " open" : "") + '><summary>' +
       '<span class="r-name">' + esc(r.authority) + "</span>" +
       (r.authorityName ? '<span class="r-sub">' + esc(r.authorityName) + "</span>" : "") +
       '<span class="r-sub">' + esc(r.place) + "</span>" +
@@ -375,10 +400,10 @@
       "</summary>" + '<div class="drill">' + drillEvents(r.events) + "</div></details>";
   }
 
-  function intlRollupHTML(c) {
+  function intlRollupHTML(c, openAuth) {
     var levels = c.levels.map(function (l) {
       var auths = l.authorities.map(function (a) {
-        return '<details class="rollup"><summary>' +
+        return '<details class="rollup"' + (openAuth && a.authority === openAuth ? " open" : "") + '><summary>' +
           '<span class="r-name">' + esc(a.authority) + "</span>" +
           (a.authorityName ? '<span class="r-sub">' + esc(a.authorityName) + "</span>" : "") +
           '<span class="r-nums">' + a.records + (a.records === 1 ? " event" : " events") + " · " + a.days + " days at half-staff</span>" +
@@ -419,10 +444,12 @@
     /* An empty filtered result shows a note instead of the unfiltered
        rollups. */
     if (py.us) {
-      usEl.innerHTML = py.us.length ? py.us.map(usRollupHTML).join("") : (py.usFiltered ? NO_MATCH_NOTE : "");
+      var usOpen = singleUSAuthority(py.us);
+      usEl.innerHTML = py.us.length ? py.us.map(function (r) { return usRollupHTML(r, usOpen); }).join("") : (py.usFiltered ? NO_MATCH_NOTE : "");
     }
     if (py.intl) {
-      intlEl.innerHTML = py.intl.length ? py.intl.map(intlRollupHTML).join("") : (py.intlFiltered ? NO_MATCH_NOTE : "");
+      var intlOpen = singleIntlAuthority(py.intl);
+      intlEl.innerHTML = py.intl.length ? py.intl.map(function (c) { return intlRollupHTML(c, intlOpen); }).join("") : (py.intlFiltered ? NO_MATCH_NOTE : "");
     }
   }
 

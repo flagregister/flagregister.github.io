@@ -4,13 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Governor of Arkansas Half-Staff Events
-BEGIN:VEVENT
-UID:watch-corporal-delmore-w-erwin-governor-2026-10-19@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:Half-staff: Delmore W. Erwin — Corporal
-DESCRIPTION:Governor of Arkansas — AR. Window: 2026-10-19 to 2026-10-19. Source (official proclamation reproduction): https://flagsexpress.com/blog/flags-half-staff/arkansas/october-19th-2026/Delmor-Erwin
-URL:https://flagsexpress.com/blog/flags-half-staff/arkansas/october-19th-2026/Delmor-Erwin
-END:VEVENT
 END:VCALENDAR

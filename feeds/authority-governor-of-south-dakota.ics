@@ -4,22 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Governor of South Dakota Half-Staff Events
-BEGIN:VEVENT
-UID:watch-former-state-legislator-elmer-bietz-governor-2026-10-13@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:Half-staff: Elmer Bietz — Former State Legislator
-DESCRIPTION:Governor of South Dakota — SD. Window: 2026-10-13 to 2026-10-13. Source (official press release): https://governor.sd.gov/news/press-releases.aspx
-URL:https://governor.sd.gov/news/press-releases.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-minnehaha-county-sheriff-s-deputy-katherine-ann-frank-governor-2026-10-18@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261018
-DTEND;VALUE=DATE:20261020
-SUMMARY:Half-staff: Katherine Ann Frank — Deputy\, Minnehaha County Sheriff's Office
-DESCRIPTION:Governor of South Dakota — SD. Window: 2026-10-18 to 2026-10-19. Source (official press release): https://news.sd.gov/news?id=news_kb_article_view&sys_id=060dd0bf97b34b107fc1b480f053affe
-URL:https://news.sd.gov/news?id=news_kb_article_view&sys_id=060dd0bf97b34b107fc1b480f053affe
-END:VEVENT
 END:VCALENDAR

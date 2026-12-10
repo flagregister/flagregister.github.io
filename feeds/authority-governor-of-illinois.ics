@@ -5,17 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Governor of Illinois Half-Staff Events
 BEGIN:VEVENT
-UID:il-2026-greg-witt@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261031
-SUMMARY:Half-staff: Greg Witt — Rutland-Dundee Fire Protection District Firefighter\; died in the line of duty October 25\, 2026
-DESCRIPTION:Governor of Illinois — IL. Window: 2026-10-29 to 2026-10-30. Source (official notice republished verbatim (news)): https://thelansingjournal.org/2026/10/28/honoring-illinois-fallen-greg-witt-rutland-dundee-fire-protection-district-firefighter/
-URL:https://thelansingjournal.org/2026/10/28/honoring-illinois-fallen-greg-witt-rutland-dundee-fire-protection-district-firefighter/
-END:VEVENT
-BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

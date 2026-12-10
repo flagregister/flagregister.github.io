@@ -5,17 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Bavarian State Government (Land government of Bavaria) Half-Staff Events
 BEGIN:VEVENT
-UID:intl-hubert-aiwanger-bavarian-minister-of-economic-affairs-and-deputy-minister-president-free-voters-leader-died-unexpectedly@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Half-staff: Hubert Aiwanger — Bavarian Minister of Economic Affairs and Deputy Minister-President\, Free Voters leader\, died unexpectedly 4 November 2026
-DESCRIPTION:Bavarian State Government (Land government of Bavaria) — Germany. Window: 2026-11-05 to 2026-11-05. Source (official announcement (municipality of Heinersreuth\, reporting the State Chancellery order)): https://www.heinersreuth.de/news/1/1306705/nachrichten/trauer-beflaggung-am-rathaus.html
-URL:https://www.heinersreuth.de/news/1/1306705/nachrichten/trauer-beflaggung-am-rathaus.html
-END:VEVENT
-BEGIN:VEVENT
 UID:intl-hubert-aiwanger-funeral-ceremonies-trauerfeierlichkeiten-in-munich-for-the-late-bavarian-deputy-minister-president-2026-@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Half-staff: Hubert Aiwanger — funeral ceremonies (Trauerfeierlichkeiten) in Munich for the late Bavarian Deputy Minister-President

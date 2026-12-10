@@ -4,13 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Ireland Half-Staff Events
-BEGIN:VEVENT
-UID:intl-gerard-gerry-collins-former-td-and-mep-twice-minister-for-foreign-affairs-of-ireland-2026-11-05@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Half-staff: Gerard (Gerry) Collins — former TD and MEP\, twice Minister for Foreign Affairs of Ireland
-DESCRIPTION:Department of Foreign Affairs and Trade (Ireland) — Ireland. Window: 2026-11-05 to 2026-11-05. Source (official announcement (gov.ie press release)): https://www.gov.ie/en/department-of-foreign-affairs/press-releases/statement-by-minister-mcentee-on-the-passing-of-former-minister-for-foreign-affairs-gerard-collins/
-URL:https://www.gov.ie/en/department-of-foreign-affairs/press-releases/statement-by-minister-mcentee-on-the-passing-of-former-minister-for-foreign-affairs-gerard-collins/
-END:VEVENT
 END:VCALENDAR

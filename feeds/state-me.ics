@@ -5,17 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — ME Half-Staff Events (including national)
 BEGIN:VEVENT
-UID:watch-victims-and-survivors-of-the-lewiston-tragedy-three-year-anniversary-of-the-october-25-2023-mass-shootings-18-killed-gov@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:Half-staff: Victims and survivors of the Lewiston tragedy — three-year anniversary of the October 25\, 2023 mass shootings (18 killed)
-DESCRIPTION:Governor of Maine — ME. Window: 2026-10-25 to 2026-10-25. Source (official press release (governor's newsroom)): https://www.maine.gov/governor/mills/newsroom
-URL:https://www.maine.gov/governor/mills/newsroom
-END:VEVENT
-BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
@@ -24,7 +15,7 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbo
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Half-staff: Shawn Corbeil — Biddeford Public Works Department member

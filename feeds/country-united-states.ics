@@ -5,260 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — United States Half-Staff Events
 BEGIN:VEVENT
-UID:watch-yutan-volunteer-firefighter-emt-wendell-d-pascarelli-governor-2026-09-21@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20260921
-DTEND;VALUE=DATE:20261013
-SUMMARY:Half-staff: Wendell D. Pascarelli — Yutan Volunteer Firefighter/EMT
-DESCRIPTION:Governor of Nebraska — NE. Window: 2026-09-21 to 2026-10-12. Source (official press release): https://governor.nebraska.gov/gov-pillen-orders-flags-flown-half-staff-honor-yutan-firefighter
-URL:https://governor.nebraska.gov/gov-pillen-orders-flags-flown-half-staff-honor-yutan-firefighter
-END:VEVENT
-BEGIN:VEVENT
-UID:wi-2026-eo290-firefighters-memorial-day@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-SUMMARY:Half-staff: Wisconsin Firefighters Memorial Day — during Fire Prevention Week\, per Wis. Stat. 995.225(1)
-DESCRIPTION:Governor of Wisconsin — WI. Window: 2026-10-10 to 2026-10-10. Source (official press release (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/WIGOV/bulletins/4152267
-URL:https://content.govdelivery.com/accounts/WIGOV/bulletins/4152267
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-former-state-senator-john-pappageorge-governor-2026-10-13@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:Half-staff: John Pappageorge — Former State Senator
-DESCRIPTION:Governor of Michigan — MI. Window: 2026-10-13 to 2026-10-13. Source (news (aggregator republishing official release)): https://www.metrodetroittoday.com/news/government-and-politics?start=10
-URL:https://www.metrodetroittoday.com/news/government-and-politics?start=10
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-state-senator-sandra-bolden-cunningham-executive-order-no-27-governor-2026-10-13@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:Half-staff: Sandra Bolden Cunningham — State Senator\; Executive Order No. 27
-DESCRIPTION:Governor of New Jersey — NJ. Window: 2026-10-13 to 2026-10-13. Source (official flag status page): https://www.nj.gov/state/dos-flag-status.shtml
-URL:https://www.nj.gov/state/dos-flag-status.shtml
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-former-state-legislator-elmer-bietz-governor-2026-10-13@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:Half-staff: Elmer Bietz — Former State Legislator
-DESCRIPTION:Governor of South Dakota — SD. Window: 2026-10-13 to 2026-10-13. Source (official press release): https://governor.sd.gov/news/press-releases.aspx
-URL:https://governor.sd.gov/news/press-releases.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-council-bluffs-firefighter-paramedic-charles-chuck-jones-governor-2026-10-14@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261016
-SUMMARY:Half-staff: Charles "Chuck" Jones — Council Bluffs Firefighter/Paramedic
-DESCRIPTION:Governor of Iowa — IA. Window: 2026-10-14 to 2026-10-15. Source (official press release): https://governor.iowa.gov/press-release/2026-10-12/gov-reynolds-orders-flags-half-staff-honor-and-remembrance-council-bluffs-firefighter-and-paramedic
-URL:https://governor.iowa.gov/press-release/2026-10-12/gov-reynolds-orders-flags-half-staff-honor-and-remembrance-council-bluffs-firefighter-and-paramedic
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-technician-fourth-grade-william-pershing-billy-butler-governor-2026-10-16@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:Half-staff: Fourth Grade William Pershing "Billy" Butler — Technician
-DESCRIPTION:Governor of Louisiana — LA. Window: 2026-10-16 to 2026-10-16. Source (executive order (official PDF)): https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-100.pdf
-URL:https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-100.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:or-2026-silver-rail-shooting@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:Half-staff: Victims and survivors of the Silver Rail Elementary School shooting — October 15\, 2026
-DESCRIPTION:Governor of Oregon — OR. Window: 2026-10-16 to 2026-10-16. Source (official press release): https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-the-victims-and-survivors-of-the-silver-rail-elementary-school-shooting
-URL:https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-the-victims-and-survivors-of-the-silver-rail-elementary-school-shooting
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-david-taylor-u-s-fish-and-wildlife-service-officer-and-volunteer-firefighter-who-died-august-29-2026-aiding-railroad-sou@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:Half-staff: David Taylor — U.S. Fish and Wildlife Service officer and volunteer firefighter who died August 29\, 2026 aiding Railroad South Fire evacuation efforts
-DESCRIPTION:Governor of Oregon — OR. Window: 2026-10-17 to 2026-10-17. Source (official press release): https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-david-taylor
-URL:https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-david-taylor
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-minnehaha-county-sheriff-s-deputy-katherine-ann-frank-governor-2026-10-18@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261018
-DTEND;VALUE=DATE:20261020
-SUMMARY:Half-staff: Katherine Ann Frank — Deputy\, Minnehaha County Sheriff's Office
-DESCRIPTION:Governor of South Dakota — SD. Window: 2026-10-18 to 2026-10-19. Source (official press release): https://news.sd.gov/news?id=news_kb_article_view&sys_id=060dd0bf97b34b107fc1b480f053affe
-URL:https://news.sd.gov/news?id=news_kb_article_view&sys_id=060dd0bf97b34b107fc1b480f053affe
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-corporal-delmore-w-erwin-governor-2026-10-19@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:Half-staff: Delmore W. Erwin — Corporal
-DESCRIPTION:Governor of Arkansas — AR. Window: 2026-10-19 to 2026-10-19. Source (official proclamation reproduction): https://flagsexpress.com/blog/flags-half-staff/arkansas/october-19th-2026/Delmor-Erwin
-URL:https://flagsexpress.com/blog/flags-half-staff/arkansas/october-19th-2026/Delmor-Erwin
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-u-s-army-specialist-jonn-edmunds-governor-2026-10-19@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:Half-staff: Jonn Edmunds — U.S. Army Specialist
-DESCRIPTION:Governor of Wyoming — WY. Window: 2026-10-19 to 2026-10-19. Source (official press release (archive of governor's office emails)): https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
-URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-van-zandt-county-deputy-sheriff-adam-sherifi-governor-2026-10-21@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261029
-SUMMARY:Half-staff: Adam Sherifi — Van Zandt County Deputy Sheriff
-DESCRIPTION:Governor of Texas — TX. Window: 2026-10-21 to 2026-10-28. Source (executive order (official PDF)): https://newtools.cira.state.tx.us/upload/page/2685/2026/LETTER%20ORDER%20Van%20Zandt%20Deputy%20Sherifi%20IMAGE%2010-21-2026.pdf
-URL:https://newtools.cira.state.tx.us/upload/page/2685/2026/LETTER%20ORDER%20Van%20Zandt%20Deputy%20Sherifi%20IMAGE%2010-21-2026.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-u-s-army-major-bianca-c-wilkerson-governor-2026-10-22@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:Half-staff: Bianca C. Wilkerson — U.S. Army Major
-DESCRIPTION:Governor of Virginia — VA. Window: 2026-10-22 to 2026-10-22. Source (official press release): https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1127552-en.html
-URL:https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1127552-en.html
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-senator-jon-kyl-governor-2026-10-24@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:Half-staff: Jon Kyl — Senator
-DESCRIPTION:Governor of Arizona — AZ. Window: 2026-10-24 to 2026-10-24. Source (official archive): https://az.gov/government/half-staff/archive
-URL:https://az.gov/government/half-staff/archive
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-former-state-representative-larry-paul-hibbard-governor-2026-10-24@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:Half-staff: Larry Paul Hibbard — Former State Representative
-DESCRIPTION:Governor of Kansas — KS. Window: 2026-10-24 to 2026-10-24. Source (news): https://hayspost.com/posts/595268c5-3a2f-40a7-9fd5-1a490b50c389
-URL:https://hayspost.com/posts/595268c5-3a2f-40a7-9fd5-1a490b50c389
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-victims-and-survivors-of-the-lewiston-tragedy-three-year-anniversary-of-the-october-25-2023-mass-shootings-18-killed-gov@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:Half-staff: Victims and survivors of the Lewiston tragedy — three-year anniversary of the October 25\, 2023 mass shootings (18 killed)
-DESCRIPTION:Governor of Maine — ME. Window: 2026-10-25 to 2026-10-25. Source (official press release (governor's newsroom)): https://www.maine.gov/governor/mills/newsroom
-URL:https://www.maine.gov/governor/mills/newsroom
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-cherokee-indian-police-detective-jeff-smith-governor-2026-10-25@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:Half-staff: Jeff Smith — Cherokee Indian Police Detective
-DESCRIPTION:Governor of North Carolina — NC. Window: 2026-10-25 to 2026-10-25. Source (official press release): https://www.doa.nc.gov/news/press-releases/2026/10/24/lowering-us-and-nc-flags-half-staff-honor-cherokee-detective-jeff-smith
-URL:https://www.doa.nc.gov/news/press-releases/2026/10/24/lowering-us-and-nc-flags-half-staff-honor-cherokee-detective-jeff-smith
-END:VEVENT
-BEGIN:VEVENT
-UID:la-2026-kaitlyn-gallagher@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:Half-staff: Kaitlyn “KK” Michelle Gallagher — U.S. Forest Service wildland firefighter who died in the line of duty responding to the Broken Creek Fire
-DESCRIPTION:Governor of Louisiana — LA. Window: 2026-10-27 to 2026-10-27. Source (official executive order (PDF)): https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-105.pdf
-URL:https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-105.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-dolores-huerta-labor-and-civil-rights-leader-following-her-death-governor-2026-10-28@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261103
-SUMMARY:Half-staff: Dolores Huerta — labor and civil rights leader\, following her death
-DESCRIPTION:Governor of California — CA. Window: 2026-10-28 to 2026-11-02 (end date unconfirmed). Source (official press release): https://www.gov.ca.gov/2026/10/28/governor-first-partner-issue-statement-on-the-passing-of-dolores-huerta-state-to-lower-flags-in-her-honor/
-URL:https://www.gov.ca.gov/2026/10/28/governor-first-partner-issue-statement-on-the-passing-of-dolores-huerta-state-to-lower-flags-in-her-honor/
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-former-state-senator-janet-d-howell-governor-2026-10-28@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Half-staff: Janet D. Howell — Former State Senator
-DESCRIPTION:Governor of Virginia — VA. Window: 2026-10-28 to 2026-10-28. Source (official press release): https://www.lovettsvilleva.gov/customer-service/page/governors-flag-order-memory-and-respect-state-senator-janet-d-howell
-URL:https://www.lovettsvilleva.gov/customer-service/page/governors-flag-order-memory-and-respect-state-senator-janet-d-howell
-END:VEVENT
-BEGIN:VEVENT
-UID:il-2026-greg-witt@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261031
-SUMMARY:Half-staff: Greg Witt — Rutland-Dundee Fire Protection District Firefighter\; died in the line of duty October 25\, 2026
-DESCRIPTION:Governor of Illinois — IL. Window: 2026-10-29 to 2026-10-30. Source (official notice republished verbatim (news)): https://thelansingjournal.org/2026/10/28/honoring-illinois-fallen-greg-witt-rutland-dundee-fire-protection-district-firefighter/
-URL:https://thelansingjournal.org/2026/10/28/honoring-illinois-fallen-greg-witt-rutland-dundee-fire-protection-district-firefighter/
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-sterling-police-corporal-kelton-reese-governor-2026-10-30@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261103
-SUMMARY:Half-staff: Kelton Reese — Sterling Police Corporal
-DESCRIPTION:Governor of Oklahoma — OK. Window: 2026-10-30 to 2026-11-02. Source (official press release): https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-orders-flags-lowered-to-honor-sterling-police-cor.html
-URL:https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-orders-flags-lowered-to-honor-sterling-police-cor.html
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-logan-county-sheriff-s-deputy-caden-r-mullins-governor-2026-10-30@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261101
-SUMMARY:Half-staff: Caden R. Mullins — Deputy\, Logan County Sheriff's Office
-DESCRIPTION:Governor of West Virginia — WV. Window: 2026-10-30 to 2026-10-31. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-honor-fallen-logan-county-deputy-caden-mullins
-URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-honor-fallen-logan-county-deputy-caden-mullins
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-dale-duward-brown-governor-2026-10-31@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Half-staff: Dale Duward Brown
-DESCRIPTION:Governor of Louisiana — LA. Window: 2026-10-31 to 2026-10-31. Source (executive order (official PDF)): https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-106.pdf
-URL:https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-106.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-former-state-representative-marilyn-slaby-governor-2026-10-31@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Half-staff: Marilyn Slaby — Former State Representative
-DESCRIPTION:Governor of Ohio — OH. Window: 2026-10-31 to 2026-10-31. Source (executive order (official PDF)): https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/10/28/file_attachments/3835057/Flag%20Lowering%20%E2%80%93%20State%20Representative%20Marilyn%20Slaby.pdf
-URL:https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/10/28/file_attachments/3835057/Flag%20Lowering%20%E2%80%93%20State%20Representative%20Marilyn%20Slaby.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-state-representative-dan-goddard-governor-2026-11-02@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261108
-SUMMARY:Half-staff: Dan Goddard — State Representative
-DESCRIPTION:Governor of Kansas — KS. Window: 2026-11-02 to 2026-11-07. Source (official press release): https://content.govdelivery.com/accounts/KSOG/bulletins/4316468
-URL:https://content.govdelivery.com/accounts/KSOG/bulletins/4316468
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-dolores-huerta-governor-2026-11-02@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:Half-staff: Dolores Huerta
-DESCRIPTION:Governor of Kansas — KS. Window: 2026-11-02 to 2026-11-02. Source (official press release): https://content.govdelivery.com/accounts/KSOG/bulletins/4311f2b
-URL:https://content.govdelivery.com/accounts/KSOG/bulletins/4311f2b
-END:VEVENT
-BEGIN:VEVENT
 UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261117
 SUMMARY:Half-staff: Joseph Wyatt Gates — Raft River Firefighter\; died in the line of duty in Cassia County
@@ -266,26 +14,8 @@ DESCRIPTION:Governor of Idaho — ID. Window: 2026-11-05 to 2026-11-16. Source (
 URL:https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-state-representative-and-livonia-mayor-jack-kirksey-governor-2026-11-05@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Half-staff: Jack Kirksey — Former State Representative and Livonia Mayor
-DESCRIPTION:Governor of Michigan — MI. Window: 2026-11-05 to 2026-11-05. Source (official press release): https://www.michigan.gov/whitmer/news/press-releases/2026/11/04/whitmer-lowers-flags-to-honor-former-state-representative-and-livonia-mayor-jack-kirksey
-URL:https://www.michigan.gov/whitmer/news/press-releases/2026/11/04/whitmer-lowers-flags-to-honor-former-state-representative-and-livonia-mayor-jack-kirksey
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-alexander-m-sanders-jr-former-chief-judge-sc-court-of-appeals-governor-2026-11-05@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Half-staff: Alexander M. Sanders\, Jr. — former Chief Judge\, SC Court of Appeals
-DESCRIPTION:Governor of South Carolina — SC. Window: 2026-11-05 to 2026-11-05. Source (official press release): https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-11-04%20FINAL%20Executive%20Order%20No.%202026-25%20Lowering%20Flags%20for%20Alex%20Sanders.pdf
-URL:https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-11-04%20FINAL%20Executive%20Order%20No.%202026-25%20Lowering%20Flags%20for%20Alex%20Sanders.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261113
 SUMMARY:Half-staff: Thomas Denton — LAPD Officer\; died November 5\, 2026\, in an on-duty training exercise
@@ -293,17 +23,8 @@ DESCRIPTION:Governor of California — CA. Window: 2026-11-06 to open-ended (no 
 URL:https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-whitman-county-sheriff-brett-myers-died-october-27-2026-governor-2026-11-06@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:Half-staff: Brett Myers — Whitman County Sheriff\; died October 27\, 2026
-DESCRIPTION:Governor of Washington — WA. Window: 2026-11-06 to 2026-11-06. Source (news): https://news.wsu.edu/news/2026/11/04/flags-being-lowered-nov-6-in-honor-of-whitman-co-sheriff-brett-myers/
-URL:https://news.wsu.edu/news/2026/11/04/flags-being-lowered-nov-6-in-honor-of-whitman-co-sheriff-brett-myers/
-END:VEVENT
-BEGIN:VEVENT
 UID:wv-2026-rockefeller-statewide@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261114
 SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator
@@ -311,35 +32,8 @@ DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-06 to 2026-11-13. 
 URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-u-s-navy-fireman-first-class-robert-shove-governor-2026-11-07@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261108
-SUMMARY:Half-staff: Robert Shove — U.S. Navy Fireman First Class
-DESCRIPTION:Governor of Iowa — IA. Window: 2026-11-07 to 2026-11-07. Source (official press release): https://governor.iowa.gov/press-release/2026-11-05/gov-reynolds-orders-flags-half-staff-saturday-honor-fallen-world-war-ii-sailor
-URL:https://governor.iowa.gov/press-release/2026-11-05/gov-reynolds-orders-flags-half-staff-saturday-honor-fallen-world-war-ii-sailor
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-north-royalton-firefighter-ryan-milligan-governor-2026-11-09@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:Half-staff: Ryan Milligan — North Royalton Firefighter
-DESCRIPTION:Governor of Ohio — OH. Window: 2026-11-09 to 2026-11-09. Source (official press release (Ohio Statehouse news page)): https://www.ohiostatehouse.org/news
-URL:https://www.ohiostatehouse.org/news
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-spokane-county-deputy-sheriffs-mason-acheson-and-parker-perry-killed-in-the-line-of-duty-governor-2026-11-09@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:Half-staff: Mason Acheson and Parker Perry — Spokane County Deputy Sheriffs\; killed in the line of duty
-DESCRIPTION:Governor of Washington — WA. Window: 2026-11-09 to 2026-11-09. Source (official bulletin (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/WAGOV/bulletins/431fdcf
-URL:https://content.govdelivery.com/accounts/WAGOV/bulletins/431fdcf
-END:VEVENT
-BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Half-staff: Nick Graham — Lakewood Police Agent
@@ -348,7 +42,7 @@ URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flag
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-dennis-c-mccoy-former-state-delegate-district-44-1975-1986-funeral-service-day-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Half-staff: Dennis C. McCoy — former State Delegate (District 44\, 1975–1986)\; funeral service day
@@ -357,7 +51,7 @@ URL:https://sos.maryland.gov/Pages/Services/PastFlagStatus.aspx?PageFirstRow=93
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Half-staff: Raymond Sarcletti — Former State Representative and Senator
@@ -366,7 +60,7 @@ URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMj
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Half-staff: Ron Canestrari — Former Assembly Majority Leader
@@ -375,7 +69,7 @@ URL:https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Half-staff: George William Whitehurst — Former U.S. Congressman
@@ -384,7 +78,7 @@ URL:https://www.governor.virginia.gov/constituent-services/flag-information/flag
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Half-staff: Devin James — Sgt.\, Greene County Sheriff's Office
@@ -393,7 +87,7 @@ URL:https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-fla
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-dolores-huerta@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Half-staff: Dolores Huerta — civil rights leader (order for her laying to rest)
@@ -402,7 +96,7 @@ URL:https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lowe
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Half-staff: John Reilly — Former State Representative
@@ -411,7 +105,7 @@ URL:https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Half-staff: Melissa Hart — Former Colorado Supreme Court Justice
@@ -420,7 +114,7 @@ URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flag
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Half-staff: Michael Robert "Mike" Bayham — State Representative
@@ -429,7 +123,7 @@ URL:https://www.doa.louisiana.gov/doa/osr/executive-orders/
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Half-staff: Thom Lauzon — Mayor of Barre City
@@ -438,7 +132,7 @@ URL:https://www.mast.today/orders/ord_219078f481f4d98a0bb7/governor-phil-scott-o
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-wally-e-horn-governor-2026-11-23@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Half-staff: Wally E. Horn
@@ -447,7 +141,7 @@ URL:https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Half-staff: David Hollister — Former State Representative and Lansing Mayor
@@ -456,7 +150,7 @@ URL:https://politicalemails.org/messages/2522716
 END:VEVENT
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-funeral@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator (funeral-day order)
@@ -465,7 +159,7 @@ URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Half-staff: Frank Prevedel — Former State Senator
@@ -474,7 +168,7 @@ URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMj
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261128
 SUMMARY:Half-staff: Sarah Beckstrom and Andrew Wolfe — Sgt. and Staff Sgt.\; WV National Guard
@@ -483,7 +177,7 @@ URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261212
 SUMMARY:Half-staff: Andrea Stewart-Cousins — former New York State Senate Majority Leader and President Pro Tempore
@@ -492,7 +186,7 @@ URL:https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-f
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-francesco-capaldi-jr-south-kingstown-fire-captain-iaff-local-3365-died-after-a-medical-event-on-duty-governor-2026-11-30@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261207
 SUMMARY:Half-staff: Francesco Capaldi Jr. — South Kingstown Fire Captain (IAFF Local 3365)\, died after a medical event on duty
@@ -501,7 +195,7 @@ URL:https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-
 END:VEVENT
 BEGIN:VEVENT
 UID:wi-2026-kenneth-gift@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Half-staff: Kenneth Mace Gift — U.S. Navy Boatswain's Mate Second Class\; killed at Pearl Harbor\; remains identified and buried December 1\, 2026\, in Blanchardville\, WI
@@ -510,7 +204,7 @@ URL:https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Half-staff: Craig Bell — Elko New Market Police Chief and Emergency Management Director\; killed December 4\, 2026\, off duty\, confronting a prowler in Minneapolis
@@ -519,7 +213,7 @@ URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-paul-macdonald-longtime-rhode-island-labor-union-leader-lowered-on-the-day-he-was-laid-to-rest-governor-2026-12-04@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Half-staff: Paul MacDonald — longtime Rhode Island labor union leader\; lowered on the day he was laid to rest
@@ -528,7 +222,7 @@ URL:https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026
@@ -537,7 +231,7 @@ URL:https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat
 END:VEVENT
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Half-staff: Naval Air Station Pensacola Remembrance Day — victims of the December 6\, 2019 terrorist attack (ENS Joshua K. Watson\, Airman Mohammed S. Haitham\, Airman Apprentice Cameron S. Walters)
@@ -546,7 +240,7 @@ URL:https://flgov.com/eog/node/7060
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
@@ -555,7 +249,7 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbo
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: William A. Gervais Jr. — PFC\, U.S. Army\, WWII Ranger\, MIA December 7\, 1944\; laid to rest December 7\, 2026\, in Bourne
@@ -564,7 +258,7 @@ URL:http://www.westfordma.gov/m/newsflash/Home/Detail/2811
 END:VEVENT
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: Joshua Phillip Kerr — Raytown Police Corporal\; killed November 24\, 2026\, during a SWAT operation
@@ -573,7 +267,7 @@ URL:https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-f
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: Alfredo “El Salsero” Escalera — former world boxing champion
@@ -582,7 +276,7 @@ URL:https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Half-staff: Ken Lancaster — former Alaska State Representative
@@ -591,7 +285,7 @@ URL:https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Half-staff: Mike Bowers — former Georgia Attorney General (1981–1997)\, died December 4\, 2026
@@ -600,7 +294,7 @@ URL:https://gov.georgia.gov/document/2026-executive-order/12072601/download
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Half-staff: Steve Olson — former Iowa legislator and chair of the Iowa Telecommunications and Technology Commission
@@ -609,7 +303,7 @@ URL:https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Half-staff: Glenn Anderson — former state Senator and Wayne County Commissioner
@@ -618,7 +312,7 @@ URL:https://mi.thestatepage.com/briefing/2026-12-07/midday
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Half-staff: Shawn Corbeil — Biddeford Public Works Department member
@@ -627,7 +321,7 @@ URL:http://www.biddefordmaine.org/m/newsflash/Home/Detail/557
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Half-staff: Joshua Kerr — Corporal\, Raytown Police Department\; killed in the line of duty November 24\, 2026
@@ -636,7 +330,7 @@ URL:https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-k
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026

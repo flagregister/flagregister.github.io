@@ -5,26 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — OH Half-Staff Events (including national)
 BEGIN:VEVENT
-UID:watch-former-state-representative-marilyn-slaby-governor-2026-10-31@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Half-staff: Marilyn Slaby — Former State Representative
-DESCRIPTION:Governor of Ohio — OH. Window: 2026-10-31 to 2026-10-31. Source (executive order (official PDF)): https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/10/28/file_attachments/3835057/Flag%20Lowering%20%E2%80%93%20State%20Representative%20Marilyn%20Slaby.pdf
-URL:https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/10/28/file_attachments/3835057/Flag%20Lowering%20%E2%80%93%20State%20Representative%20Marilyn%20Slaby.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-north-royalton-firefighter-ryan-milligan-governor-2026-11-09@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:Half-staff: Ryan Milligan — North Royalton Firefighter
-DESCRIPTION:Governor of Ohio — OH. Window: 2026-11-09 to 2026-11-09. Source (official press release (Ohio Statehouse news page)): https://www.ohiostatehouse.org/news
-URL:https://www.ohiostatehouse.org/news
-END:VEVENT
-BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

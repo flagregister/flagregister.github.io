@@ -4,13 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Governor of New Mexico Half-Staff Events
-BEGIN:VEVENT
-UID:watch-dolores-huerta-labor-and-civil-rights-leader-following-her-death-governor-2026-10-28@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261103
-SUMMARY:Half-staff: Dolores Huerta — labor and civil rights leader\, following her death
-DESCRIPTION:Governor of California — CA. Window: 2026-10-28 to 2026-11-02 (end date unconfirmed). Source (official press release): https://www.gov.ca.gov/2026/10/28/governor-first-partner-issue-statement-on-the-passing-of-dolores-huerta-state-to-lower-flags-in-her-honor/
-URL:https://www.gov.ca.gov/2026/10/28/governor-first-partner-issue-statement-on-the-passing-of-dolores-huerta-state-to-lower-flags-in-her-honor/
-END:VEVENT
 END:VCALENDAR

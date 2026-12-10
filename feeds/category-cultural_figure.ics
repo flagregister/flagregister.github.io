@@ -5,44 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Cultural figure Half-Staff Events
 BEGIN:VEVENT
-UID:watch-dolores-huerta-labor-and-civil-rights-leader-following-her-death-governor-2026-10-28@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261103
-SUMMARY:Half-staff: Dolores Huerta — labor and civil rights leader\, following her death
-DESCRIPTION:Governor of California — CA. Window: 2026-10-28 to 2026-11-02 (end date unconfirmed). Source (official press release): https://www.gov.ca.gov/2026/10/28/governor-first-partner-issue-statement-on-the-passing-of-dolores-huerta-state-to-lower-flags-in-her-honor/
-URL:https://www.gov.ca.gov/2026/10/28/governor-first-partner-issue-statement-on-the-passing-of-dolores-huerta-state-to-lower-flags-in-her-honor/
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-dale-duward-brown-governor-2026-10-31@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Half-staff: Dale Duward Brown
-DESCRIPTION:Governor of Louisiana — LA. Window: 2026-10-31 to 2026-10-31. Source (executive order (official PDF)): https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-106.pdf
-URL:https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-106.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-dolores-huerta-governor-2026-11-02@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:Half-staff: Dolores Huerta
-DESCRIPTION:Governor of Kansas — KS. Window: 2026-11-02 to 2026-11-02. Source (official press release): https://content.govdelivery.com/accounts/KSOG/bulletins/4311f2b
-URL:https://content.govdelivery.com/accounts/KSOG/bulletins/4311f2b
-END:VEVENT
-BEGIN:VEVENT
-UID:intl-sebasti-n-lelio-watt-chilean-filmmaker-oscar-winning-director-of-a-fantastic-woman-2026-11-07@flagregister.github.io
-DTSTAMP:20261210T132741Z
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261109
-SUMMARY:Half-staff: Sebastián Lelio Watt — Chilean filmmaker\, Oscar-winning director of 'A Fantastic Woman'
-DESCRIPTION:President of the Republic of Chile — Chile. Window: 2026-11-07 to 2026-11-08. Source (news): https://copesa-la-tercera-staging.web.arc-cdn.net/culto/noticia/gobierno-decreta-duelo-oficial-por-fallecimiento-del-cineasta-sebastian-lelio/
-URL:https://copesa-la-tercera-staging.web.arc-cdn.net/culto/noticia/gobierno-decreta-duelo-oficial-por-fallecimiento-del-cineasta-sebastian-lelio/
-END:VEVENT
-BEGIN:VEVENT
 UID:ca-2026-dolores-huerta@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Half-staff: Dolores Huerta — civil rights leader (order for her laying to rest)
@@ -51,7 +15,7 @@ URL:https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lowe
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-mar-a-delfina-guzm-n-correa-chilean-actress-doyenne-of-chilean-theatre-film-and-television-died-aged-98-2026-11-24@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261126
 SUMMARY:Half-staff: María Delfina Guzmán Correa — Chilean actress\, doyenne of Chilean theatre\, film and television\, died aged 98
@@ -60,7 +24,7 @@ URL:https://clicknews.cl/se-fue-la-grande-la-matriarca-la-decana-la-despedida-de
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T133937Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: Alfredo “El Salsero” Escalera — former world boxing champion
