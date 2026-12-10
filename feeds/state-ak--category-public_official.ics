@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — AK · Public official Half-Staff Events
 BEGIN:VEVENT
 UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T135719Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Half-staff: Ken Lancaster — former Alaska State Representative
-DESCRIPTION:Governor of Alaska — AK. Window: 2026-12-08 to 2026-12-08. Source (official governor press release): https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
+SUMMARY:Ken Lancaster — Governor of Alaska
+DESCRIPTION:former Alaska State Representative. Governor of Alaska — AK\, United States. Half-staff window: 2026-12-08 to 2026-12-08. Category: Public official. Notes: Governor Jonathan Kreiss-Tomkins ordered United States and Alaska flags flown at half-staff on Tuesday\, December 8\, 2026\, in honor of former Alaska State Representative Ken Lancaster\, who passed away September 2\, 2026\, at age 83. Lancaster served in the Alaska House of Representatives 2001-2003 and was previously mayor of Soldotna. Event: https://flagregister.com/?event=watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08 Official source: https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
 URL:https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
 END:VEVENT
 END:VCALENDAR

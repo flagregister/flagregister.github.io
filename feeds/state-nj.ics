@@ -6,29 +6,29 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NJ Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
-SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026
-DESCRIPTION:Borough of Fair Haven\, New Jersey — NJ. Window: 2026-12-05 to 2026-12-16. Source (official press release): https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
+SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
+DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026. Borough of Fair Haven\, New Jersey — NJ\, United States. Half-staff window: 2026-12-05 to 2026-12-16. Applies to Fair Haven\, New Jersey. Category: Law enforcement. Notes: RESOLVED open-ended order: Borough notice posted Dec. 5\, 2026\, 2:36 p.m. said Fair Haven flags would remain at half-staff until Officer Sands is laid to rest. His funeral was subsequently set for Wednesday\, December 16\, 2026 (visitation 10 a.m.-2 p.m. and funeral Mass 2 p.m. at St. Mary of the Pines\, Stafford\, per Wood Funeral Home obituary reported by Asbury Park Press and NorthJersey.com on Dec. 7\, 2026)\, so Dec. 16\, 2026 is the verified laid-to-rest end date\, through sunset that day. Event: https://flagregister.com/?event=watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05 Official source: https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
 URL:https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
-DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+SUMMARY:National Pearl Harbor Remembrance Day — President
+DESCRIPTION:85th anniversary of the December 7\, 1941 attack. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026
-DESCRIPTION:Governor of New Jersey — NJ. Window: 2026-12-16 to 2026-12-16. Source (official press release): https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
+SUMMARY:Evan Sands — Governor of New Jersey
+DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026. Governor of New Jersey — NJ\, United States. Half-staff window: 2026-12-16 to 2026-12-16. Category: Law enforcement. Notes: Update/correction to the previously news-sourced record for the same announcement: Governor Sherrill's official nj.gov announcement dated Dec. 7\, 2026 confirms she will sign an Executive Order directing flags to be flown at half-staff in honor of Officer Evan Sands on December 16\, the day of his funeral. Official page opened and read this run. Event: https://flagregister.com/?event=watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16 Official source: https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
 URL:https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
 END:VEVENT
 END:VCALENDAR

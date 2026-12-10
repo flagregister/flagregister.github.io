@@ -6,29 +6,29 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CA Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261113
-SUMMARY:Half-staff: Thomas Denton — LAPD Officer\; died November 5\, 2026\, in an on-duty training exercise
-DESCRIPTION:Governor of California — CA. Window: 2026-11-06 to open-ended (no end date announced). Source (official press release): https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
+DTEND;VALUE=DATE:20261107
+SUMMARY:Thomas Denton — Governor of California
+DESCRIPTION:LAPD Officer\; died November 5\, 2026\, in an on-duty training exercise. Governor of California — CA\, United States. Half-staff window: 2026-11-06 to open-ended (no end date announced). Category: Law enforcement. Notes: Denton\, 46\, a 20-year LAPD Metropolitan Division officer. The opened release states flags will be flown at half-staff at the Capitol but gives no explicit lowering date — dates left null/open. Event: https://flagregister.com/?event=watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor- Official source: https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
 URL:https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-dolores-huerta@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
-SUMMARY:Half-staff: Dolores Huerta — civil rights leader (order for her laying to rest)
-DESCRIPTION:Governor of California — CA. Window: 2026-11-16 to 2026-11-16. Source (official press release): https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/
+SUMMARY:Dolores Huerta — Governor of California
+DESCRIPTION:civil rights leader (order for her laying to rest). Governor of California — CA\, United States. Half-staff window: 2026-11-16 to 2026-11-16. Category: Cultural figure. Notes: An earlier California order on Huerta's passing (October 28\, 2026) also exists\; this record is the November 16 laying-to-rest order verified in the backfill research. Event: https://flagregister.com/?event=ca-2026-dolores-huerta Official source: https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/
 URL:https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
-DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+SUMMARY:National Pearl Harbor Remembrance Day — President
+DESCRIPTION:85th anniversary of the December 7\, 1941 attack. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 END:VEVENT
 END:VCALENDAR

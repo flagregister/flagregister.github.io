@@ -168,6 +168,9 @@ section.block > h2 .count { color: var(--red); }
 .event .dates { font-size: 14.5px; margin-top: 2px; }
 .event .dates .marker { color: var(--red); font-weight: 600; }
 .event .scope-text { font-size: 13.5px; color: var(--muted); margin-top: 3px; }
+.event .applies { font-size: 13.5px; color: var(--muted); margin-top: 3px; }
+.event .event-sub { font-size: 15.5px; color: var(--muted); margin: 1px 0 2px; }
+.event.deep-linked { outline: 3px solid var(--red); outline-offset: 2px; }
 .event .chips { margin-top: 7px; display: flex; flex-wrap: wrap; gap: 6px; }
 .chip {
   font-size: 12px; letter-spacing: .04em; text-transform: uppercase;

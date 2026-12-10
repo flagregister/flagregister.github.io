@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — LA · Public official Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T135719Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Half-staff: Michael Robert "Mike" Bayham — State Representative
-DESCRIPTION:Governor of Louisiana — LA. Window: 2026-11-20 to 2026-11-20. Source (official executive-order index): https://www.doa.louisiana.gov/doa/osr/executive-orders/
+SUMMARY:Michael Robert "Mike" Bayham — Governor of Louisiana
+DESCRIPTION:State Representative. Governor of Louisiana — LA\, United States. Half-staff window: 2026-11-20 to 2026-11-20. Category: Public official. Notes: EO JML 26-113\, listed on official DOA executive-order index\; EO PDF not individually opened. Event: https://flagregister.com/?event=watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20 Official source: https://www.doa.louisiana.gov/doa/osr/executive-orders/
 URL:https://www.doa.louisiana.gov/doa/osr/executive-orders/
 END:VEVENT
 END:VCALENDAR

@@ -4,12 +4,19 @@
  * Simple and Advanced, and exactly one tab's filter set is active at
  * a time. The inactive tab's selections are saved (switching back
  * restores them as they were left) but never applied and never
- * combined with the active tab's — an earlier build let a Simple-tab
- * state selection silently combine with an Advanced scope choice,
- * which made no sense. `state` below is always the EFFECTIVE filter
- * set, rebuilt from the active tab on every render; all matching,
- * counts, Past Year rollups, and the Subscribe feed links follow it
- * alone.
+ * combined with the active tab's. `state` below is always the
+ * EFFECTIVE filter set, rebuilt from the active tab on every render;
+ * all matching, counts, Past Year rollups, and the Subscribe feed
+ * links follow it alone.
+ *
+ * Filtering and grouping are PLACE-ONLY: nations/countries and their
+ * states/territories. There is no authority filter anywhere —
+ * authority is information on individual records (each card names
+ * its issuer), never a filter, a grouping level, or a feed slice.
+ * A local issuer's event categorizes under its state/territory
+ * (U.S.) or its territory/country (international): a City of
+ * Toronto order is found under Ontario/Canada, and its card carries
+ * a plain "Applies to Toronto" note.
  *
  * Scopes: "us" is the United States only. "intl" is the whole world,
  * United States included — browsing internationally never makes the
@@ -20,20 +27,19 @@
   var DATA = window.FLAG_REGISTER_DATA;
   var tab = "simple";
   var simple = { place: "", category: "", q: "", includeNational: true };
-  var adv = { scope: "us", place: "", country: "", authority: "" };
+  var adv = { scope: "us", place: "", country: "", territory: "" };
   var state = null; // effective filters for the active tab
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  var US_LEVEL = { president: "national", governor: "state_provincial",
-    territorial_governor: "state_provincial", mayor: "local", local: "local" };
 
   function syncState() {
     if (tab === "simple") {
-      state = { scope: "us", place: simple.place, country: "", authority: "",
+      state = { scope: "us", place: simple.place, country: "", territory: "",
         category: simple.category, q: simple.q, includeNational: simple.includeNational };
     } else {
       state = { scope: adv.scope, place: adv.scope === "us" ? adv.place : "",
         country: adv.scope === "intl" ? adv.country : "",
-        authority: adv.authority, category: "", q: "", includeNational: true };
+        territory: adv.scope === "intl" ? adv.territory : "",
+        category: "", q: "", includeNational: true };
     }
   }
 
@@ -57,21 +63,41 @@
     return !!place && DATA.filters && DATA.filters.us &&
       DATA.filters.us.places.indexOf(place) !== -1;
   }
-  /* Place matching. In the International scope the unit is the
-     country, and every event carries its country (U.S. events carry
-     "United States"). In the U.S. scope a consolidated event matches a
-     state filter when the event's own jurisdiction is the selected
-     place OR one of its announcements came from that place (e.g. a
-     governor's echo of a presidential order) — the same rule the
-     Illinois RSS feed uses. Additionally, when a U.S. state/territory
-     is selected and the "Include national events" toggle is on (the
-     default), every national (presidential) event matches: a
-     presidential order lowers flags in that state whether or not its
-     governor echoed it. Authority matching is symmetric: the event's
-     own authority or any announcing authority. */
+  /* Territory matching (International scope, a territory selected
+     under its country). An event matches when it belongs to the
+     selected country and either names the territory or is
+     country-wide — a country-wide order applies in the territory.
+     U.S. events carry their territory as their jurisdiction: a state
+     order matches its state, a governor's echo of a national order
+     matches the echoing state, and a national (presidential) event —
+     jurisdiction "US" — is country-wide and matches every state. */
+  function territoryMatches(ev) {
+    if (ev.country !== state.country) return false;
+    if (ev.scope === "us") {
+      if (ev.place === state.territory) return true;
+      if (ev.place === "US") return true;
+      return (ev.announcements || []).some(function (a) { return a.jurisdiction === state.territory; });
+    }
+    var ts = ev.territories || [];
+    return !ts.length || ts.indexOf(state.territory) !== -1;
+  }
+  /* Place matching. In the International scope the units are the
+     country and, under it, the territory. In the U.S. scope a
+     consolidated event matches a state filter when the event's own
+     jurisdiction is the selected place OR one of its announcements
+     came from that place (e.g. a governor's echo of a presidential
+     order) — the same rule the Illinois RSS feed uses. Additionally,
+     when a U.S. state/territory is selected and the "Include
+     national events" toggle is on (the default), every national
+     (presidential) event matches: a presidential order lowers flags
+     in that state whether or not its governor echoed it. A local
+     issuer's event carries its state's jurisdiction in the record,
+     so it matches its state like any other state event. */
   function placeMatches(ev) {
     if (state.scope === "intl") {
-      return !state.country || ev.country === state.country;
+      if (state.country && ev.country !== state.country) return false;
+      if (state.territory) return territoryMatches(ev);
+      return true;
     }
     if (ev.scope !== "us") return false;
     if (!state.place) return true;
@@ -81,18 +107,12 @@
         ev.kind === "president") return true;
     return false;
   }
-  function authorityMatches(ev) {
-    if (!state.authority) return true;
-    if (ev.authority === state.authority) return true;
-    return (ev.announcements || []).some(function (a) { return a.authority === state.authority; });
-  }
   function eventHaystack(ev) {
     return (ev.name + " " + ev.authority + " " + (ev.authorityName || "") + " " + ev.place).toLowerCase();
   }
   function matches(ev) {
     if (!inScope(ev)) return false;
     if (!placeMatches(ev)) return false;
-    if (!authorityMatches(ev)) return false;
     if (state.category && ev.category !== state.category) return false;
     if (state.q && eventHaystack(ev).indexOf(state.q.toLowerCase()) === -1) return false;
     return true;
@@ -136,23 +156,22 @@
     if (state.scope === "intl" && ev.level) {
       chips += '<span class="chip level">' + esc(DATA.meta.levelLabels[ev.level] || ev.level) + "</span>";
     }
+    /* A local event's card names the locality its order applies to,
+       in plain words — the issuer stays in the "who" line above and
+       out of the title. */
+    var applies = ev.appliesTo ? '<div class="applies">Applies to ' + esc(ev.appliesTo) + "</div>" : "";
     var also = "";
     if (ev.announcements && ev.announcements.length > 1) {
       var others = ev.announcements.slice(1).map(function (a) { return esc(a.authority); }).join("; ");
       also = '<div class="announce">Also announced by: ' + others + "</div>";
     }
     /* When this card is in the result set only because an announcement
-       (not the event's own jurisdiction/authority) matched the active
+       (not the event's own jurisdiction) matched the active place
        filter, say so — otherwise a presidential order in an Illinois
        result set looks like a mistake. */
     var via = [];
     if (state.place && ev.place !== state.place) {
       via = via.concat((ev.announcements || []).filter(function (a) { return a.jurisdiction === state.place; }));
-    }
-    if (state.authority && ev.authority !== state.authority) {
-      (ev.announcements || []).forEach(function (a) {
-        if (a.authority === state.authority && via.indexOf(a) === -1) via.push(a);
-      });
     }
     var viaLine = "";
     if (via.length) {
@@ -168,10 +187,11 @@
     var notes = ev.notes ? '<details><summary>Details &amp; notes</summary><div class="notes">' + esc(ev.notes) + "</div></details>" : "";
     var scopeText = ev.scopeText ? '<div class="scope-text">' + esc(ev.scopeText) + "</div>" : "";
     var source = ev.sourceUrl ? '<div class="source">Source (' + esc(ev.sourceType || "official") + '): <a href="' + esc(ev.sourceUrl) + '" rel="noopener">official record</a></div>' : "";
-    return '<article class="event' + (section === "current" ? " current" : "") + '">' +
-      "<h3>" + esc(ev.name) + "</h3>" +
+    return '<article class="event' + (section === "current" ? " current" : "") + '" data-ev="' + esc(ev.id) + '">' +
+      "<h3>" + esc(ev.title || ev.name) + "</h3>" +
+      (ev.subtitle ? '<div class="event-sub">' + esc(ev.subtitle) + "</div>" : "") +
       '<div class="meta"><span class="who">' + who + '</span> · ' + place + "</div>" +
-      '<div class="dates">' + windowText(ev) + "</div>" +
+      '<div class="dates">' + windowText(ev) + "</div>" + applies +
       scopeText + '<div class="chips">' + chips + "</div>" + viaLine + also + notes + source +
       "</article>";
   }
@@ -213,7 +233,7 @@
 
   function drillEvents(events) {
     if (!events.length) {
-      return '<p class="empty">No separately credited events in the window — this authority\u2019s announcements were echoes of higher-level orders, consolidated under those entries.</p>';
+      return '<p class="empty">No separately credited events in the window — these announcements were echoes of higher-level orders, consolidated under those entries.</p>';
     }
     return events.map(function (e) { return eventCard(e, "past"); }).join("");
   }
@@ -238,22 +258,25 @@
   }
 
   /* Filtered Past Year (U.S.): rollups rebuilt from the filtered
-     announcements, preserving the register's tally semantics — each
-     authority is credited with its OWN announcements, including its
-     echoes of higher-level orders. Place/authority filters apply per
-     announcement (its jurisdiction / its authority); category and
+     announcements and grouped BY STATE/TERRITORY (jurisdiction),
+     preserving the register's tally semantics — each announcement is
+     credited to the place whose authority issued it, including a
+     governor's echoes of higher-level orders (which credit the
+     echoing state) and a local issuer's announcements (which credit
+     its state: a county or city order is a state record). Place
+     filters apply per announcement (its jurisdiction); category and
      search apply to the announcement's event. Counts are recomputed:
-     records = passing announcements, days = distinct days they cover. */
+     records = passing announcements, days = distinct days they
+     cover. The nationwide jurisdiction groups as "Nationwide". */
   function announcementPasses(ev, a) {
     if (state.place && a.jurisdiction !== state.place) {
       /* National-inclusion toggle: a national event's own (presidential)
          announcement passes a state filter when the toggle is on, so the
-         President's row appears in the state's Past Year rollup just as
+         Nationwide row appears in the state's Past Year rollup just as
          the national events appear in its sections. */
       if (!(state.includeNational && state.place !== "US" && isUSPlace(state.place) &&
             ev.kind === "president" && a.authority === ev.authority)) return false;
     }
-    if (state.authority && a.authority !== state.authority) return false;
     if (state.category && ev.category !== state.category) return false;
     if (state.q && eventHaystack(ev).indexOf(state.q.toLowerCase()) === -1) return false;
     return true;
@@ -264,155 +287,162 @@
     DATA.pastYearUS.forEach(function (r) {
       r.events.forEach(function (e) { byId[e.id] = e; });
     });
-    var byAuth = {};
+    var byPlace = {};
     Object.keys(byId).forEach(function (id) {
       var ev = byId[id];
       var anns = (ev.announcements && ev.announcements.length) ? ev.announcements : [{
-        authority: ev.authority, authorityName: ev.authorityName,
-        jurisdiction: ev.place, start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end
+        authority: ev.authority, jurisdiction: ev.place,
+        start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end
       }];
       anns.forEach(function (a) {
         if (!announcementPasses(ev, a)) return;
-        var g = byAuth[a.authority];
+        var key = a.jurisdiction || "";
+        var g = byPlace[key];
         if (!g) {
-          g = byAuth[a.authority] = { authority: a.authority, authorityName: a.authorityName || null,
-            place: a.jurisdiction || "", records: 0, daySet: {}, events: {} };
+          g = byPlace[key] = { place: key, records: 0, daySet: {}, events: {} };
         }
         g.records++;
         addDaysToSet(g.daySet, a.start, a.end);
         g.events[ev.id] = ev;
       });
     });
-    return Object.keys(byAuth).map(function (k) {
-      var g = byAuth[k];
-      return { authority: g.authority, authorityName: g.authorityName, place: g.place,
-        records: g.records, days: Object.keys(g.daySet).length,
+    return Object.keys(byPlace).map(function (k) {
+      var g = byPlace[k];
+      return { place: g.place, records: g.records, days: Object.keys(g.daySet).length,
         events: sortEventsDesc(Object.keys(g.events).map(function (id) { return g.events[id]; })) };
     }).sort(function (a, b) {
-      return (b.records - a.records) || (a.authority < b.authority ? -1 : 1);
+      return (b.records - a.records) || (a.place < b.place ? -1 : 1);
     });
   }
 
   /* Filtered Past Year (international): rebuilt by
-     country → level → authority. Crediting follows the register's
-     announcement semantics: an event credits each of its announcing
-     authorities (U.S. consolidated events carry their announcements;
-     other countries' records credit their issuing authority), and the
-     country/authority filters apply per credit, so a filtered tally
-     here matches the same authority's U.S.-rollup tally. The United
-     States is one of the countries — its events sit in the same
-     structure. */
-  var LEVEL_ORDER = ["national", "state_provincial", "local"];
-  function intlCredits(ev) {
-    if (ev.announcements && ev.announcements.length) {
-      return ev.announcements.map(function (a) {
-        return { country: ev.country, level: US_LEVEL[a.authorityKind] || ev.level || "national",
-          authority: a.authority, authorityName: a.authorityName,
-          start: a.start || ev.start || ev.startRecorded, end: a.end || ev.effEnd || ev.end };
-      });
-    }
-    return [{ country: ev.country, level: ev.level || "national",
-      authority: ev.authority, authorityName: ev.authorityName,
-      start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end }];
+     country → territory. Crediting follows the same place rule: an
+     event credits the territory its record names (a local order
+     credits its territory — a City of Toronto order is an Ontario
+     record), country-wide records credit "Nationwide", and U.S.
+     events credit per announcement, exactly as in the U.S. rollup —
+     a governor's echo credits its state, the President's own
+     announcements credit Nationwide. When a territory filter is
+     active, a record naming that territory among several credits
+     the selected territory here (its tally home stays its primary
+     territory in the unfiltered view). */
+  function intlEventPasses(ev) {
+    if (state.country && ev.country !== state.country) return false;
+    if (state.territory && !territoryMatches(ev)) return false;
+    if (state.category && ev.category !== state.category) return false;
+    if (state.q && eventHaystack(ev).indexOf(state.q.toLowerCase()) === -1) return false;
+    return true;
   }
+
   function filteredIntlRollups() {
     var byId = {};
     DATA.pastYearIntl.forEach(function (c) {
-      c.levels.forEach(function (l) {
-        l.authorities.forEach(function (a) {
-          a.events.forEach(function (e) { byId[e.id] = e; });
-        });
+      c.territories.forEach(function (t) {
+        t.events.forEach(function (e) { byId[e.id] = e; });
       });
     });
+    DATA.pastYearUS.forEach(function (r) {
+      r.events.forEach(function (e) { if (!byId[e.id]) byId[e.id] = e; });
+    });
     var countries = {};
+    function credit(country, territory, start, end, ev) {
+      var c = countries[country];
+      if (!c) c = countries[country] = { country: country, daySet: {}, groups: {} };
+      var g = c.groups[territory];
+      if (!g) {
+        g = c.groups[territory] = { territory: territory,
+          label: territory || "Nationwide", records: 0, daySet: {}, events: {} };
+      }
+      g.records++;
+      addDaysToSet(g.daySet, start, end);
+      addDaysToSet(c.daySet, start, end);
+      g.events[ev.id] = ev;
+    }
     Object.keys(byId).forEach(function (id) {
       var ev = byId[id];
-      intlCredits(ev).forEach(function (cr) {
-        if (state.country && cr.country !== state.country) return;
-        if (state.authority && cr.authority !== state.authority) return;
-        var c = countries[cr.country];
-        if (!c) c = countries[cr.country] = { country: cr.country, daySet: {}, levels: {} };
-        addDaysToSet(c.daySet, cr.start, cr.end);
-        var lvl = c.levels[cr.level];
-        if (!lvl) {
-          lvl = c.levels[cr.level] = { level: cr.level,
-            label: (DATA.meta.levelLabels && DATA.meta.levelLabels[cr.level]) || cr.level, authorities: {} };
+      if (!intlEventPasses(ev)) return;
+      if (ev.scope === "us") {
+        var anns = (ev.announcements && ev.announcements.length) ? ev.announcements : [{
+          jurisdiction: ev.place, start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end
+        }];
+        anns.forEach(function (a) {
+          var terr = a.jurisdiction && a.jurisdiction !== "US" ? a.jurisdiction : "";
+          /* Under a territory filter, only the selected state's
+             announcements — and the nationwide ones, which apply in
+             the state — are credited. */
+          if (state.territory && terr && terr !== state.territory) return;
+          credit("United States", terr,
+            a.start || ev.start || ev.startRecorded, a.end || ev.effEnd || ev.end, ev);
+        });
+      } else {
+        var terr = ev.territory || "";
+        if (state.territory && (ev.territories || []).indexOf(state.territory) !== -1) {
+          terr = state.territory;
         }
-        var g = lvl.authorities[cr.authority];
-        if (!g) {
-          g = lvl.authorities[cr.authority] = { authority: cr.authority,
-            authorityName: cr.authorityName || null, records: 0, daySet: {}, events: {} };
-        }
-        g.records++;
-        addDaysToSet(g.daySet, cr.start, cr.end);
-        g.events[ev.id] = ev;
-      });
+        credit(ev.country, terr, ev.start || ev.startRecorded, ev.effEnd || ev.end, ev);
+      }
     });
     return Object.keys(countries).map(function (name) {
       var c = countries[name];
-      var levels = LEVEL_ORDER.filter(function (ln) { return c.levels[ln]; }).map(function (ln) {
-        var lvl = c.levels[ln];
-        var auths = Object.keys(lvl.authorities).map(function (k) {
-          var g = lvl.authorities[k];
-          return { authority: g.authority, authorityName: g.authorityName, records: g.records,
-            days: Object.keys(g.daySet).length,
-            events: sortEventsDesc(Object.keys(g.events).map(function (id) { return g.events[id]; })) };
-        }).sort(function (a, b) { return (b.records - a.records) || (a.authority < b.authority ? -1 : 1); });
-        return { level: lvl.level, label: lvl.label, authorities: auths,
-          count: auths.reduce(function (n, a) { return n + a.records; }, 0) };
+      var groups = Object.keys(c.groups).map(function (k) {
+        var g = c.groups[k];
+        return { territory: g.territory, label: g.label, count: g.records,
+          days: Object.keys(g.daySet).length,
+          events: sortEventsDesc(Object.keys(g.events).map(function (i) { return g.events[i]; })) };
+      }).sort(function (a, b) {
+        return ((a.territory ? 1 : 0) - (b.territory ? 1 : 0)) ||
+          (b.count - a.count) || (a.territory < b.territory ? -1 : 1);
       });
-      return { country: c.country, days: Object.keys(c.daySet).length, levels: levels,
-        count: levels.reduce(function (n, l) { return n + l.count; }, 0) };
+      return { country: c.country, days: Object.keys(c.daySet).length, territories: groups,
+        count: groups.reduce(function (n, g) { return n + g.count; }, 0) };
     }).sort(function (a, b) { return (b.count - a.count) || (a.country < b.country ? -1 : 1); });
   }
 
-  /* Single-authority auto-expand (Bill, 2026-12-10): when the active
-     filters resolve the Past Year rows to exactly ONE authority —
-     whether it was picked in the Authority dropdown or the filtered
-     results simply contain no other authority — that authority's
-     drill-down starts expanded, so its events are visible without a
-     click. The `open` attribute is only the initial state set at
-     render time; the user can still collapse or expand any row by
-     hand, and the next render follows the then-current filter state. */
-  function singleUSAuthority(rows) {
+  /* Single-place auto-expand (Bill, 2026-12-10): when the active
+     filters resolve the Past Year view to exactly ONE place row —
+     one state/territory row in the U.S. view, or one
+     country → territory group in the International view — that row
+     starts expanded, so its events are visible without a click.
+     The `open` attribute is only the initial state set at render
+     time; the user can still collapse or expand any row by hand,
+     and the next render follows the then-current filter state. */
+  function singleUSPlace(rows) {
     var seen = {};
-    (rows || []).forEach(function (r) { if (r.authority) seen[r.authority] = 1; });
-    var names = Object.keys(seen);
-    return names.length === 1 ? names[0] : null;
+    (rows || []).forEach(function (r) { seen[r.place || ""] = 1; });
+    var keys = Object.keys(seen);
+    return keys.length === 1 ? keys[0] : null;
   }
-  function singleIntlAuthority(countries) {
+  function singleIntlPlace(countries) {
     var seen = {};
     (countries || []).forEach(function (c) {
-      c.levels.forEach(function (l) {
-        l.authorities.forEach(function (a) { if (a.authority) seen[a.authority] = 1; });
-      });
+      c.territories.forEach(function (t) { seen[c.country + "|" + (t.territory || "")] = 1; });
     });
-    var names = Object.keys(seen);
-    return names.length === 1 ? names[0] : null;
+    var keys = Object.keys(seen);
+    return keys.length === 1 ? keys[0] : null;
   }
 
-  function usRollupHTML(r, openAuth) {
-    return '<details class="rollup"' + (openAuth && r.authority === openAuth ? " open" : "") + '><summary>' +
-      '<span class="r-name">' + esc(r.authority) + "</span>" +
-      (r.authorityName ? '<span class="r-sub">' + esc(r.authorityName) + "</span>" : "") +
-      '<span class="r-sub">' + esc(r.place) + "</span>" +
+  function placeRowLabel(place) {
+    return !place || place === "US" ? "Nationwide" : place;
+  }
+
+  function usRollupHTML(r, openPlace) {
+    var open = openPlace !== null && (r.place || "") === openPlace;
+    return '<details class="rollup"' + (open ? " open" : "") + '><summary>' +
+      '<span class="r-name">' + esc(placeRowLabel(r.place)) + "</span>" +
       '<span class="r-nums">' + r.records + (r.records === 1 ? " announcement" : " announcements") + " · " + r.days + " days at half-staff</span>" +
       "</summary>" + '<div class="drill">' + drillEvents(r.events) + "</div></details>";
   }
 
-  function intlRollupHTML(c, openAuth) {
-    var levels = c.levels.map(function (l) {
-      var auths = l.authorities.map(function (a) {
-        return '<details class="rollup"' + (openAuth && a.authority === openAuth ? " open" : "") + '><summary>' +
-          '<span class="r-name">' + esc(a.authority) + "</span>" +
-          (a.authorityName ? '<span class="r-sub">' + esc(a.authorityName) + "</span>" : "") +
-          '<span class="r-nums">' + a.records + (a.records === 1 ? " event" : " events") + " · " + a.days + " days at half-staff</span>" +
-          "</summary>" + '<div class="drill">' + drillEvents(a.events) + "</div></details>";
-      }).join("");
-      return '<div class="level-head">' + esc(l.label) + " — " + l.count + (l.count === 1 ? " event" : " events") + "</div>" + auths;
+  function intlRollupHTML(c, openKey) {
+    var groups = c.territories.map(function (t) {
+      var open = openKey !== null && openKey === (c.country + "|" + (t.territory || ""));
+      return '<details class="rollup"' + (open ? " open" : "") + '><summary>' +
+        '<span class="r-name">' + esc(t.label || t.territory || "Nationwide") + "</span>" +
+        '<span class="r-nums">' + t.count + (t.count === 1 ? " event" : " events") + " · " + t.days + " days at half-staff</span>" +
+        "</summary>" + '<div class="drill">' + drillEvents(t.events) + "</div></details>";
     }).join("");
     return '<div class="country-head"><h3>' + esc(c.country) + '</h3>' +
-      '<span class="r-nums">' + c.count + (c.count === 1 ? " event" : " events") + " · " + c.days + " days at half-staff</span></div>" + levels;
+      '<span class="r-nums">' + c.count + (c.count === 1 ? " event" : " events") + " · " + c.days + " days at half-staff</span></div>" + groups;
   }
 
   var NO_MATCH_NOTE = '<p class="empty">No Past Year records match the current filters.</p>';
@@ -420,14 +450,14 @@
   /* The Past Year rows for the current view, computed once per render
      and shared by renderPastYear and renderStats so the stat boxes and
      the rollups always describe the same filtered set. Unfiltered, the
-     rows are the store's own Past Year tallies; with any filter active
-     they are rebuilt from the filtered announcements/events. The U.S.
-     view renders the U.S. rollup; the International view renders the
-     country rollup, in which the United States is one country among
-     the rest. */
+     rows are the store's own Past Year tallies (aggregated into place
+     rows by the generator); with any filter active they are rebuilt
+     from the filtered announcements/events. The U.S. view renders the
+     U.S. rollup; the International view renders the country rollup,
+     in which the United States is one country among the rest. */
   function pastYearRows() {
-    var usFiltered = !!(state.place || state.authority || state.category || state.q);
-    var intlFiltered = !!(state.country || state.authority || state.category || state.q);
+    var usFiltered = !!(state.place || state.category || state.q);
+    var intlFiltered = !!(state.country || state.territory || state.category || state.q);
     return {
       usFiltered: usFiltered,
       intlFiltered: intlFiltered,
@@ -444,11 +474,11 @@
     /* An empty filtered result shows a note instead of the unfiltered
        rollups. */
     if (py.us) {
-      var usOpen = singleUSAuthority(py.us);
+      var usOpen = singleUSPlace(py.us);
       usEl.innerHTML = py.us.length ? py.us.map(function (r) { return usRollupHTML(r, usOpen); }).join("") : (py.usFiltered ? NO_MATCH_NOTE : "");
     }
     if (py.intl) {
-      var intlOpen = singleIntlAuthority(py.intl);
+      var intlOpen = singleIntlPlace(py.intl);
       intlEl.innerHTML = py.intl.length ? py.intl.map(function (c) { return intlRollupHTML(c, intlOpen); }).join("") : (py.intlFiltered ? NO_MATCH_NOTE : "");
     }
   }
@@ -460,17 +490,16 @@
        Illinois) vanish from the list. The State dropdown (Simple tab)
        lists U.S. jurisdictions. The Advanced tab has its own place
        dropdown, independent of the Simple tab's: in the United States
-       scope it lists states and territories, in the International
-       scope every country in the record, the United States included
-       (its label follows the scope — see updateAdvControls). The
-       Authority dropdown follows the Advanced tab's scope and
-       cascades on its place selection: with a state or country
-       selected it lists only that place's authorities (a state's list
-       includes its echo announcers and the President; a country's
-       list is its issuers plus, for the United States, its
-       announcers), and a selected authority that is not among the
-       choices resets to "All authorities". (The cascade is
-       one-directional — the place lists never narrow.) */
+       scope it lists states and territories; in the International
+       scope it lists every country in the record, the United States
+       included, and a Territory dropdown under it lists the selected
+       country's subnational jurisdictions (states, provinces,
+       territories, regions) present in the record. The Territory
+       dropdown is disabled when no country is selected or the
+       country has no subdivisions in the record, and a territory
+       selection that no longer belongs to the selected country
+       resets. (The cascades are one-directional — the place lists
+       never narrow.) */
     var F = DATA.filters || {};
     var placeSel = document.getElementById("f-place");
     placeSel.innerHTML = '<option value="">All states</option>' +
@@ -485,37 +514,42 @@
       advPlaceSel.innerHTML = '<option value="">All states</option>' +
         (F.us ? F.us.places : []).map(function (p) { return '<option' + (adv.place === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
     }
-    var idx = F[adv.scope] || { authorities: [] };
-    var authList = idx.authorities;
-    var advPlace = adv.scope === "intl" ? adv.country : adv.place;
-    if (advPlace && idx.authoritiesByPlace && idx.authoritiesByPlace[advPlace]) {
-      authList = idx.authoritiesByPlace[advPlace];
+    var terrWrap = document.getElementById("terr-wrap");
+    var terrSel = document.getElementById("f-territory");
+    if (adv.scope === "intl") {
+      terrWrap.hidden = false;
+      var terrs = (adv.country && F.intl && F.intl.territoriesByCountry &&
+        F.intl.territoriesByCountry[adv.country]) || [];
+      if (adv.territory && terrs.indexOf(adv.territory) === -1) adv.territory = "";
+      terrSel.disabled = !terrs.length;
+      terrSel.innerHTML = '<option value="">' +
+        (terrs.length ? "All territories" : (adv.country ? "No territories in the record" : "Select a country first")) +
+        "</option>" +
+        terrs.map(function (t) { return '<option' + (adv.territory === t ? " selected" : "") + ' value="' + esc(t) + '">' + esc(t) + "</option>"; }).join("");
+    } else {
+      terrWrap.hidden = true;
     }
-    if (adv.authority && authList.indexOf(adv.authority) === -1) {
-      adv.authority = "";
-    }
-    var authSel = document.getElementById("f-authority");
-    authSel.innerHTML = '<option value="">All authorities</option>' +
-      authList.map(function (a) { return '<option' + (adv.authority === a ? " selected" : "") + ' value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
   }
 
   /* Subscribe area: links point at the generated feed matching the
-     ACTIVE tab's filters exactly — never the inactive tab's. When two
-     filter dimensions are set, the generator has minted a combination
-     feed for every combination that matches at least one event in the
-     record, keyed canonically in DATA.feeds.combos:
-     "S|<on|only>|<state>|<authority>|<category>" (the nationwide
-     jurisdiction is the state code "US"), "C|<country>|<authority>|
-     <category>", "A||<authority>|<category>". Search text never
+     ACTIVE tab's filters exactly — never the inactive tab's. Feeds
+     are place-based, like the filters: when two place dimensions
+     are set (a state and a category, a country and a territory),
+     the generator has minted a combination feed for every
+     combination that matches at least one event in the record,
+     keyed canonically in DATA.feeds.combos:
+     "S|<on|only>|<state>|<category>" (the nationwide jurisdiction
+     is the state code "US"), "C|<country>|<category>",
+     "T|<country>|<territory>|<category>". Search text never
      defines a feed: with a search active the links follow the
      non-search filter combination and the label names only that.
      If a combination somehow has no minted feed (it matches no
-     events), the links fall back to the most specific single-dimension
-     slice that exists, labeled as that slice — never as the
-     combination. The calendar link is a webcal subscription — the
-     feed file lives at a stable address that the daily regeneration
-     keeps current, so a calendar subscribed once keeps receiving
-     events. */
+     events), the links fall back to the most specific
+     single-dimension slice that exists, labeled as that slice —
+     never as the combination. The calendar link is a webcal
+     subscription — the feed file lives at a stable address that
+     the daily regeneration keeps current, so a calendar subscribed
+     once keeps receiving events. */
   var SITE_HOST = "flagregister.github.io";
   function catLabel(k) { return DATA.meta.categories[k] || k; }
   function placeLabel(code) { return code === "US" ? "Nationwide" : code; }
@@ -530,10 +564,6 @@
       ? { rss: s.rss, ics: s.ics, label: placeLabel(code) + (code === "US" ? "" : " (incl. national)") }
       : { rss: s.rssOnly, ics: s.icsOnly, label: placeLabel(code) + " (state orders only)" };
   }
-  function authorityFeed(name) {
-    var a = DATA.feeds.authorities && DATA.feeds.authorities[name];
-    return a ? { rss: a.rss, ics: a.ics, label: name } : null;
-  }
   function categoryFeed(key) {
     var c = DATA.feeds.categories && DATA.feeds.categories[key];
     return c ? { rss: c.rss, ics: c.ics, label: catLabel(key) } : null;
@@ -545,18 +575,10 @@
   function currentFeed() {
     var F = DATA.feeds;
     if (!F) return null;
-    /* No tab sets authority and category together today, but the
-       resolver covers the combination for completeness: the exact
-       authority x category feed the generator minted. */
-    if (state.authority && state.category && !state.place && !state.country) {
-      var acf = comboFeed("A||" + state.authority + "|" + state.category,
-        state.authority + " · " + catLabel(state.category));
-      if (acf) return acf;
-    }
     if (tab === "simple") {
       var vtag = simple.includeNational ? "on" : "only";
       if (simple.place && simple.category) {
-        var cf = comboFeed("S|" + vtag + "|" + simple.place + "||" + simple.category,
+        var cf = comboFeed("S|" + vtag + "|" + simple.place + "|" + simple.category,
           placeLabel(simple.place) + " · " + catLabel(simple.category) +
           (simple.includeNational ? "" : " (state orders only)"));
         if (cf) return cf;
@@ -572,37 +594,30 @@
       return F.us ? { rss: F.us.rss, ics: F.us.ics, label: "United States" } : null;
     }
     if (adv.scope === "intl") {
-      if (adv.country && adv.authority) {
-        var xf = comboFeed("C|" + adv.country + "|" + adv.authority + "|",
-          adv.country + " · " + adv.authority);
-        if (xf) return xf;
+      /* The United States' territories are its states, whose feeds
+         are the state slices. */
+      if (adv.country === "United States" && adv.territory) {
+        var usf = stateFeed(adv.territory, true);
+        if (usf) return { rss: usf.rss, ics: usf.ics, label: "United States · " + adv.territory };
+      }
+      if (adv.country && adv.territory) {
+        var tf = comboFeed("T|" + adv.country + "|" + adv.territory + "|",
+          adv.country + " · " + adv.territory);
+        if (tf) return tf;
       }
       if (adv.country) {
         var nf = countryFeed(adv.country);
         if (nf) return nf;
       }
-      if (adv.authority) {
-        var af = authorityFeed(adv.authority);
-        if (af) return af;
-      }
       return F.international ? { rss: F.international.rss, ics: F.international.ics, label: "International (incl. United States)" } : null;
     }
     /* Advanced, United States scope: the Advanced place selection
        carries the national-inclusion semantics (a presidential order
-       applies in the selected state), so state combinations resolve
-       against the "on" variant. */
-    if (adv.place && adv.authority) {
-      var pf = comboFeed("S|on|" + adv.place + "|" + adv.authority + "|",
-        placeLabel(adv.place) + " · " + adv.authority);
-      if (pf) return pf;
-    }
+       applies in the selected state), so state feeds resolve against
+       the "on" variant. */
     if (adv.place) {
       var psf = stateFeed(adv.place, true);
       if (psf) return psf;
-    }
-    if (adv.authority) {
-      var auf = authorityFeed(adv.authority);
-      if (auf) return auf;
     }
     return F.us ? { rss: F.us.rss, ics: F.us.ics, label: "United States" } : null;
   }
@@ -638,14 +653,14 @@
     return !!(simple.place || simple.category || simple.q);
   }
   function advIsSet() {
-    return adv.scope !== "us" || !!adv.place || !!adv.country || !!adv.authority;
+    return adv.scope !== "us" || !!adv.place || !!adv.country || !!adv.territory;
   }
   function advSummaryText() {
     if (!advIsSet()) return "";
     var bits = [adv.scope === "intl" ? "International" : "United States"];
     if (adv.scope === "intl" && adv.country) bits.push(adv.country);
+    if (adv.scope === "intl" && adv.territory) bits.push(adv.territory);
     if (adv.scope === "us" && adv.place) bits.push(adv.place === "US" ? "nationwide" : adv.place);
-    if (adv.authority) bits.push(adv.authority);
     return " — " + bits.join(" · ");
   }
   function simpleDescriptor() {
@@ -679,8 +694,8 @@
     } else {
       var abits = [adv.scope === "intl" ? "International (United States included)" : "United States"];
       if (adv.scope === "intl" && adv.country) abits.push(esc(adv.country));
+      if (adv.scope === "intl" && adv.territory) abits.push(esc(adv.territory));
       if (adv.scope === "us" && adv.place) abits.push(adv.place === "US" ? "nationwide" : esc(adv.place));
-      if (adv.authority) abits.push(esc(adv.authority));
       html = "<strong>Now showing:</strong> " + abits.join(" · ") + ".";
       if (simpleIsSet()) {
         html += " Your Simple selections (" + esc(simpleDescriptor()) + ") are saved but not applied while the Advanced tab is active.";
@@ -692,7 +707,8 @@
   /* The Advanced place selector's label follows its scope: states
      and territories in the United States scope, countries in the
      International scope. There are no dead controls — the one place
-     dropdown serves both scopes. */
+     dropdown serves both scopes, and the Territory dropdown appears
+     only in the International scope, under its country. */
   function updateAdvControls() {
     document.getElementById("f-adv-place-label").textContent =
       adv.scope === "intl" ? "Country" : "State / territory";
@@ -724,10 +740,9 @@
   document.querySelectorAll(".scope-switch button").forEach(function (btn) {
     btn.addEventListener("click", function () {
       adv.scope = btn.getAttribute("data-scope");
-      /* The authority list is scope-specific, so it resets; each
-         scope's place selection (state / country) is kept and
-         restored when its scope is active again. */
-      adv.authority = "";
+      /* Each scope's own selections (state / country / territory)
+         are kept and restored when its scope is active again; the
+         dropdowns are rebuilt for the new scope before the render. */
       fillFilters(); render();
     });
   });
@@ -735,18 +750,72 @@
   document.getElementById("f-adv-place").addEventListener("change", function (e) {
     /* The Advanced tab's own place selection — a state/territory in
        the United States scope, a country in the International scope;
-       the two are saved separately and never combined. The Authority
-       dropdown cascades on the place, so its options are rebuilt
-       (and a now-invalid authority selection reset) before the
+       the two are saved separately and never combined. The Territory
+       dropdown cascades on the country, so its options are rebuilt
+       (and a now-invalid territory selection reset) before the
        render. */
     if (adv.scope === "intl") { adv.country = e.target.value; } else { adv.place = e.target.value; }
     fillFilters(); render();
   });
+  document.getElementById("f-territory").addEventListener("change", function (e) { adv.territory = e.target.value; render(); });
   document.getElementById("f-nat").addEventListener("change", function (e) { simple.includeNational = e.target.checked; render(); });
-  document.getElementById("f-authority").addEventListener("change", function (e) { adv.authority = e.target.value; render(); });
   document.getElementById("f-category").addEventListener("change", function (e) { simple.category = e.target.value; render(); });
   document.getElementById("f-q").addEventListener("input", function (e) { simple.q = e.target.value; render(); });
 
+  /* Deep links (Bill, 2026-12-10): feed descriptions link to
+     <site>/?event=<record id> — the canonical base is
+     flagregister.com, and the handling is host-independent (a
+     query parameter), so the same link works on
+     flagregister.github.io. On load: find the record, switch to
+     the tab/scope that shows it, render, then open any Past Year
+     group containing its card, scroll to the card, and highlight
+     it. An unknown id simply loads the page as usual. */
+  function findEvent(id) {
+    var pools = [DATA.sections.current, DATA.sections.upcoming, DATA.sections.recent];
+    var i, j, t;
+    for (i = 0; i < pools.length; i++)
+      for (j = 0; j < pools[i].length; j++)
+        if (pools[i][j].id === id) return pools[i][j];
+    var us = DATA.pastYearUS || [];
+    for (i = 0; i < us.length; i++)
+      for (j = 0; j < (us[i].events || []).length; j++)
+        if (us[i].events[j].id === id) return us[i].events[j];
+    var countries = DATA.pastYearIntl || [];
+    for (i = 0; i < countries.length; i++) {
+      var terrs = countries[i].territories || [];
+      for (t = 0; t < terrs.length; t++)
+        for (j = 0; j < (terrs[t].events || []).length; j++)
+          if (terrs[t].events[j].id === id) return terrs[t].events[j];
+    }
+    return null;
+  }
+
+  function revealEvent(id) {
+    var nodes = document.querySelectorAll('[data-ev="' + id + '"]');
+    if (!nodes || !nodes.length) return;
+    var el = nodes[0];
+    var p = el.parentElement;
+    while (p) {
+      if (p.tagName === "DETAILS") p.open = true;
+      p = p.parentElement;
+    }
+    if (el.classList) el.classList.add("deep-linked");
+    if (el.scrollIntoView) el.scrollIntoView({ block: "center" });
+  }
+
+  var deepId = "";
+  try {
+    var loc = window.location || { search: "", hash: "" };
+    var dm = /[?&]event=([^&#]+)/.exec(loc.search || "");
+    if (dm) deepId = decodeURIComponent(dm[1]);
+    else if (loc.hash && loc.hash.indexOf("#event-") === 0) deepId = decodeURIComponent(loc.hash.slice(7));
+  } catch (e) { deepId = ""; }
+  if (deepId) {
+    var target = findEvent(deepId);
+    if (target && target.scope === "intl") { tab = "advanced"; adv.scope = "intl"; }
+  }
+
   fillFilters();
   render();
+  if (deepId) revealEvent(deepId);
 })();

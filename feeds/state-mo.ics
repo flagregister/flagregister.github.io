@@ -6,29 +6,29 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MO Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
-DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+SUMMARY:National Pearl Harbor Remembrance Day — President
+DESCRIPTION:85th anniversary of the December 7\, 1941 attack. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Half-staff: Joshua Phillip Kerr — Raytown Police Corporal\; killed November 24\, 2026\, during a SWAT operation
-DESCRIPTION:Governor of Missouri — MO. Window: 2026-12-07 to 2026-12-07. Source (official press release): https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
+SUMMARY:Joshua Phillip Kerr — Governor of Missouri
+DESCRIPTION:Raytown Police Corporal\; killed November 24\, 2026\, during a SWAT operation. Governor of Missouri — MO\, United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Law enforcement. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026 — the day of Cpl. Kerr's funeral. Note the narrower\, facility-specific scope (not a blanket statewide order). Event: https://flagregister.com/?event=mo-2026-joshua-kerr Official source: https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
 URL:https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Half-staff: Joshua Kerr — Corporal\, Raytown Police Department\; killed in the line of duty November 24\, 2026
-DESCRIPTION:Jackson County Executive\, Missouri — MO. Window: 2026-12-15 to 2026-12-15. Source (News report (KCTV via Gray News)): https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/
+SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri
+DESCRIPTION:Corporal\, Raytown Police Department\; killed in the line of duty November 24\, 2026. Jackson County Executive\, Missouri — MO\, United States. Half-staff window: 2026-12-15 to 2026-12-15. Applies to Jackson County\, Missouri. Category: Law enforcement. Notes: County echo of the Missouri governor's order for the same honoree. KCTV/Gray News report (opened and read this run\; published Nov. 30\, 2026\, reporting from Nov. 24-25) states Jackson County Executive Phil LeVota ordered all flags at Jackson County facilities lowered to half-staff through Dec. 15\, 2026\, by proclamation. No start date is stated in the reports found\, and no official Jackson County page carrying the proclamation was located. Event: https://flagregister.com/?event=watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15 Official source: https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/
 URL:https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/
 END:VEVENT
 END:VCALENDAR

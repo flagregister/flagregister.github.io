@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NY Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:Half-staff: Ron Canestrari — Former Assembly Majority Leader
-DESCRIPTION:Governor of New York — NY. Window: 2026-11-14 to 2026-11-14. Source (official press release): https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
+SUMMARY:Ron Canestrari — Governor of New York
+DESCRIPTION:Former Assembly Majority Leader. Governor of New York — NY\, United States. Half-staff window: 2026-11-14 to 2026-11-14. Category: Public official. Event: https://flagregister.com/?event=watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14 Official source: https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
 URL:https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.github.io
-DTSTAMP:20261210T132741Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261212
-SUMMARY:Half-staff: Andrea Stewart-Cousins — former New York State Senate Majority Leader and President Pro Tempore
-DESCRIPTION:Governor of New York — NY. Window: 2026-11-27 to 2026-12-11. Source (governor press release): https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
+SUMMARY:Andrea Stewart-Cousins — Governor of New York
+DESCRIPTION:former New York State Senate Majority Leader and President Pro Tempore. Governor of New York — NY\, United States. Half-staff window: 2026-11-27 to 2026-12-11. Category: Public official. Notes: Governor Hochul first directed flags to half-staff on Nov. 27\, 2026\, after Stewart-Cousins' death (Governor's office gives Nov. 26\, 2026\, age 76). Her Dec. 6\, 2026 announcement of the Dec. 9 lying-in-state at the State Capitol and Dec. 10 public memorial confirmed flags will remain at half-staff through sunset on December 11\, 2026. Event: https://flagregister.com/?event=watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27 Official source: https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
 URL:https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
 END:VEVENT
 END:VCALENDAR

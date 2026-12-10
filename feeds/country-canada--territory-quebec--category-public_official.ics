@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Canada · Quebec · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.github.io
+DTSTAMP:20261210T142910Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261215
+SUMMARY:L. Yves Fortier — Canadian Heritage
+DESCRIPTION:former federal cabinet minister\, died December 6\, 2026. Government of Canada — Department of Canadian Heritage — Quebec\, Canada. Half-staff window: 2026-12-09 to 2026-12-14. Category: Public official. Notes: Section 7 notice. A further sunrise-to-sunset lowering in Montréal and on the Peace Tower will occur on the day of the funeral/memorial service\, date to be determined. Event: https://flagregister.com/?event=intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09 Official source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+END:VEVENT
+END:VCALENDAR

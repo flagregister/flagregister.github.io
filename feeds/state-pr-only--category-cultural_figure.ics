@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — PR · Cultural figure Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.github.io
-DTSTAMP:20261210T135719Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Half-staff: Alfredo “El Salsero” Escalera — former world boxing champion
-DESCRIPTION:Governor of Puerto Rico — PR. Window: 2026-12-07 to 2026-12-07. Source (news report): https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349
+SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico
+DESCRIPTION:former world boxing champion. Governor of Puerto Rico — PR\, United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Cultural figure. Notes: Governor Jenniffer González Colón decreed Monday\, December 7\, 2026 an official day of mourning for Escalera\, who died November 28\, 2026 at 74\; flags fly at half-staff that day in his memory. Wake Dec 6 in Caguas\; burial Dec 7 at Borinquen Memorial II. Reported by news.pr from El Nuevo Día\; the first Puerto Rico (territorial governor) order in the store. Event: https://flagregister.com/?event=pr-2026-alfredo-escalera Official source: https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349
 URL:https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349
 END:VEVENT
 END:VCALENDAR

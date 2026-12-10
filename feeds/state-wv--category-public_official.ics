@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — WV · Public official Half-Staff Events
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-statewide@flagregister.github.io
-DTSTAMP:20261210T135719Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261114
-SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator
-DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-06 to 2026-11-13. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
+SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
+DESCRIPTION:former Governor of West Virginia and U.S. Senator. Governor of West Virginia — WV\, United States. Half-staff window: 2026-11-06 to 2026-11-13. Category: Public official. Notes: The Governor's release is undated\; news reports date the proclamation to Friday\, November 6\, 2026. A separate funeral-day order for the Capitol Complex followed on November 23 — see the companion record. Event: https://flagregister.com/?event=wv-2026-rockefeller-statewide Official source: https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
 URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
 END:VEVENT
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-funeral@flagregister.github.io
-DTSTAMP:20261210T135719Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator (funeral-day order)
-DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-23 to 2026-11-23. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
+DTSTAMP:20261210T142910Z
+DTSTART:20261123T110000
+DTEND:20261123T235959
+SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
+DESCRIPTION:former Governor of West Virginia and U.S. Senator (funeral-day order). Governor of West Virginia — WV\, United States. Half-staff window: 2026-11-23 to 2026-11-23. Category: Public official. Notes: Second order\, for the day of Rockefeller's funeral service at Washington National Cathedral. Kept separate from the statewide November 6–13 order\; the two releases differ in scope and details. Event: https://flagregister.com/?event=wv-2026-rockefeller-funeral Official source: https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
 URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
 END:VEVENT
 END:VCALENDAR

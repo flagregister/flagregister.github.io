@@ -6,29 +6,29 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — United States · Service member Half-Staff Events
 BEGIN:VEVENT
 UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.github.io
-DTSTAMP:20261210T135719Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261128
-SUMMARY:Half-staff: Sarah Beckstrom and Andrew Wolfe — Sgt. and Staff Sgt.\; WV National Guard
-DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-26 to 2026-11-27. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
+SUMMARY:Sarah Beckstrom and Andrew Wolfe — Governor of West Virginia
+DESCRIPTION:Sgt. and Staff Sgt.\; WV National Guard. Governor of West Virginia — WV\, United States. Half-staff window: 2026-11-26 to 2026-11-27. Category: Service member. Notes: Thanksgiving Day lowering marking one year since the Nov 26\, 2025 attack on the two Guard members in Washington\, D.C. Event: https://flagregister.com/?event=watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26 Official source: https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
 URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
 END:VEVENT
 BEGIN:VEVENT
 UID:wi-2026-kenneth-gift@flagregister.github.io
-DTSTAMP:20261210T135719Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:Half-staff: Kenneth Mace Gift — U.S. Navy Boatswain's Mate Second Class\; killed at Pearl Harbor\; remains identified and buried December 1\, 2026\, in Blanchardville\, WI
-DESCRIPTION:Governor of Wisconsin — WI. Window: 2026-12-01 to 2026-12-01. Source (official executive order page (Wisconsin Dept. of Military Affairs)): https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/
+SUMMARY:Kenneth Mace Gift — Governor of Wisconsin
+DESCRIPTION:U.S. Navy Boatswain's Mate Second Class\; killed at Pearl Harbor\; remains identified and buried December 1\, 2026\, in Blanchardville\, WI. Governor of Wisconsin — WI\, United States. Half-staff window: 2026-12-01 to 2026-12-01. Category: Service member. Notes: Executive Order #307. Issued ahead of the December 1 burial (the DMA page was published November 30\, 2026). Event: https://flagregister.com/?event=wi-2026-kenneth-gift Official source: https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/
 URL:https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1@flagregister.github.io
-DTSTAMP:20261210T135719Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Half-staff: William A. Gervais Jr. — PFC\, U.S. Army\, WWII Ranger\, MIA December 7\, 1944\; laid to rest December 7\, 2026\, in Bourne
-DESCRIPTION:Governor of Massachusetts — MA. Window: 2026-12-07 to 2026-12-07. Source (official flag notification (municipal relay of governor's order)): http://www.westfordma.gov/m/newsflash/Home/Detail/2811
+SUMMARY:William A. Gervais Jr. — Governor of Massachusetts
+DESCRIPTION:PFC\, U.S. Army\, WWII Ranger\, MIA December 7\, 1944\; laid to rest December 7\, 2026\, in Bourne. Governor of Massachusetts — MA\, United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Service member. Notes: Concurrent with the Pearl Harbor Remembrance Day order. Source: City of Westford notification of the Governor's order. Event: https://flagregister.com/?event=watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1 Official source: http://www.westfordma.gov/m/newsflash/Home/Detail/2811
 URL:http://www.westfordma.gov/m/newsflash/Home/Detail/2811
 END:VEVENT
 END:VCALENDAR

@@ -6,74 +6,74 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Law enforcement Half-Staff Events
 BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261113
-SUMMARY:Half-staff: Thomas Denton — LAPD Officer\; died November 5\, 2026\, in an on-duty training exercise
-DESCRIPTION:Governor of California — CA. Window: 2026-11-06 to open-ended (no end date announced). Source (official press release): https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
+DTEND;VALUE=DATE:20261107
+SUMMARY:Thomas Denton — Governor of California
+DESCRIPTION:LAPD Officer\; died November 5\, 2026\, in an on-duty training exercise. Governor of California — CA\, United States. Half-staff window: 2026-11-06 to open-ended (no end date announced). Category: Law enforcement. Notes: Denton\, 46\, a 20-year LAPD Metropolitan Division officer. The opened release states flags will be flown at half-staff at the Capitol but gives no explicit lowering date — dates left null/open. Event: https://flagregister.com/?event=watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor- Official source: https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
 URL:https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-SUMMARY:Half-staff: Nick Graham — Lakewood Police Agent
-DESCRIPTION:Governor of Colorado — CO. Window: 2026-11-12 to 2026-11-12. Source (official press release): http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
+SUMMARY:Nick Graham — Governor of Colorado
+DESCRIPTION:Lakewood Police Agent. Governor of Colorado — CO\, United States. Half-staff window: 2026-11-12 to 2026-11-12. Category: Law enforcement. Notes: Killed in the line of duty\; half-staff on day of his memorial (Coloradoan lists Nov 12\; official release says memorial day\, until sunset). Event: https://flagregister.com/?event=watch-lakewood-police-agent-nick-graham-governor-2026-11-12 Official source: http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
 URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
-SUMMARY:Half-staff: Devin James — Sgt.\, Greene County Sheriff's Office
-DESCRIPTION:Governor of North Carolina — NC. Window: 2026-11-15 to 2026-11-15. Source (official press release): https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
+SUMMARY:Devin James — Governor of North Carolina
+DESCRIPTION:Sgt.\, Greene County Sheriff's Office. Governor of North Carolina — NC\, United States. Half-staff window: 2026-11-15 to 2026-11-15. Category: Law enforcement. Notes: Died assisting Farmville police in a vehicle chase\; also on opened NC DOA listing. Event: https://flagregister.com/?event=watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15 Official source: https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
 URL:https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
-SUMMARY:Half-staff: Craig Bell — Elko New Market Police Chief and Emergency Management Director\; killed December 4\, 2026\, off duty\, confronting a prowler in Minneapolis
-DESCRIPTION:Governor of Minnesota — MN. Window: 2026-12-04 to 2026-12-09. Source (official bulletin (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
+SUMMARY:Craig Bell — Governor of Minnesota
+DESCRIPTION:Elko New Market Police Chief and Emergency Management Director\; killed December 4\, 2026\, off duty\, confronting a prowler in Minneapolis. Governor of Minnesota — MN\, United States. Half-staff window: 2026-12-04 to 2026-12-09. Category: Law enforcement. Notes: RESOLVED open-ended order: the order took effect immediately on December 4\, 2026\, and stated no end date. End resolved from the matching obituary: Gill Brothers Funeral and Cremation Services' obituary page for Craig Alan Bell (opened this run) lists a funeral service on Wednesday\, December 9\, 2026\, at 12:00 p.m. at Mount Olivet Lutheran Church\, Minneapolis (visitation Dec. 8 at Gill Brothers and Dec. 9 at the church). The obituary was published/reported within the 14-day window after the December 4\, 2026 proclamation (KFGO reported the Gill Brothers funeral details on December 7\, 2026\; window runs through December 18\, 2026). December 9\, 2026 is therefore the verified end\, through sunset that day. Original proclamation sourceUrl retained. Event: https://flagregister.com/?event=mn-2026-craig-bell Official source: https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
-SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026
-DESCRIPTION:Borough of Fair Haven\, New Jersey — NJ. Window: 2026-12-05 to 2026-12-16. Source (official press release): https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
+SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
+DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026. Borough of Fair Haven\, New Jersey — NJ\, United States. Half-staff window: 2026-12-05 to 2026-12-16. Applies to Fair Haven\, New Jersey. Category: Law enforcement. Notes: RESOLVED open-ended order: Borough notice posted Dec. 5\, 2026\, 2:36 p.m. said Fair Haven flags would remain at half-staff until Officer Sands is laid to rest. His funeral was subsequently set for Wednesday\, December 16\, 2026 (visitation 10 a.m.-2 p.m. and funeral Mass 2 p.m. at St. Mary of the Pines\, Stafford\, per Wood Funeral Home obituary reported by Asbury Park Press and NorthJersey.com on Dec. 7\, 2026)\, so Dec. 16\, 2026 is the verified laid-to-rest end date\, through sunset that day. Event: https://flagregister.com/?event=watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05 Official source: https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
 URL:https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
 END:VEVENT
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Half-staff: Joshua Phillip Kerr — Raytown Police Corporal\; killed November 24\, 2026\, during a SWAT operation
-DESCRIPTION:Governor of Missouri — MO. Window: 2026-12-07 to 2026-12-07. Source (official press release): https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
+SUMMARY:Joshua Phillip Kerr — Governor of Missouri
+DESCRIPTION:Raytown Police Corporal\; killed November 24\, 2026\, during a SWAT operation. Governor of Missouri — MO\, United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Law enforcement. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026 — the day of Cpl. Kerr's funeral. Note the narrower\, facility-specific scope (not a blanket statewide order). Event: https://flagregister.com/?event=mo-2026-joshua-kerr Official source: https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
 URL:https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Half-staff: Joshua Kerr — Corporal\, Raytown Police Department\; killed in the line of duty November 24\, 2026
-DESCRIPTION:Jackson County Executive\, Missouri — MO. Window: 2026-12-15 to 2026-12-15. Source (News report (KCTV via Gray News)): https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/
+SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri
+DESCRIPTION:Corporal\, Raytown Police Department\; killed in the line of duty November 24\, 2026. Jackson County Executive\, Missouri — MO\, United States. Half-staff window: 2026-12-15 to 2026-12-15. Applies to Jackson County\, Missouri. Category: Law enforcement. Notes: County echo of the Missouri governor's order for the same honoree. KCTV/Gray News report (opened and read this run\; published Nov. 30\, 2026\, reporting from Nov. 24-25) states Jackson County Executive Phil LeVota ordered all flags at Jackson County facilities lowered to half-staff through Dec. 15\, 2026\, by proclamation. No start date is stated in the reports found\, and no official Jackson County page carrying the proclamation was located. Event: https://flagregister.com/?event=watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15 Official source: https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/
 URL:https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.github.io
-DTSTAMP:20261210T133937Z
+DTSTAMP:20261210T142910Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026
-DESCRIPTION:Governor of New Jersey — NJ. Window: 2026-12-16 to 2026-12-16. Source (official press release): https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
+SUMMARY:Evan Sands — Governor of New Jersey
+DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026. Governor of New Jersey — NJ\, United States. Half-staff window: 2026-12-16 to 2026-12-16. Category: Law enforcement. Notes: Update/correction to the previously news-sourced record for the same announcement: Governor Sherrill's official nj.gov announcement dated Dec. 7\, 2026 confirms she will sign an Executive Order directing flags to be flown at half-staff in honor of Officer Evan Sands on December 16\, the day of his funeral. Official page opened and read this run. Event: https://flagregister.com/?event=watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16 Official source: https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
 URL:https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
 END:VEVENT
 END:VCALENDAR
