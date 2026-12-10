@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Dominican Republic Half-Staff Events
 BEGIN:VEVENT
 UID:intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition@flagregister.com
-DTSTAMP:20261210T154626Z
+DTSTAMP:20261210T160714Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261128
 SUMMARY:Delio Gómez Ochoa — President of the Dominican Republic
-DESCRIPTION:Presidente Luis Abinader dispone tres días de duelo por fallecimiento del héroe nacional Delio Gómez Ochoa. President of the Dominican Republic — Dominican Republic. Half-staff window: 2026-11-25 to 2026-11-27. Category: Service member. Notes: Decree 840-26 declared three days of duelo oficial (25–27 November 2026) for Gómez Ochoa\, who died in Havana aged 97. (Some news reports misprint the decree number as '840-36'\; the Presidencia version is 840-26.) Event: https://flagregister.com/?event=intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition Official source: https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional
+DESCRIPTION:Presidente Luis Abinader dispone tres días de duelo por fallecimiento del héroe nacional Delio Gómez Ochoa. President of the Dominican Republic — Dominican Republic. Half-staff window: 2026-11-25 to 2026-11-27. Category: Service member. Notes: Decree 840-26 declared three days of duelo oficial (25–27 November 2026) for Gómez Ochoa\, who died in Havana aged 97. (Some news reports misprint the decree number as '840-36'\; the Presidencia version is 840-26.) Event: https://flagregister.com/event/intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition.html Official source: https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional
 URL:https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional
 END:VEVENT
 END:VCALENDAR

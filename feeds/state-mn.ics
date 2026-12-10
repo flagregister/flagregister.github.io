@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MN Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.com
-DTSTAMP:20261210T154626Z
+DTSTAMP:20261210T160714Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Craig Bell — Governor of Minnesota
-DESCRIPTION:Governor Walz Orders Flags at Half-Staff to Honor Elko New Market Police Chief Craig Bell. Governor of Minnesota — MN\, United States. Half-staff window: 2026-12-04 to 2026-12-09. Category: Law enforcement. Notes: RESOLVED open-ended order: the order took effect immediately on December 4\, 2026\, and stated no end date. End resolved from the matching obituary: Gill Brothers Funeral and Cremation Services' obituary page for Craig Alan Bell (opened this run) lists a funeral service on Wednesday\, December 9\, 2026\, at 12:00 p.m. at Mount Olivet Lutheran Church\, Minneapolis (visitation Dec. 8 at Gill Brothers and Dec. 9 at the church). The obituary was published/reported within the 14-day window after the December 4\, 2026 proclamation (KFGO reported the Gill Brothers funeral details on December 7\, 2026\; window runs through December 18\, 2026). December 9\, 2026 is therefore the verified end\, through sunset that day. Original proclamation sourceUrl retained. Event: https://flagregister.com/?event=mn-2026-craig-bell Official source: https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
+DESCRIPTION:Governor Walz Orders Flags at Half-Staff to Honor Elko New Market Police Chief Craig Bell. Governor of Minnesota — MN\, United States. Half-staff window: 2026-12-04 to 2026-12-09. Category: Law enforcement. Notes: RESOLVED open-ended order: the order took effect immediately on December 4\, 2026\, and stated no end date. End resolved from the matching obituary: Gill Brothers Funeral and Cremation Services' obituary page for Craig Alan Bell (opened this run) lists a funeral service on Wednesday\, December 9\, 2026\, at 12:00 p.m. at Mount Olivet Lutheran Church\, Minneapolis (visitation Dec. 8 at Gill Brothers and Dec. 9 at the church). The obituary was published/reported within the 14-day window after the December 4\, 2026 proclamation (KFGO reported the Gill Brothers funeral details on December 7\, 2026\; window runs through December 18\, 2026). December 9\, 2026 is therefore the verified end\, through sunset that day. Original proclamation sourceUrl retained. Event: https://flagregister.com/event/mn-2026-craig-bell.html Official source: https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T154626Z
+DTSTAMP:20261210T160714Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
-DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/event/us-2026-pearl-harbor.html Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 END:VEVENT
 END:VCALENDAR

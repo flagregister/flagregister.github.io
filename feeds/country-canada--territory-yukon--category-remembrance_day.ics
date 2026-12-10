@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Canada · Yukon · Remembrance day Half-Staff Events
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.com
-DTSTAMP:20261210T154626Z
+DTSTAMP:20261210T160714Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Remembrance Day — Canadian Heritage
-DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-11-11 to 2026-11-11. Category: Remembrance day. Notes: Standing annual half-masting under Section 11 of the Rules for Half-masting the National Flag of Canada. Collected in the international collection\; shown in the Space only under the International or All scope. Event: https://flagregister.com/?event=ca-2026-11-11-remembrance-day Official source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-11-11 to 2026-11-11. Category: Remembrance day. Notes: Standing annual half-masting under Section 11 of the Rules for Half-masting the National Flag of Canada. Collected in the international collection\; shown in the Space only under the International or All scope. Event: https://flagregister.com/event/ca-2026-11-11-remembrance-day.html Official source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
 URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.com
-DTSTAMP:20261210T154626Z
+DTSTAMP:20261210T160714Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Canadian Heritage
-DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-12-06 to 2026-12-06. Category: Remembrance day. Notes: Standing annual half-masting under Section 11 of the Rules for Half-masting the National Flag of Canada\, marking the December 6\, 1989 murders of 14 women at École Polytechnique de Montréal. Collected in the international collection\; shown in the Space only under the International or All scope. Event: https://flagregister.com/?event=ca-2026-12-06-violence-against-women Official source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-12-06 to 2026-12-06. Category: Remembrance day. Notes: Standing annual half-masting under Section 11 of the Rules for Half-masting the National Flag of Canada\, marking the December 6\, 1989 murders of 14 women at École Polytechnique de Montréal. Collected in the international collection\; shown in the Space only under the International or All scope. Event: https://flagregister.com/event/ca-2026-12-06-violence-against-women.html Official source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
 URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
 END:VEVENT
 END:VCALENDAR

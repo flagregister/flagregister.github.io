@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put Flag Register on your site — Flag Register</title>
+<meta name="description" content="Embed the Flag Register half-staff status card — United States or any state or territory — on your site with one iframe snippet.">
+<link rel="canonical" href="https://flagregister.com/widget.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Flag Register">
+<meta property="og:title" content="Put Flag Register on your site — Flag Register">
+<meta property="og:description" content="Embed the Flag Register half-staff status card — United States or any state or territory — on your site with one iframe snippet.">
+<meta property="og:url" content="https://flagregister.com/widget.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Put Flag Register on your site — Flag Register">
+<meta name="twitter:description" content="Embed the Flag Register half-staff status card — United States or any state or territory — on your site with one iframe snippet.">
+<link rel="icon" type="image/svg+xml" href="assets/mark-c.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <img class="mark" src="assets/mark-c-reversed.svg" alt="Flag Register mark — a register page with a flag at half-staff">
+    <div>
+      <p class="wordmark">Flag Register</p>
+      <p class="tagline">Every lowering, on the record.</p>
+    </div>
+    <nav>
+      <a href="index.html">The Register</a>
+      <a href="calendar.html">Flag Calendar</a>
+      <a href="flag-code.html">Flag Code</a>
+      <a href="widget.html">Widget</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h1>Put Flag Register on your site</h1>
+    <p>The Flag Register status widget is a small, self-contained card that shows whether flags are at half-staff right now for the United States or for one state or territory — and, when they are, for whom and through what date, with a link to the record. It is built for the people who fly flags and the people who answer for them: <strong>municipalities, schools, veterans' posts, and newsrooms</strong>. It updates with the register, four times a day, and asks nothing of your page — no script, no account, no fee.</p>
+    <h2>Preview</h2>
+    <div class="widget-previews">
+      <div><h3>United States</h3><iframe src="widget/us.html" width="360" height="190" style="border:0;max-width:100%" title="Flag status — United States" loading="lazy"></iframe></div>
+      <div><h3>Illinois</h3><iframe src="widget/il.html" width="360" height="190" style="border:0;max-width:100%" title="Flag status — Illinois" loading="lazy"></iframe></div>
+    </div>
+    <h2>Get the code</h2>
+    <p><label for="w-place">Place:</label>
+    <select id="w-place"><option value="us" selected>United States</option><option value="ak">Alaska</option><option value="al">Alabama</option><option value="ar">Arkansas</option><option value="az">Arizona</option><option value="ca">California</option><option value="co">Colorado</option><option value="ct">Connecticut</option><option value="de">Delaware</option><option value="fl">Florida</option><option value="ga">Georgia</option><option value="hi">Hawaii</option><option value="ia">Iowa</option><option value="id">Idaho</option><option value="il">Illinois</option><option value="in">Indiana</option><option value="ks">Kansas</option><option value="ky">Kentucky</option><option value="la">Louisiana</option><option value="ma">Massachusetts</option><option value="md">Maryland</option><option value="me">Maine</option><option value="mi">Michigan</option><option value="mn">Minnesota</option><option value="mo">Missouri</option><option value="ms">Mississippi</option><option value="mt">Montana</option><option value="nc">North Carolina</option><option value="nd">North Dakota</option><option value="ne">Nebraska</option><option value="nh">New Hampshire</option><option value="nj">New Jersey</option><option value="nm">New Mexico</option><option value="nv">Nevada</option><option value="ny">New York</option><option value="oh">Ohio</option><option value="ok">Oklahoma</option><option value="or">Oregon</option><option value="pa">Pennsylvania</option><option value="pr">Puerto Rico</option><option value="ri">Rhode Island</option><option value="sc">South Carolina</option><option value="sd">South Dakota</option><option value="tn">Tennessee</option><option value="tx">Texas</option><option value="ut">Utah</option><option value="va">Virginia</option><option value="vt">Vermont</option><option value="wa">Washington</option><option value="wi">Wisconsin</option><option value="wv">West Virginia</option><option value="wy">Wyoming</option></select></p>
+    <p>Copy this snippet into your page where the card should appear:</p>
+    <p><textarea id="w-snippet" rows="3" readonly style="width:100%"></textarea></p>
+    <p><button type="button" id="w-copy" class="mini-btn">Copy snippet</button> <span id="w-copied" role="status"></span></p>
+    <p class="note">The card is responsive: it fills the width you give it up to its natural size. Suggested size is 340–420 px wide and about 180–220 px tall; if a long order list runs taller, allow the frame more height or let it scroll — the card itself never loads scripts or external files.</p>
+    <script>
+    (function () {
+      var sel = document.getElementById("w-place"), ta = document.getElementById("w-snippet");
+      function update() {
+        var code = sel.value, name = sel.options[sel.selectedIndex].text;
+        ta.value = '<iframe src="https://flagregister.com/widget/' + code + '.html" width="360" height="200" style="border:0;max-width:100%" title="Flag status — ' + name + '" loading="lazy"></iframe>';
+      }
+      sel.addEventListener("change", update); update();
+      document.getElementById("w-copy").addEventListener("click", function () {
+        ta.select();
+        var done = function () { document.getElementById("w-copied").textContent = "Copied."; };
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(ta.value).then(done, done); }
+        else { document.execCommand("copy"); done(); }
+      });
+    })();
+    </script>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Flag Register — every lowering, on the record. Register current as of December 10, 2026. <a href="index.html">The Register</a> · <a href="about.html">About</a></p>
+  </div>
+</footer>
+</body>
+</html>
