@@ -1,4 +1,4 @@
-# Flag Register — flagregister.github.io
+# Flag Register — flagregister.com
 
 The public register of half-staff / half-mast flag events. Every lowering, on the record.
 
