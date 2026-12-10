@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of Rhode Island · Firefighters Half-Staff Events
+BEGIN:VEVENT
+UID:watch-francesco-capaldi-jr-south-kingstown-fire-captain-iaff-local-3365-died-after-a-medical-event-on-duty-governor-2026-11-30@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261207
+SUMMARY:Half-staff: Francesco Capaldi Jr. — South Kingstown Fire Captain (IAFF Local 3365)\, died after a medical event on duty
+DESCRIPTION:Governor of Rhode Island — RI. Window: 2026-11-30 to 2026-12-06 (end date unconfirmed). Source (official press release): https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-honor-fallen-fire-captain-francesco-capaldi-jr
+URL:https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-honor-fallen-fire-captain-francesco-capaldi-jr
+END:VEVENT
+END:VCALENDAR

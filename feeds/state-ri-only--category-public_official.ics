@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — RI · Public official Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-paul-macdonald-longtime-rhode-island-labor-union-leader-lowered-on-the-day-he-was-laid-to-rest-governor-2026-12-04@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Half-staff: Paul MacDonald — longtime Rhode Island labor union leader\; lowered on the day he was laid to rest
+DESCRIPTION:Governor of Rhode Island — RI. Window: 2026-12-04 to 2026-12-04. Source (official press release): https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be-lowered-honor-paul-macdonald
+URL:https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be-lowered-honor-paul-macdonald
+END:VEVENT
+END:VCALENDAR

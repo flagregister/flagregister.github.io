@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Australia · Remembrance day Half-Staff Events
+BEGIN:VEVENT
+UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Half-staff: Remembrance Day — commemoration of Australians who died or suffered in wars\, conflicts and peace operations
+DESCRIPTION:Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Window: 2026-11-11 to 2026-11-11. Source (official flag network announcement): https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-11
+URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-11
+END:VEVENT
+END:VCALENDAR

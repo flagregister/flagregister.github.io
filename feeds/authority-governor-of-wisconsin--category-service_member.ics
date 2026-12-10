@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of Wisconsin · Service member Half-Staff Events
+BEGIN:VEVENT
+UID:wi-2026-kenneth-gift@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Half-staff: Kenneth Mace Gift — U.S. Navy Boatswain's Mate Second Class\; killed at Pearl Harbor\; remains identified and buried December 1\, 2026\, in Blanchardville\, WI
+DESCRIPTION:Governor of Wisconsin — WI. Window: 2026-12-01 to 2026-12-01. Source (official executive order page (Wisconsin Dept. of Military Affairs)): https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/
+URL:https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/
+END:VEVENT
+END:VCALENDAR

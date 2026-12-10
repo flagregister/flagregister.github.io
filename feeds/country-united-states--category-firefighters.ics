@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — United States · Firefighters Half-Staff Events
+BEGIN:VEVENT
+UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261117
+SUMMARY:Half-staff: Joseph Wyatt Gates — Raft River Firefighter\; died in the line of duty in Cassia County
+DESCRIPTION:Governor of Idaho — ID. Window: 2026-11-05 to 2026-11-16. Source (official bulletin (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
+URL:https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-francesco-capaldi-jr-south-kingstown-fire-captain-iaff-local-3365-died-after-a-medical-event-on-duty-governor-2026-11-30@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261207
+SUMMARY:Half-staff: Francesco Capaldi Jr. — South Kingstown Fire Captain (IAFF Local 3365)\, died after a medical event on duty
+DESCRIPTION:Governor of Rhode Island — RI. Window: 2026-11-30 to 2026-12-06 (end date unconfirmed). Source (official press release): https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-honor-fallen-fire-captain-francesco-capaldi-jr
+URL:https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-honor-fallen-fire-captain-francesco-capaldi-jr
+END:VEVENT
+END:VCALENDAR

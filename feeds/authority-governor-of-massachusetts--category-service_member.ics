@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of Massachusetts · Service member Half-Staff Events
+BEGIN:VEVENT
+UID:watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: William A. Gervais Jr. — PFC\, U.S. Army\, WWII Ranger\, MIA December 7\, 1944\; laid to rest December 7\, 2026\, in Bourne
+DESCRIPTION:Governor of Massachusetts — MA. Window: 2026-12-07 to 2026-12-07. Source (official flag notification (municipal relay of governor's order)): http://www.westfordma.gov/m/newsflash/Home/Detail/2811
+URL:http://www.westfordma.gov/m/newsflash/Home/Detail/2811
+END:VEVENT
+END:VCALENDAR

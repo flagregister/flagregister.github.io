@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Flag Register — FL · Governor of Florida Half-Staff Events (state orders only)</title>
+<link>https://flagregister.github.io/</link>
+<atom:link href="https://flagregister.github.io/feeds/state-fl-only--authority-governor-of-florida.xml" rel="self" type="application/rss+xml"/>
+<description>Verified half-staff events for FL ordered or announced by Governor of Florida (state orders only).</description>
+<lastBuildDate>Thu, 10 Dec 2026 13:57:19 +0000</lastBuildDate>
+<item>
+<title>National Pearl Harbor Remembrance Day — 85th anniversary of the December 7, 1941 attack</title>
+<link>https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/</link>
+<guid isPermaLink="false">us-2026-pearl-harbor</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>President of the United States — US. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/</description>
+</item>
+<item>
+<title>Naval Air Station Pensacola Remembrance Day — victims of the December 6, 2019 terrorist attack (ENS Joshua K. Watson, Airman Mohammed S. Haitham, Airman Apprentice Cameron S. Walters)</title>
+<link>https://flgov.com/eog/node/7060</link>
+<guid isPermaLink="false">fl-2026-nas-pensacola</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>Governor of Florida — FL. Half-staff window: 2026-12-06 to 2026-12-06. Category: Remembrance day. Source: https://flgov.com/eog/node/7060</description>
+</item>
+</channel>
+</rss>

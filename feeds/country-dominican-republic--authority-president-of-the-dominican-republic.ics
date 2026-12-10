@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Dominican Republic · President of the Dominican Republic Half-Staff Events
+BEGIN:VEVENT
+UID:intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261128
+SUMMARY:Half-staff: Delio Gómez Ochoa — Dominican National Hero and commander of the 14 June 1959 Constanza\, Maimón and Estero Hondo expedition
+DESCRIPTION:President of the Dominican Republic — Dominican Republic. Window: 2026-11-25 to 2026-11-27. Source (official press release (Presidencia)): https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional
+URL:https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional
+END:VEVENT
+END:VCALENDAR

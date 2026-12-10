@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Greece · Hellenic Fire Service Half-Staff Events
+BEGIN:VEVENT
+UID:intl-ilias-valatsos-and-giorgos-zympidis-firefighters-of-the-10th-fire-station-athens-killed-on-14-november-2026-in-the-zefyr@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261121
+SUMMARY:Half-staff: Ilias Valatsos and Giorgos Zympidis — firefighters of the 10th Fire Station\, Athens\, killed on 14 November 2026 in the Zefyri building fire
+DESCRIPTION:Hellenic Fire Service — Greece. Window: 2026-11-14 to open-ended (no end date announced). Source (report tracking the official Hellenic Fire Service announcements): https://www.appistos.gr/en/zefyri-pyrkagia-pyrosvestes-ekab-14-noemvriou-2026.html
+URL:https://www.appistos.gr/en/zefyri-pyrkagia-pyrosvestes-ekab-14-noemvriou-2026.html
+END:VEVENT
+END:VCALENDAR

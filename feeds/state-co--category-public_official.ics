@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — CO · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Half-staff: Melissa Hart — Former Colorado Supreme Court Justice
+DESCRIPTION:Governor of Colorado — CO. Window: 2026-11-20 to 2026-11-20. Source (official press release): http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
+URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
+END:VEVENT
+END:VCALENDAR

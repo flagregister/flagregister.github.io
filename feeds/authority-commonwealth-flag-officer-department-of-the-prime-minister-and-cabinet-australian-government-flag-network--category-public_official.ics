@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:intl-mrs-patricia-pat-miller-ao-central-australian-leader-and-former-deputy-of-the-administrator-of-the-nt-state-funeral-2026@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Half-staff: Patricia 'Pat' Miller — Central Australian leader and former Deputy of the Administrator of the NT\, State Funeral
+DESCRIPTION:Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Window: 2026-11-30 to 2026-11-30. Source (official flag network announcement): https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-30
+URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-30
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-the-honourable-dr-sharman-stone-am-former-federal-member-for-murray-1996-2016-and-former-minister-for-workforce-particip@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Half-staff: Sharman Stone — former federal Member for Murray (1996–2016) and former Minister for Workforce Participation\; State Memorial Service Dec. 10\, 2026\, Shepparton\, Victoria
+DESCRIPTION:Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Window: 2026-12-10 to 2026-12-10. Source (official flag network announcement to Flag Marshals): http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED
+URL:http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of Virginia · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Half-staff: George William Whitehurst — Former U.S. Congressman
+DESCRIPTION:Governor of Virginia — VA. Window: 2026-11-14 to 2026-11-14. Source (official press release): https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
+URL:https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
+END:VEVENT
+END:VCALENDAR

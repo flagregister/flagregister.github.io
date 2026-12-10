@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of West Virginia · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:wv-2026-rockefeller-statewide@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261114
+SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-06 to 2026-11-13. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-2026-rockefeller-funeral@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator (funeral-day order)
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-23 to 2026-11-23. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
+END:VEVENT
+END:VCALENDAR

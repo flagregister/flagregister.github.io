@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — United States · Cultural figure Half-Staff Events
+BEGIN:VEVENT
+UID:ca-2026-dolores-huerta@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Half-staff: Dolores Huerta — civil rights leader (order for her laying to rest)
+DESCRIPTION:Governor of California — CA. Window: 2026-11-16 to 2026-11-16. Source (official press release): https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/
+URL:https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/
+END:VEVENT
+BEGIN:VEVENT
+UID:pr-2026-alfredo-escalera@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: Alfredo “El Salsero” Escalera — former world boxing champion
+DESCRIPTION:Governor of Puerto Rico — PR. Window: 2026-12-07 to 2026-12-07. Source (news report): https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349
+URL:https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349
+END:VEVENT
+END:VCALENDAR

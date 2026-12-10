@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — AK · Governor of Alaska Half-Staff Events
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Half-staff: Ken Lancaster — former Alaska State Representative
+DESCRIPTION:Governor of Alaska — AK. Window: 2026-12-08 to 2026-12-08. Source (official governor press release): https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
+URL:https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
+END:VEVENT
+END:VCALENDAR

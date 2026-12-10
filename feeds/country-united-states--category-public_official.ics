@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — United States · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:wv-2026-rockefeller-statewide@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261114
+SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-06 to 2026-11-13. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-dennis-c-mccoy-former-state-delegate-district-44-1975-1986-funeral-service-day-governor-2026-11-12@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Half-staff: Dennis C. McCoy — former State Delegate (District 44\, 1975–1986)\; funeral service day
+DESCRIPTION:Governor of Maryland — MD. Window: 2026-11-12 to 2026-11-12. Source (official flag status archive (Maryland Secretary of State)): https://sos.maryland.gov/Pages/Services/PastFlagStatus.aspx?PageFirstRow=93
+URL:https://sos.maryland.gov/Pages/Services/PastFlagStatus.aspx?PageFirstRow=93
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Half-staff: Raymond Sarcletti — Former State Representative and Senator
+DESCRIPTION:Governor of Wyoming — WY. Window: 2026-11-13 to 2026-11-13. Source (official press release (archive of governor's office emails)): https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
+URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Half-staff: Ron Canestrari — Former Assembly Majority Leader
+DESCRIPTION:Governor of New York — NY. Window: 2026-11-14 to 2026-11-14. Source (official press release): https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
+URL:https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Half-staff: George William Whitehurst — Former U.S. Congressman
+DESCRIPTION:Governor of Virginia — VA. Window: 2026-11-14 to 2026-11-14. Source (official press release): https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
+URL:https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Half-staff: John Reilly — Former State Representative
+DESCRIPTION:Governor of Michigan — MI. Window: 2026-11-19 to 2026-11-19. Source (official press release (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
+URL:https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Half-staff: Melissa Hart — Former Colorado Supreme Court Justice
+DESCRIPTION:Governor of Colorado — CO. Window: 2026-11-20 to 2026-11-20. Source (official press release): http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
+URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Half-staff: Michael Robert "Mike" Bayham — State Representative
+DESCRIPTION:Governor of Louisiana — LA. Window: 2026-11-20 to 2026-11-20. Source (official executive-order index): https://www.doa.louisiana.gov/doa/osr/executive-orders/
+URL:https://www.doa.louisiana.gov/doa/osr/executive-orders/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Half-staff: Thom Lauzon — Mayor of Barre City
+DESCRIPTION:Governor of Vermont — VT. Window: 2026-11-22 to 2026-11-22. Source (news (flag tracker summary of official source)): https://www.mast.today/orders/ord_219078f481f4d98a0bb7/governor-phil-scott-orders-flags-to-half-staff-for-thom-lauzon
+URL:https://www.mast.today/orders/ord_219078f481f4d98a0bb7/governor-phil-scott-orders-flags-to-half-staff-for-thom-lauzon
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-wally-e-horn-governor-2026-11-23@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Half-staff: Wally E. Horn
+DESCRIPTION:Governor of Iowa — IA. Window: 2026-11-23 to 2026-11-23. Source (official press release): https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags-half-staff-monday-honor-and-remembrance-wally-e-horn
+URL:https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags-half-staff-monday-honor-and-remembrance-wally-e-horn
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Half-staff: David Hollister — Former State Representative and Lansing Mayor
+DESCRIPTION:Governor of Michigan — MI. Window: 2026-11-23 to 2026-11-23. Source (official press release (archive of governor's office emails)): https://politicalemails.org/messages/2522716
+URL:https://politicalemails.org/messages/2522716
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-2026-rockefeller-funeral@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator (funeral-day order)
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-23 to 2026-11-23. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Half-staff: Frank Prevedel — Former State Senator
+DESCRIPTION:Governor of Wyoming — WY. Window: 2026-11-24 to 2026-11-24. Source (official press release (archive of governor's office emails)): https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
+URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261212
+SUMMARY:Half-staff: Andrea Stewart-Cousins — former New York State Senate Majority Leader and President Pro Tempore
+DESCRIPTION:Governor of New York — NY. Window: 2026-11-27 to 2026-12-11. Source (governor press release): https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
+URL:https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-paul-macdonald-longtime-rhode-island-labor-union-leader-lowered-on-the-day-he-was-laid-to-rest-governor-2026-12-04@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Half-staff: Paul MacDonald — longtime Rhode Island labor union leader\; lowered on the day he was laid to rest
+DESCRIPTION:Governor of Rhode Island — RI. Window: 2026-12-04 to 2026-12-04. Source (official press release): https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be-lowered-honor-paul-macdonald
+URL:https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be-lowered-honor-paul-macdonald
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Half-staff: Ken Lancaster — former Alaska State Representative
+DESCRIPTION:Governor of Alaska — AK. Window: 2026-12-08 to 2026-12-08. Source (official governor press release): https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
+URL:https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Half-staff: Mike Bowers — former Georgia Attorney General (1981–1997)\, died December 4\, 2026
+DESCRIPTION:Governor of Georgia — GA. Window: 2026-12-08 to 2026-12-08. Source (official executive order): https://gov.georgia.gov/document/2026-executive-order/12072601/download
+URL:https://gov.georgia.gov/document/2026-executive-order/12072601/download
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Half-staff: Steve Olson — former Iowa legislator and chair of the Iowa Telecommunications and Technology Commission
+DESCRIPTION:Governor of Iowa — IA. Window: 2026-12-08 to 2026-12-08. Source (official press release): https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson
+URL:https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Half-staff: Glenn Anderson — former state Senator and Wayne County Commissioner
+DESCRIPTION:Governor of Michigan — MI. Window: 2026-12-08 to 2026-12-08. Source (news report of governor's order): https://mi.thestatepage.com/briefing/2026-12-07/midday
+URL:https://mi.thestatepage.com/briefing/2026-12-07/midday
+END:VEVENT
+END:VCALENDAR

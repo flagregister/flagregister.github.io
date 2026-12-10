@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) · Mass-casualty event Half-Staff Events
+BEGIN:VEVENT
+UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Half-staff: Bondi Beach Attack – Commemoration — victims of the antisemitic terrorist attack at Bondi Beach\, one year on
+DESCRIPTION:Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Window: 2026-12-14 to 2026-12-14. Source (official flag network announcement to Flag Marshals): https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
+URL:https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — WV · Service member Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261128
+SUMMARY:Half-staff: Sarah Beckstrom and Andrew Wolfe — Sgt. and Staff Sgt.\; WV National Guard
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-26 to 2026-11-27. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
+END:VEVENT
+END:VCALENDAR

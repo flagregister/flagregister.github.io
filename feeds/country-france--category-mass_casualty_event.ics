@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — France · Mass-casualty event Half-Staff Events
+BEGIN:VEVENT
+UID:intl-victims-of-the-trappes-and-la-verri-re-racist-terrorist-attack-of-23-october-2026-pengo-bossio-wangi-aged-26-killed-and-@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Half-staff: Victims of the Trappes and La Verrière racist terrorist attack of 23 October — Pengo Bossio Wangi\, aged 26\, killed and seven people wounded (municipal lowering at Saint-Brevin-les-Pins for the national tribute)
+DESCRIPTION:Ville de Saint-Brevin-les-Pins — France. Window: 2026-12-04 to 2026-12-04. Source (official municipal announcement (Ville de Saint-Brevin-les-Pins)): https://www.saint-brevin.fr/actualites/hommage-national-aux-victimes-de-lattentat-de-trappes-et-la-verriere/
+URL:https://www.saint-brevin.fr/actualites/hommage-national-aux-victimes-de-lattentat-de-trappes-et-la-verriere/
+END:VEVENT
+END:VCALENDAR

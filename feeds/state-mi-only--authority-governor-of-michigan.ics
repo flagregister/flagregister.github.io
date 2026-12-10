@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — MI · Governor of Michigan Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Half-staff: John Reilly — Former State Representative
+DESCRIPTION:Governor of Michigan — MI. Window: 2026-11-19 to 2026-11-19. Source (official press release (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
+URL:https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Half-staff: David Hollister — Former State Representative and Lansing Mayor
+DESCRIPTION:Governor of Michigan — MI. Window: 2026-11-23 to 2026-11-23. Source (official press release (archive of governor's office emails)): https://politicalemails.org/messages/2522716
+URL:https://politicalemails.org/messages/2522716
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Half-staff: Glenn Anderson — former state Senator and Wayne County Commissioner
+DESCRIPTION:Governor of Michigan — MI. Window: 2026-12-08 to 2026-12-08. Source (news report of governor's order): https://mi.thestatepage.com/briefing/2026-12-07/midday
+URL:https://mi.thestatepage.com/briefing/2026-12-07/midday
+END:VEVENT
+END:VCALENDAR

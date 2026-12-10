@@ -20,7 +20,7 @@
   var DATA = window.FLAG_REGISTER_DATA;
   var tab = "simple";
   var simple = { place: "", category: "", q: "", includeNational: true };
-  var adv = { scope: "us", country: "", authority: "" };
+  var adv = { scope: "us", place: "", country: "", authority: "" };
   var state = null; // effective filters for the active tab
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var US_LEVEL = { president: "national", governor: "state_provincial",
@@ -31,7 +31,7 @@
       state = { scope: "us", place: simple.place, country: "", authority: "",
         category: simple.category, q: simple.q, includeNational: simple.includeNational };
     } else {
-      state = { scope: adv.scope, place: "",
+      state = { scope: adv.scope, place: adv.scope === "us" ? adv.place : "",
         country: adv.scope === "intl" ? adv.country : "",
         authority: adv.authority, category: "", q: "", includeNational: true };
     }
@@ -458,24 +458,38 @@
        from ALL events in the dataset — never from the 30-day section
        windows, which made states whose orders are all older (e.g.
        Illinois) vanish from the list. The State dropdown (Simple tab)
-       lists U.S. jurisdictions; the Country dropdown (Advanced tab)
-       lists every country in the record, the United States included;
-       the Authority dropdown follows the Advanced tab's scope and
-       cascades on its country: with a country selected it lists only
-       that country's authorities, and a selected authority that is
-       not among the choices resets to "All authorities". (The cascade
-       is one-directional — the country list never narrows.) */
+       lists U.S. jurisdictions. The Advanced tab has its own place
+       dropdown, independent of the Simple tab's: in the United States
+       scope it lists states and territories, in the International
+       scope every country in the record, the United States included
+       (its label follows the scope — see updateAdvControls). The
+       Authority dropdown follows the Advanced tab's scope and
+       cascades on its place selection: with a state or country
+       selected it lists only that place's authorities (a state's list
+       includes its echo announcers and the President; a country's
+       list is its issuers plus, for the United States, its
+       announcers), and a selected authority that is not among the
+       choices resets to "All authorities". (The cascade is
+       one-directional — the place lists never narrow.) */
     var F = DATA.filters || {};
     var placeSel = document.getElementById("f-place");
     placeSel.innerHTML = '<option value="">All states</option>' +
       (F.us ? F.us.places : []).map(function (p) { return '<option' + (simple.place === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
-    var countrySel = document.getElementById("f-country");
-    countrySel.innerHTML = '<option value="">All countries</option>' +
-      (F.intl ? F.intl.places : []).map(function (p) { return '<option' + (adv.country === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+    var advPlaceSel = document.getElementById("f-adv-place");
+    if (adv.scope === "intl") {
+      if (adv.country && (F.intl ? F.intl.places : []).indexOf(adv.country) === -1) adv.country = "";
+      advPlaceSel.innerHTML = '<option value="">All countries</option>' +
+        (F.intl ? F.intl.places : []).map(function (p) { return '<option' + (adv.country === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+    } else {
+      if (adv.place && (F.us ? F.us.places : []).indexOf(adv.place) === -1) adv.place = "";
+      advPlaceSel.innerHTML = '<option value="">All states</option>' +
+        (F.us ? F.us.places : []).map(function (p) { return '<option' + (adv.place === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+    }
     var idx = F[adv.scope] || { authorities: [] };
     var authList = idx.authorities;
-    if (adv.scope === "intl" && adv.country && idx.authoritiesByPlace) {
-      authList = idx.authoritiesByPlace[adv.country] || [];
+    var advPlace = adv.scope === "intl" ? adv.country : adv.place;
+    if (advPlace && idx.authoritiesByPlace && idx.authoritiesByPlace[advPlace]) {
+      authList = idx.authoritiesByPlace[advPlace];
     }
     if (adv.authority && authList.indexOf(adv.authority) === -1) {
       adv.authority = "";
@@ -485,45 +499,110 @@
       authList.map(function (a) { return '<option' + (adv.authority === a ? " selected" : "") + ' value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
   }
 
-  /* Subscribe area: links point at the generated feed slice matching
-     the ACTIVE tab's filters — never the inactive tab's. Simple tab:
-     state (respecting the national-inclusion toggle) > category >
-     United States. Advanced tab: country > authority > the scope's
-     own feed (International is the whole world, U.S. included). The
-     calendar link is a webcal subscription — the feed file lives at a
-     stable address that the daily regeneration keeps current, so a
-     calendar subscribed once keeps receiving events. */
+  /* Subscribe area: links point at the generated feed matching the
+     ACTIVE tab's filters exactly — never the inactive tab's. When two
+     filter dimensions are set, the generator has minted a combination
+     feed for every combination that matches at least one event in the
+     record, keyed canonically in DATA.feeds.combos:
+     "S|<on|only>|<state>|<authority>|<category>" (the nationwide
+     jurisdiction is the state code "US"), "C|<country>|<authority>|
+     <category>", "A||<authority>|<category>". Search text never
+     defines a feed: with a search active the links follow the
+     non-search filter combination and the label names only that.
+     If a combination somehow has no minted feed (it matches no
+     events), the links fall back to the most specific single-dimension
+     slice that exists, labeled as that slice — never as the
+     combination. The calendar link is a webcal subscription — the
+     feed file lives at a stable address that the daily regeneration
+     keeps current, so a calendar subscribed once keeps receiving
+     events. */
   var SITE_HOST = "flagregister.github.io";
+  function catLabel(k) { return DATA.meta.categories[k] || k; }
+  function placeLabel(code) { return code === "US" ? "Nationwide" : code; }
+  function comboFeed(key, label) {
+    var c = (DATA.feeds.combos || {})[key];
+    return c ? { rss: c.rss, ics: c.ics, label: label } : null;
+  }
+  function stateFeed(code, includeNational) {
+    var s = DATA.feeds.states && DATA.feeds.states[code];
+    if (!s) return null;
+    return includeNational
+      ? { rss: s.rss, ics: s.ics, label: placeLabel(code) + (code === "US" ? "" : " (incl. national)") }
+      : { rss: s.rssOnly, ics: s.icsOnly, label: placeLabel(code) + " (state orders only)" };
+  }
+  function authorityFeed(name) {
+    var a = DATA.feeds.authorities && DATA.feeds.authorities[name];
+    return a ? { rss: a.rss, ics: a.ics, label: name } : null;
+  }
+  function categoryFeed(key) {
+    var c = DATA.feeds.categories && DATA.feeds.categories[key];
+    return c ? { rss: c.rss, ics: c.ics, label: catLabel(key) } : null;
+  }
+  function countryFeed(name) {
+    var c = DATA.feeds.countries && DATA.feeds.countries[name];
+    return c ? { rss: c.rss, ics: c.ics, label: name } : null;
+  }
   function currentFeed() {
     var F = DATA.feeds;
     if (!F) return null;
+    /* No tab sets authority and category together today, but the
+       resolver covers the combination for completeness: the exact
+       authority x category feed the generator minted. */
+    if (state.authority && state.category && !state.place && !state.country) {
+      var acf = comboFeed("A||" + state.authority + "|" + state.category,
+        state.authority + " · " + catLabel(state.category));
+      if (acf) return acf;
+    }
     if (tab === "simple") {
-      if (simple.place && F.states && F.states[simple.place]) {
-        var s = F.states[simple.place];
-        return state.includeNational
-          ? { rss: s.rss, ics: s.ics, label: simple.place + " (incl. national)" }
-          : { rss: s.rssOnly, ics: s.icsOnly, label: simple.place + " (state orders only)" };
+      var vtag = simple.includeNational ? "on" : "only";
+      if (simple.place && simple.category) {
+        var cf = comboFeed("S|" + vtag + "|" + simple.place + "||" + simple.category,
+          placeLabel(simple.place) + " · " + catLabel(simple.category) +
+          (simple.includeNational ? "" : " (state orders only)"));
+        if (cf) return cf;
       }
-      if (simple.category && F.categories && F.categories[simple.category]) {
-        var cg = F.categories[simple.category];
-        return { rss: cg.rss, ics: cg.ics, label: DATA.meta.categories[simple.category] || simple.category };
+      if (simple.place) {
+        var sf = stateFeed(simple.place, simple.includeNational);
+        if (sf) return sf;
+      }
+      if (simple.category) {
+        var gf = categoryFeed(simple.category);
+        if (gf) return gf;
       }
       return F.us ? { rss: F.us.rss, ics: F.us.ics, label: "United States" } : null;
     }
     if (adv.scope === "intl") {
-      if (adv.country && F.countries && F.countries[adv.country]) {
-        var c = F.countries[adv.country];
-        return { rss: c.rss, ics: c.ics, label: adv.country };
+      if (adv.country && adv.authority) {
+        var xf = comboFeed("C|" + adv.country + "|" + adv.authority + "|",
+          adv.country + " · " + adv.authority);
+        if (xf) return xf;
       }
-      if (adv.authority && F.authorities && F.authorities[adv.authority]) {
-        var a = F.authorities[adv.authority];
-        return { rss: a.rss, ics: a.ics, label: adv.authority };
+      if (adv.country) {
+        var nf = countryFeed(adv.country);
+        if (nf) return nf;
+      }
+      if (adv.authority) {
+        var af = authorityFeed(adv.authority);
+        if (af) return af;
       }
       return F.international ? { rss: F.international.rss, ics: F.international.ics, label: "International (incl. United States)" } : null;
     }
-    if (adv.authority && F.authorities && F.authorities[adv.authority]) {
-      var au = F.authorities[adv.authority];
-      return { rss: au.rss, ics: au.ics, label: adv.authority };
+    /* Advanced, United States scope: the Advanced place selection
+       carries the national-inclusion semantics (a presidential order
+       applies in the selected state), so state combinations resolve
+       against the "on" variant. */
+    if (adv.place && adv.authority) {
+      var pf = comboFeed("S|on|" + adv.place + "|" + adv.authority + "|",
+        placeLabel(adv.place) + " · " + adv.authority);
+      if (pf) return pf;
+    }
+    if (adv.place) {
+      var psf = stateFeed(adv.place, true);
+      if (psf) return psf;
+    }
+    if (adv.authority) {
+      var auf = authorityFeed(adv.authority);
+      if (auf) return auf;
     }
     return F.us ? { rss: F.us.rss, ics: F.us.ics, label: "United States" } : null;
   }
@@ -559,12 +638,13 @@
     return !!(simple.place || simple.category || simple.q);
   }
   function advIsSet() {
-    return adv.scope !== "us" || !!adv.country || !!adv.authority;
+    return adv.scope !== "us" || !!adv.place || !!adv.country || !!adv.authority;
   }
   function advSummaryText() {
     if (!advIsSet()) return "";
     var bits = [adv.scope === "intl" ? "International" : "United States"];
     if (adv.scope === "intl" && adv.country) bits.push(adv.country);
+    if (adv.scope === "us" && adv.place) bits.push(adv.place === "US" ? "nationwide" : adv.place);
     if (adv.authority) bits.push(adv.authority);
     return " — " + bits.join(" · ");
   }
@@ -599,6 +679,7 @@
     } else {
       var abits = [adv.scope === "intl" ? "International (United States included)" : "United States"];
       if (adv.scope === "intl" && adv.country) abits.push(esc(adv.country));
+      if (adv.scope === "us" && adv.place) abits.push(adv.place === "US" ? "nationwide" : esc(adv.place));
       if (adv.authority) abits.push(esc(adv.authority));
       html = "<strong>Now showing:</strong> " + abits.join(" · ") + ".";
       if (simpleIsSet()) {
@@ -608,11 +689,13 @@
     document.getElementById("view-summary").innerHTML = html;
   }
 
-  /* Controls that don't apply under the Advanced tab's scope are
-     disabled rather than left to conflict silently: the Country
-     filter exists only in the International scope. */
+  /* The Advanced place selector's label follows its scope: states
+     and territories in the United States scope, countries in the
+     International scope. There are no dead controls — the one place
+     dropdown serves both scopes. */
   function updateAdvControls() {
-    document.getElementById("f-country").disabled = adv.scope !== "intl";
+    document.getElementById("f-adv-place-label").textContent =
+      adv.scope === "intl" ? "Country" : "State / territory";
     document.querySelectorAll(".scope-switch button").forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-scope") === adv.scope ? "true" : "false");
     });
@@ -641,19 +724,22 @@
   document.querySelectorAll(".scope-switch button").forEach(function (btn) {
     btn.addEventListener("click", function () {
       adv.scope = btn.getAttribute("data-scope");
-      /* The authority list is scope-specific, so it resets; the
-         country selection is kept but simply does not apply under
-         the United States scope. */
+      /* The authority list is scope-specific, so it resets; each
+         scope's place selection (state / country) is kept and
+         restored when its scope is active again. */
       adv.authority = "";
       fillFilters(); render();
     });
   });
   document.getElementById("f-place").addEventListener("change", function (e) { simple.place = e.target.value; render(); });
-  document.getElementById("f-country").addEventListener("change", function (e) {
-    /* The Authority dropdown cascades on the country, so its options
-       are rebuilt (and a now-invalid authority selection reset)
-       before the render. */
-    adv.country = e.target.value;
+  document.getElementById("f-adv-place").addEventListener("change", function (e) {
+    /* The Advanced tab's own place selection — a state/territory in
+       the United States scope, a country in the International scope;
+       the two are saved separately and never combined. The Authority
+       dropdown cascades on the place, so its options are rebuilt
+       (and a now-invalid authority selection reset) before the
+       render. */
+    if (adv.scope === "intl") { adv.country = e.target.value; } else { adv.place = e.target.value; }
     fillFilters(); render();
   });
   document.getElementById("f-nat").addEventListener("change", function (e) { simple.includeNational = e.target.checked; render(); });

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — VT · Governor of Vermont Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Half-staff: Thom Lauzon — Mayor of Barre City
+DESCRIPTION:Governor of Vermont — VT. Window: 2026-11-22 to 2026-11-22. Source (news (flag tracker summary of official source)): https://www.mast.today/orders/ord_219078f481f4d98a0bb7/governor-phil-scott-orders-flags-to-half-staff-for-thom-lauzon
+URL:https://www.mast.today/orders/ord_219078f481f4d98a0bb7/governor-phil-scott-orders-flags-to-half-staff-for-thom-lauzon
+END:VEVENT
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+END:VCALENDAR

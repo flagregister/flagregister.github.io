@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Canada · Government of Canada — Department of Canadian Heritage Half-Staff Events
+BEGIN:VEVENT
+UID:ca-2026-11-11-remembrance-day@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Half-staff: Remembrance Day
+DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Window: 2026-11-11 to 2026-11-11. Source (official half-masting notice): https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-2026-12-06-violence-against-women@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Half-staff: National Day of Remembrance and Action on Violence Against Women
+DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Window: 2026-12-06 to 2026-12-06. Source (official half-masting notice): https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.github.io
+DTSTAMP:20261210T135719Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261215
+SUMMARY:Half-staff: L. Yves Fortier — former federal cabinet minister\, died December 6\, 2026
+DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Window: 2026-12-09 to 2026-12-14. Source (official half-masting notice): https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+END:VEVENT
+END:VCALENDAR
