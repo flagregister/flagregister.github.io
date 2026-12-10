@@ -511,11 +511,24 @@
       if (state.country && countries.indexOf(state.country) === -1) state.country = "";
       placeSel.innerHTML = '<option value="">All countries</option>' +
         countries.map(function (p) { return '<option' + (state.country === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+      placeSel.value = state.country;
     } else {
       var places = (F.us ? F.us.places : []);
-      if (state.place && places.indexOf(state.place) === -1) state.place = "";
+      /* The U.S. selection lives in sel.usPlace and is only copied
+         into state.place by render(); read it here directly so the
+         rebuilt dropdown always shows the live selection. (This is
+         what "Use my location" missed: it set sel.usPlace and
+         called fillFilters() before render() had synced
+         state.place, so the rebuilt options marked the stale
+         value and the dropdown stayed on "All states".) A
+         jurisdiction with no records yet — reachable via location
+         or a shared link — is appended so it can still be shown
+         selected instead of leaving the control stale. */
+      var cur = sel.usPlace || "";
+      if (cur && places.indexOf(cur) === -1) places = places.concat([cur]);
       placeSel.innerHTML = '<option value="">All states</option>' +
-        places.map(function (p) { return '<option' + (state.place === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+        places.map(function (p) { return '<option' + (cur === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+      placeSel.value = cur;
     }
     var terrWrap = document.getElementById("terr-wrap");
     var terrSel = document.getElementById("f-territory");
@@ -648,8 +661,11 @@
         var b = STATE_BBOX[code];
         if (lat >= b[0] && lat <= b[1] && lng >= b[2] && lng <= b[3]) found = code;
       });
-      var places = (DATA.filters && DATA.filters.us && DATA.filters.us.places) || [];
-      if (found && places.indexOf(found) !== -1) {
+      if (found) {
+        /* The same path as picking the state in the dropdown:
+           set sel.usPlace, rebuild the controls (fillFilters
+           reads sel.usPlace, so the dropdown itself shows the
+           state), then render. */
         sel.usPlace = found;
         state.scope = "us";
         fillFilters(); render();
