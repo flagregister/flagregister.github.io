@@ -868,6 +868,35 @@
     p.hidden = !open;
     this.setAttribute("aria-expanded", open ? "true" : "false");
   });
+  /* Escape closes the transient layers — the Subscribe popover,
+     the More-filters drawer, and any open Add-to-calendar menu —
+     and returns focus to the control that opened the layer
+     (accessibility pass, 2026-12-10). */
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape" && e.key !== "Esc") return;
+    var menu = document.querySelector(".cal-menu:not([hidden])");
+    if (menu) {
+      var mbtn = menu.parentElement.querySelector('[data-act="cal"]');
+      menu.hidden = true;
+      if (mbtn) { mbtn.setAttribute("aria-expanded", "false"); mbtn.focus(); }
+      return;
+    }
+    var pop = document.getElementById("sub-popover");
+    if (pop && !pop.hidden) {
+      pop.hidden = true;
+      var sbtn = document.getElementById("btn-subscribe");
+      sbtn.setAttribute("aria-expanded", "false");
+      sbtn.focus();
+      return;
+    }
+    var drawer = document.getElementById("more-drawer");
+    if (drawer && !drawer.hidden) {
+      drawer.hidden = true;
+      var dbtn = document.getElementById("btn-more");
+      dbtn.setAttribute("aria-expanded", "false");
+      dbtn.focus();
+    }
+  });
   function copyFrom(id, btn) {
     var text = document.getElementById(id).textContent;
     var done = function () {

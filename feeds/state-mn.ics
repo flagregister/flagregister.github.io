@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MN Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Craig Bell — Governor of Minnesota
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/craig-bell-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

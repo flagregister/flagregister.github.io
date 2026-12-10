@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — WY Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Raymond Sarcletti — Governor of Wyoming
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/raymond-sarcletti-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Frank Prevedel — Governor of Wyoming
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/frank-prevedel-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

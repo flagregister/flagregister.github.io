@@ -4,6 +4,15 @@
   --cream: #FAF3DE;
   --cream-dark: #F1E7CB;
   --red: #BF4A4F;
+  /* Text red (accessibility pass, 2026-12-10): brand red #BF4A4F
+     measures 4.40:1 on Warm Cream — just under WCAG AA for normal
+     text — and 4.09:1 on the calendar's half-row tint. #B24348 is
+     the minimal darkening that clears 4.5:1 on cream (5.00), the
+     tint (4.65), and the card (5.44); it is used only where red is
+     small text on a light ground or a filled ground under cream
+     text. Brand red itself is unchanged for borders, rules, and
+     large text. */
+  --red-text: #B24348;
   --ink: #232038;
   --muted: #5C5872;
   --line: #D8CFAF;
@@ -28,7 +37,7 @@ h1, h2, h3, .wordmark {
   line-height: 1.2;
 }
 a { color: var(--navy); text-decoration-color: var(--red); text-underline-offset: 2px; }
-a:hover { color: var(--red); }
+a:hover { color: var(--red-text); }
 
 /* Header */
 .site-header {
@@ -201,7 +210,7 @@ section.block > h2 .count { color: var(--red); }
 }
 .country-head h3 { margin: 0; font-size: 20px; }
 .country-head .r-nums { margin-left: auto; font-size: 13.5px; color: var(--muted); }
-.level-head { font-size: 13px; text-transform: uppercase; letter-spacing: .09em; color: var(--red); margin: 14px 0 6px; font-weight: 700; }
+.level-head { font-size: 13px; text-transform: uppercase; letter-spacing: .09em; color: var(--red-text); margin: 14px 0 6px; font-weight: 700; }
 
 /* About */
 .about-body p { max-width: 72ch; }
@@ -240,8 +249,8 @@ section.block > h2 .count { color: var(--red); }
   border: 1.5px solid var(--navy); color: var(--navy); border-radius: 3px;
 }
 .mini-btn:hover { background: var(--navy); color: var(--cream); }
-.mini-btn.subscribe-btn { border-color: var(--red); color: var(--red); }
-.mini-btn.subscribe-btn:hover { background: var(--red); color: var(--cream); }
+.mini-btn.subscribe-btn { border-color: var(--red-text); color: var(--red-text); }
+.mini-btn.subscribe-btn:hover { background: var(--red-text); color: var(--cream); }
 a.mini-btn.link-btn { text-decoration: none; display: inline-block; }
 .more-drawer .controls { margin: 0; border-top: none; }
 .locate-note { font-size: 13.5px; color: var(--muted); margin: 8px 2px 0; }
@@ -273,7 +282,7 @@ a.mini-btn.link-btn { text-decoration: none; display: inline-block; }
 
 /* Event pages */
 .crumb { margin: 16px 0 6px; font-size: 14px; }
-.why-q { font-size: 15px; text-transform: uppercase; letter-spacing: .09em; color: var(--red); font-weight: 700; margin: 14px 0 2px; }
+.why-q { font-size: 15px; text-transform: uppercase; letter-spacing: .09em; color: var(--red-text); font-weight: 700; margin: 14px 0 2px; }
 .why-a { font-size: 19px; font-family: Georgia, serif; color: var(--navy); margin: 0 0 10px; max-width: 68ch; }
 .event-sub.big { font-size: 16.5px; color: var(--muted); }
 dl.record { display: grid; grid-template-columns: 150px 1fr; gap: 5px 16px; margin: 14px 0; max-width: 78ch; }
@@ -293,7 +302,7 @@ dl.record dd { margin: 0; font-size: 15px; }
 .calendar-table tr.half-row { background: #f7e8e4; }
 .calendar-table .next { font-size: 13px; color: var(--muted); margin-top: 3px; }
 .pos { font-weight: 700; white-space: nowrap; }
-.pos.half { color: var(--red); }
+.pos.half { color: var(--red-text); }
 .pos.full { color: var(--navy); }
 .pos.special { color: var(--navy); }
 .pos.none { color: var(--muted); font-weight: 400; }
@@ -319,7 +328,7 @@ dl.record dd { margin: 0; font-size: 15px; }
   border: 2px solid var(--navy); border-radius: 3px;
 }
 .country-switch .cs-btn:hover { background: var(--cream-dark); color: var(--navy); }
-.country-switch .cs-btn[aria-pressed="true"] { background: var(--navy); color: var(--cream); }
+.country-switch .cs-btn[aria-current="true"] { background: var(--navy); color: var(--cream); }
 .country-section { margin-top: 26px; }
 .country-section > h2 {
   font-size: 24px; margin: 0 0 8px; padding-bottom: 6px;
@@ -338,6 +347,41 @@ dl.record dd { margin: 0; font-size: 15px; }
 .cookie-notice p { margin: 0; max-width: 82ch; }
 .cookie-notice a { color: var(--cream); text-decoration-color: var(--red); }
 .cookie-notice .mini-btn { background: var(--cream); border-color: var(--cream); }
+
+/* ---- Accessibility pass (Change 6, 2026-12-10; WCAG 2.2 AA) ---- */
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  background: var(--navy); color: var(--cream);
+  padding: 10px 16px; font-weight: 600; text-decoration: none;
+  border: 2px solid var(--cream);
+}
+.skip-link:focus { top: 10px; color: var(--cream); }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px;
+  padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+a:focus-visible, button:focus-visible, select:focus-visible,
+input:focus-visible, textarea:focus-visible, summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--red-text); outline-offset: 2px;
+}
+.site-header :focus-visible, .cookie-notice :focus-visible {
+  outline-color: var(--cream);
+}
+.brand-link {
+  display: flex; align-items: center; gap: 18px;
+  text-decoration: none; color: inherit; flex: none;
+}
+.brand-link:hover { color: inherit; }
+/* Touch targets: ~40px minimum on the filter row, card actions,
+   switchers, and picker controls. */
+.control select, .control input { min-height: 40px; }
+.mini-btn { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
+.scope-switch button { min-height: 40px; }
+.country-switch .cs-btn { min-height: 40px; display: inline-flex; align-items: center; }
+.tab { min-height: 40px; }
+#w-place { min-height: 40px; }
+.cal-menu a { display: inline-block; padding: 8px 4px; }
 
 @media (max-width: 640px) {
   dl.record { grid-template-columns: 1fr; }

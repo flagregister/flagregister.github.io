@@ -13,17 +13,20 @@
 <meta property="og:url" content="https://flagregister.com/flag-code.html">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/svg+xml" href="assets/mark-c.svg">
-<link rel="stylesheet" href="assets/style.css?v=305cf7c4bf">
+<link rel="stylesheet" href="assets/style.css?v=43d5f2e501">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class="wrap">
-    <img class="mark" src="assets/mark-c-reversed.svg" alt="Flag Register mark — a register page with a flag at half-staff">
+    <a class="brand-link" href="index.html" aria-label="Flag Register — home">
+    <img class="mark" src="assets/mark-c-reversed.svg" alt="">
     <div>
       <p class="wordmark">Flag Register</p>
       <p class="tagline">Every lowering, on the record.</p>
     </div>
-    <nav>
+    </a>
+    <nav aria-label="Site">
       <a href="index.html">The Register</a>
       <a href="calendar.html">Flag Calendar</a>
       <a href="flag-code.html">Flag Code</a>
@@ -33,13 +36,13 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <div class="wrap about-body">
     <h1>The Flag Code, in plain English</h1>
 
     <p>Every country the Register covers keeps its flag rules differently — a statute in the United States and New Zealand, published government rules in Canada and Australia, custom and guidance in the United Kingdom. Choose a country to read its rules; the United States is shown first.</p>
 
-    <nav class="country-switch" aria-label="Country"><a class="cs-btn" href="?country=us" data-country-btn="us" aria-pressed="false">United States</a><a class="cs-btn" href="?country=ca" data-country-btn="ca" aria-pressed="false">Canada</a><a class="cs-btn" href="?country=au" data-country-btn="au" aria-pressed="false">Australia</a><a class="cs-btn" href="?country=gb" data-country-btn="gb" aria-pressed="false">United Kingdom</a><a class="cs-btn" href="?country=nz" data-country-btn="nz" aria-pressed="false">New Zealand</a></nav>
+    <nav class="country-switch" aria-label="Country"><a class="cs-btn" href="?country=us" data-country-btn="us">United States</a><a class="cs-btn" href="?country=ca" data-country-btn="ca">Canada</a><a class="cs-btn" href="?country=au" data-country-btn="au">Australia</a><a class="cs-btn" href="?country=gb" data-country-btn="gb">United Kingdom</a><a class="cs-btn" href="?country=nz" data-country-btn="nz">New Zealand</a></nav>
 
     <section class="country-section" data-country-section="us" id="code-us">
     <h2>United States</h2>
@@ -60,7 +63,7 @@
     <h2>How long: the mourning periods of § 7(m)</h2>
     <p>For the deaths the Code itself provides for, § 7(m) fixes the period. The flag is flown at half-staff:</p>
     <table class="calendar-table">
-      <thead><tr><th>On the death of</th><th>Period at half-staff</th></tr></thead>
+      <thead><tr><th scope="col">On the death of</th><th scope="col">Period at half-staff</th></tr></thead>
       <tbody>
         <tr><td>The President or a former President</td><td><strong>30 days</strong> from the death</td></tr>
         <tr><td>The Vice President; the Chief Justice or a retired Chief Justice; the Speaker of the House</td><td><strong>10 days</strong> from the day of death</td></tr>
@@ -107,7 +110,7 @@
     <p>The Rules themselves fix the mandatory occasions — the deaths named below and the special days in <a href="calendar.html?country=ca">the Flag Calendar</a>. Beyond them, the Prime Minister may direct half-masting for additional occasions, and provinces and territories half-mast for their own officials under the same framework.</p>
     <h3>How long: the mourning periods in the Rules</h3>
     <table class="calendar-table">
-      <thead><tr><th>On the death of</th><th>Period at half-mast</th></tr></thead>
+      <thead><tr><th scope="col">On the death of</th><th scope="col">Period at half-mast</th></tr></thead>
       <tbody>
         <tr><td>The Sovereign, the Sovereign's spouse, a Governor General, a Prime Minister, the Chief Justice, or a federal cabinet minister</td><td><strong>From notification of the death until sunset on the day of the funeral or memorial service</strong></td></tr>
         <tr><td>A former Governor General or former Prime Minister</td><td><strong>The day of notification (or the day after) and the day of the funeral</strong></td></tr>
@@ -135,7 +138,7 @@
     <p>Direction is given by the Australian Government; PM&C's Commonwealth Flag Network emails each direction to flag marshals across the country as it is issued. The two recurring days — ANZAC Day and Remembrance Day — are standing rules of the protocols (see <a href="calendar.html?country=au">the Flag Calendar</a>). Flags in a locality may also be half-masted on the death of a local citizen, or on the day or part of the day of their funeral.</p>
     <h3>How long: the standing mourning rules</h3>
     <table class="calendar-table">
-      <thead><tr><th>Occasion</th><th>Period at half-mast</th></tr></thead>
+      <thead><tr><th scope="col">Occasion</th><th scope="col">Period at half-mast</th></tr></thead>
       <tbody>
         <tr><td>The Sovereign</td><td><strong>From the day of the announcement of the death until the day of the funeral, inclusive</strong></td></tr>
         <tr><td>A member of the Royal Family</td><td><strong>The day of the funeral</strong>, by special command of the Sovereign</td></tr>
@@ -163,7 +166,7 @@
     <p>Half-masting follows the Sovereign's command, conveyed through DCMS to government buildings. There is no standing annual half-mast day: each occasion is a death, or a day the Sovereign declares.</p>
     <h3>How long: the mourning occasions</h3>
     <table class="calendar-table">
-      <thead><tr><th>Occasion</th><th>Period at half-mast</th></tr></thead>
+      <thead><tr><th scope="col">Occasion</th><th scope="col">Period at half-mast</th></tr></thead>
       <tbody>
         <tr><td>The death of the Sovereign</td><td><strong>From the announcement of the death until the funeral</strong> — except Proclamation Day, when the flag flies at full mast from 11 a.m. until sunset</td></tr>
         <tr><td>The funeral of a member of the Royal Family</td><td><strong>The day of the funeral</strong></td></tr>
@@ -189,7 +192,7 @@
     <p>Half-masting on government buildings is directed by the <strong>Chief Executive of the Ministry for Culture and Heritage</strong>. There is no standing annual half-mast day: the Flag Notice's days of national commemoration (see <a href="calendar.html?country=nz">the Flag Calendar</a>) are all full-mast days, Anzac Day included — at a place where a memorial service is held, the flag may be lowered for the duration of the service, and that is a local observance, not a rule.</p>
     <h3>How long: the mourning occasions</h3>
     <table class="calendar-table">
-      <thead><tr><th>On the death of</th><th>Period at half-mast</th></tr></thead>
+      <thead><tr><th scope="col">On the death of</th><th scope="col">Period at half-mast</th></tr></thead>
       <tbody>
         <tr><td>The Sovereign</td><td><strong>From the announcement of the death up to and including the day of the funeral</strong> — except Proclamation Day, when the flag flies at full mast</td></tr>
         <tr><td>The Governor-General, a former Governor-General, the Prime Minister, or a former Prime Minister</td><td><strong>The day of the announcement and the day of the funeral</strong></td></tr>
@@ -218,6 +221,6 @@
     <p>Flag Register — every lowering, on the record. Register current as of December 10, 2026.</p>
   </div>
 </footer>
-<script src="assets/prefs.js?v=6607aafd00"></script>
+<script src="assets/prefs.js?v=8b133c9cb6"></script>
 </body>
 </html>

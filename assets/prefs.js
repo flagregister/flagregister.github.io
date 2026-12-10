@@ -123,8 +123,10 @@
         s.hidden = s.getAttribute("data-country-section") !== code;
       });
       btns.forEach(function (b) {
+        /* Links, not toggle buttons: the active country is marked
+           with aria-current (aria-pressed is not allowed on links —
+           axe aria-allowed-attr, 2026-12-10). */
         var on = b.getAttribute("data-country-btn") === code;
-        b.setAttribute("aria-pressed", on ? "true" : "false");
         if (on) b.setAttribute("aria-current", "true");
         else b.removeAttribute("aria-current");
       });

@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — LA Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Michael Robert "Mike" Bayham — Governor of Louisiana
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/michael-robert-mike-bayham-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

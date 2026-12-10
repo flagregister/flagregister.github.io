@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CA Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Thomas Denton — Governor of California
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/thomas-denton-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-dolores-huerta@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Dolores Huerta — Governor of California
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/dolores-huerta-2026-2026-11-16
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T163548Z
+DTSTAMP:20261210T164113Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
