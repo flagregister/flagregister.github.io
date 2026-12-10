@@ -33,15 +33,15 @@
     if (ev.authority === state.authority) return true;
     return (ev.announcements || []).some(function (a) { return a.authority === state.authority; });
   }
+  function eventHaystack(ev) {
+    return (ev.name + " " + ev.authority + " " + (ev.authorityName || "") + " " + ev.place).toLowerCase();
+  }
   function matches(ev) {
     if (!inScope(ev)) return false;
     if (!placeMatches(ev)) return false;
     if (!authorityMatches(ev)) return false;
     if (state.category && ev.category !== state.category) return false;
-    if (state.q) {
-      var hay = (ev.name + " " + ev.authority + " " + (ev.authorityName || "") + " " + ev.place).toLowerCase();
-      if (hay.indexOf(state.q.toLowerCase()) === -1) return false;
-    }
+    if (state.q && eventHaystack(ev).indexOf(state.q.toLowerCase()) === -1) return false;
     return true;
   }
 
@@ -151,60 +151,177 @@
     return !!(state.place || state.authority || state.category || state.q);
   }
 
-  /* With filters active, a rollup shows the drill events that match
-     (place matching includes announcement jurisdictions, so a state
-     filter surfaces both the state's own orders and its echoes of
-     national orders under the national authority's rollup). A rollup
-     whose own place/authority is the selected one stays visible even
-     when none of its credited events match the other filters. */
-  function drillFor(events, direct) {
-    if (!filtersActive()) return { show: true, events: events };
-    var matched = events.filter(matches);
-    if (matched.length) return { show: true, events: matched };
-    if (direct) return { show: true, events: events };
-    return { show: false, events: [] };
+  function addDaysToSet(set, startIso, endIso) {
+    if (!startIso) return;
+    var sp = startIso.split("-"), ep = (endIso || startIso).split("-");
+    var t = Date.UTC(+sp[0], +sp[1] - 1, +sp[2]);
+    var end = Date.UTC(+ep[0], +ep[1] - 1, +ep[2]);
+    if (isNaN(t) || isNaN(end) || end < t) return;
+    for (var i = 0; i < 400 && t <= end; i++, t += 86400000) {
+      var dt = new Date(t);
+      set[dt.getUTCFullYear() + "-" + (dt.getUTCMonth() + 1) + "-" + dt.getUTCDate()] = 1;
+    }
   }
+
+  function sortEventsDesc(events) {
+    return events.sort(function (x, y) {
+      var a = x.startRecorded || "", b = y.startRecorded || "";
+      return a < b ? 1 : a > b ? -1 : 0;
+    });
+  }
+
+  /* Filtered Past Year (U.S.): rollups rebuilt from the filtered
+     announcements, preserving the register's tally semantics — each
+     authority is credited with its OWN announcements, including its
+     echoes of higher-level orders. Place/authority filters apply per
+     announcement (its jurisdiction / its authority); category and
+     search apply to the announcement's event. Counts are recomputed:
+     records = passing announcements, days = distinct days they cover. */
+  function announcementPasses(ev, a) {
+    if (state.place && a.jurisdiction !== state.place) return false;
+    if (state.authority && a.authority !== state.authority) return false;
+    if (state.category && ev.category !== state.category) return false;
+    if (state.q && eventHaystack(ev).indexOf(state.q.toLowerCase()) === -1) return false;
+    return true;
+  }
+
+  function filteredUSRollups() {
+    var byId = {};
+    DATA.pastYearUS.forEach(function (r) {
+      r.events.forEach(function (e) { byId[e.id] = e; });
+    });
+    var byAuth = {};
+    Object.keys(byId).forEach(function (id) {
+      var ev = byId[id];
+      var anns = (ev.announcements && ev.announcements.length) ? ev.announcements : [{
+        authority: ev.authority, authorityName: ev.authorityName,
+        jurisdiction: ev.place, start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end
+      }];
+      anns.forEach(function (a) {
+        if (!announcementPasses(ev, a)) return;
+        var g = byAuth[a.authority];
+        if (!g) {
+          g = byAuth[a.authority] = { authority: a.authority, authorityName: a.authorityName || null,
+            place: a.jurisdiction || "", records: 0, daySet: {}, events: {} };
+        }
+        g.records++;
+        addDaysToSet(g.daySet, a.start, a.end);
+        g.events[ev.id] = ev;
+      });
+    });
+    return Object.keys(byAuth).map(function (k) {
+      var g = byAuth[k];
+      return { authority: g.authority, authorityName: g.authorityName, place: g.place,
+        records: g.records, days: Object.keys(g.daySet).length,
+        events: sortEventsDesc(Object.keys(g.events).map(function (id) { return g.events[id]; })) };
+    }).sort(function (a, b) {
+      return (b.records - a.records) || (a.authority < b.authority ? -1 : 1);
+    });
+  }
+
+  /* Filtered Past Year (international): same treatment by
+     country → level → authority; each event is its authority's own
+     record, so an event passing the filters credits its authority. */
+  var LEVEL_ORDER = ["national", "state_provincial", "local"];
+  function filteredIntlRollups() {
+    var byId = {};
+    DATA.pastYearIntl.forEach(function (c) {
+      c.levels.forEach(function (l) {
+        l.authorities.forEach(function (a) {
+          a.events.forEach(function (e) { byId[e.id] = e; });
+        });
+      });
+    });
+    var countries = {};
+    Object.keys(byId).forEach(function (id) {
+      var ev = byId[id];
+      if (!matches(ev)) return;
+      var c = countries[ev.country];
+      if (!c) c = countries[ev.country] = { country: ev.country, daySet: {}, levels: {} };
+      addDaysToSet(c.daySet, ev.start || ev.startRecorded, ev.effEnd || ev.end);
+      var lvlName = ev.level || "national";
+      var lvl = c.levels[lvlName];
+      if (!lvl) {
+        lvl = c.levels[lvlName] = { level: lvlName,
+          label: (DATA.meta.levelLabels && DATA.meta.levelLabels[lvlName]) || lvlName, authorities: {} };
+      }
+      var g = lvl.authorities[ev.authority];
+      if (!g) {
+        g = lvl.authorities[ev.authority] = { authority: ev.authority,
+          authorityName: ev.authorityName || null, records: 0, daySet: {}, events: [] };
+      }
+      g.records++;
+      addDaysToSet(g.daySet, ev.start || ev.startRecorded, ev.effEnd || ev.end);
+      g.events.push(ev);
+    });
+    return Object.keys(countries).map(function (name) {
+      var c = countries[name];
+      var levels = LEVEL_ORDER.filter(function (ln) { return c.levels[ln]; }).map(function (ln) {
+        var lvl = c.levels[ln];
+        var auths = Object.keys(lvl.authorities).map(function (k) {
+          var g = lvl.authorities[k];
+          return { authority: g.authority, authorityName: g.authorityName, records: g.records,
+            days: Object.keys(g.daySet).length, events: sortEventsDesc(g.events) };
+        }).sort(function (a, b) { return (b.records - a.records) || (a.authority < b.authority ? -1 : 1); });
+        return { level: lvl.level, label: lvl.label, authorities: auths,
+          count: auths.reduce(function (n, a) { return n + a.records; }, 0) };
+      });
+      return { country: c.country, days: Object.keys(c.daySet).length, levels: levels,
+        count: levels.reduce(function (n, l) { return n + l.count; }, 0) };
+    }).sort(function (a, b) { return (b.count - a.count) || (a.country < b.country ? -1 : 1); });
+  }
+
+  function usRollupHTML(r) {
+    return '<details class="rollup"><summary>' +
+      '<span class="r-name">' + esc(r.authority) + "</span>" +
+      (r.authorityName ? '<span class="r-sub">' + esc(r.authorityName) + "</span>" : "") +
+      '<span class="r-sub">' + esc(r.place) + "</span>" +
+      '<span class="r-nums">' + r.records + (r.records === 1 ? " announcement" : " announcements") + " · " + r.days + " days at half-staff</span>" +
+      "</summary>" + '<div class="drill">' + drillEvents(r.events) + "</div></details>";
+  }
+
+  function intlRollupHTML(c) {
+    var levels = c.levels.map(function (l) {
+      var auths = l.authorities.map(function (a) {
+        return '<details class="rollup"><summary>' +
+          '<span class="r-name">' + esc(a.authority) + "</span>" +
+          (a.authorityName ? '<span class="r-sub">' + esc(a.authorityName) + "</span>" : "") +
+          '<span class="r-nums">' + a.records + (a.records === 1 ? " event" : " events") + " · " + a.days + " days at half-staff</span>" +
+          "</summary>" + '<div class="drill">' + drillEvents(a.events) + "</div></details>";
+      }).join("");
+      return '<div class="level-head">' + esc(l.label) + " — " + l.count + (l.count === 1 ? " event" : " events") + "</div>" + auths;
+    }).join("");
+    return '<div class="country-head"><h3>' + esc(c.country) + '</h3>' +
+      '<span class="r-nums">' + c.count + (c.count === 1 ? " event" : " events") + " · " + c.days + " days at half-staff</span></div>" + levels;
+  }
+
+  var NO_MATCH_NOTE = '<p class="empty">No Past Year records match the current filters.</p>';
 
   function renderPastYear() {
     var usEl = document.getElementById("pastyear-us");
     var intlEl = document.getElementById("pastyear-intl");
     usEl.style.display = state.scope === "intl" ? "none" : "";
     intlEl.style.display = state.scope === "us" ? "none" : "";
+    /* Unfiltered, the rollups render the store's own Past Year tallies.
+       With any filter active (place, authority, category, search) the
+       rollups are rebuilt from the filtered announcements/events, and
+       an empty result shows a note instead of the unfiltered rollups. */
+    var filtered = filtersActive();
     if (state.scope !== "intl") {
-      usEl.innerHTML = DATA.pastYearUS.map(function (r) {
-        var direct = (state.place && r.place === state.place) ||
-                     (state.authority && r.authority === state.authority);
-        var d = drillFor(r.events, direct);
-        if (!d.show) return "";
-        return '<details class="rollup"><summary>' +
-          '<span class="r-name">' + esc(r.authority) + "</span>" +
-          (r.authorityName ? '<span class="r-sub">' + esc(r.authorityName) + "</span>" : "") +
-          '<span class="r-sub">' + esc(r.place) + "</span>" +
-          '<span class="r-nums">' + r.records + (r.records === 1 ? " announcement" : " announcements") + " · " + r.days + " days at half-staff</span>" +
-          "</summary>" + '<div class="drill">' + drillEvents(d.events) + "</div></details>";
-      }).join("");
+      if (filtered) {
+        var usRows = filteredUSRollups();
+        usEl.innerHTML = usRows.length ? usRows.map(usRollupHTML).join("") : NO_MATCH_NOTE;
+      } else {
+        usEl.innerHTML = DATA.pastYearUS.map(usRollupHTML).join("");
+      }
     }
     if (state.scope !== "us") {
-      intlEl.innerHTML = DATA.pastYearIntl.map(function (c) {
-        var levels = c.levels.map(function (l) {
-          var auths = l.authorities.map(function (a) {
-            var direct = (state.place && c.country === state.place) ||
-                         (state.authority && a.authority === state.authority);
-            var d = drillFor(a.events, direct);
-            if (!d.show) return "";
-            return '<details class="rollup"><summary>' +
-              '<span class="r-name">' + esc(a.authority) + "</span>" +
-              (a.authorityName ? '<span class="r-sub">' + esc(a.authorityName) + "</span>" : "") +
-              '<span class="r-nums">' + a.records + (a.records === 1 ? " event" : " events") + " · " + a.days + " days at half-staff</span>" +
-              "</summary>" + '<div class="drill">' + drillEvents(d.events) + "</div></details>";
-          }).join("");
-          if (!auths) return "";
-          return '<div class="level-head">' + esc(l.label) + " — " + l.count + (l.count === 1 ? " event" : " events") + "</div>" + auths;
-        }).join("");
-        if (!levels) return "";
-        return '<div class="country-head"><h3>' + esc(c.country) + '</h3>' +
-          '<span class="r-nums">' + c.count + (c.count === 1 ? " event" : " events") + " · " + c.days + " days at half-staff</span></div>" + levels;
-      }).join("");
+      if (filtered) {
+        var intlRows = filteredIntlRollups();
+        intlEl.innerHTML = intlRows.length ? intlRows.map(intlRollupHTML).join("") : NO_MATCH_NOTE;
+      } else {
+        intlEl.innerHTML = DATA.pastYearIntl.map(intlRollupHTML).join("");
+      }
     }
   }
 
