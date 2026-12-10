@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — WY Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-u-s-army-specialist-jonn-edmunds-governor-2026-10-19@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Half-staff: Jonn Edmunds — U.S. Army Specialist
@@ -15,7 +15,7 @@ URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMj
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Half-staff: Raymond Sarcletti — Former State Representative and Senator
@@ -24,7 +24,7 @@ URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMj
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Half-staff: Frank Prevedel — Former State Senator
@@ -33,7 +33,7 @@ URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMj
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

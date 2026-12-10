@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — VA Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-u-s-army-major-bianca-c-wilkerson-governor-2026-10-22@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:Half-staff: Bianca C. Wilkerson — U.S. Army Major
@@ -15,7 +15,7 @@ URL:https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releas
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-senator-janet-d-howell-governor-2026-10-28@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Half-staff: Janet D. Howell — Former State Senator
@@ -24,7 +24,7 @@ URL:https://www.lovettsvilleva.gov/customer-service/page/governors-flag-order-me
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Half-staff: George William Whitehurst — Former U.S. Congressman
@@ -33,7 +33,7 @@ URL:https://www.governor.virginia.gov/constituent-services/flag-information/flag
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

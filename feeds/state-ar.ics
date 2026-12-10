@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — AR Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-corporal-delmore-w-erwin-governor-2026-10-19@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Half-staff: Delmore W. Erwin — Corporal
@@ -15,7 +15,7 @@ URL:https://flagsexpress.com/blog/flags-half-staff/arkansas/october-19th-2026/De
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

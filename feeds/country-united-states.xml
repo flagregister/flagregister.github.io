@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Flag Register — All Half-Staff Events</title>
+<title>Flag Register — United States Half-Staff Events</title>
 <link>https://flagregister.github.io/</link>
-<atom:link href="https://flagregister.github.io/feeds/all.xml" rel="self" type="application/rss+xml"/>
-<description>Every verified half-staff / half-mast event in the Flag Register record, U.S. and international.</description>
-<lastBuildDate>Thu, 10 Dec 2026 13:10:10 +0000</lastBuildDate>
+<atom:link href="https://flagregister.github.io/feeds/country-united-states.xml" rel="self" type="application/rss+xml"/>
+<description>Verified half-staff / half-mast events for United States.</description>
+<lastBuildDate>Thu, 10 Dec 2026 13:27:41 +0000</lastBuildDate>
 <item>
 <title>Evan Sands — Barnegat Township Police Officer; killed in the line of duty December 2, 2026</title>
 <link>https://www.nj.gov/governor/news/2026/approved/20261207e.shtml</link>
@@ -21,32 +21,11 @@
 <description>Jackson County Executive, Missouri — MO. Half-staff window: 2026-12-15 to 2026-12-15. Category: Law enforcement. Source: https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/</description>
 </item>
 <item>
-<title>Bondi Beach Attack – Commemoration — victims of the antisemitic terrorist attack at Bondi Beach, one year on</title>
-<link>https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED</link>
-<guid isPermaLink="false">intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<description>Commonwealth Flag Officer, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Half-staff window: 2026-12-14 to 2026-12-14. Category: Mass-casualty event. Source: https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED</description>
-</item>
-<item>
-<title>Sharman Stone — former federal Member for Murray (1996–2016) and former Minister for Workforce Participation; State Memorial Service Dec. 10, 2026, Shepparton, Victoria</title>
-<link>http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED</link>
-<guid isPermaLink="false">intl-the-honourable-dr-sharman-stone-am-former-federal-member-for-murray-1996-2016-and-former-minister-for-workforce-particip</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Commonwealth Flag Officer, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Half-staff window: 2026-12-10 to 2026-12-10. Category: Public official. Source: http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED</description>
-</item>
-<item>
 <title>Shawn Corbeil — Biddeford Public Works Department member</title>
 <link>http://www.biddefordmaine.org/m/newsflash/Home/Detail/557</link>
 <guid isPermaLink="false">watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <description>Mayor of Biddeford, Maine — ME. Half-staff window: 2026-12-09 to 2026-12-09. Category: State employee. Source: http://www.biddefordmaine.org/m/newsflash/Home/Detail/557</description>
-</item>
-<item>
-<title>L. Yves Fortier — former federal cabinet minister, died December 6, 2026</title>
-<link>https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html</link>
-<guid isPermaLink="false">intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-12-09 to 2026-12-14. Category: Public official. Source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html</description>
 </item>
 <item>
 <title>Ken Lancaster — former Alaska State Representative</title>
@@ -112,13 +91,6 @@
 <description>Governor of Florida — FL. Half-staff window: 2026-12-06 to 2026-12-06. Category: Remembrance day. Source: https://flgov.com/eog/node/7060</description>
 </item>
 <item>
-<title>National Day of Remembrance and Action on Violence Against Women</title>
-<link>https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo</link>
-<guid isPermaLink="false">ca-2026-12-06-violence-against-women</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<description>Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-12-06 to 2026-12-06. Category: Remembrance day. Source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo</description>
-</item>
-<item>
 <title>Evan Sands — Barnegat Township Police Officer; killed in the line of duty December 2, 2026</title>
 <link>https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands</link>
 <guid isPermaLink="false">watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05</guid>
@@ -140,13 +112,6 @@
 <description>Governor of Rhode Island — RI. Half-staff window: 2026-12-04 to 2026-12-04. Category: Public official. Source: https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be-lowered-honor-paul-macdonald</description>
 </item>
 <item>
-<title>Victims of the Trappes and La Verrière racist terrorist attack of 23 October — Pengo Bossio Wangi, aged 26, killed and seven people wounded (municipal lowering at Saint-Brevin-les-Pins for the national tribute)</title>
-<link>https://www.saint-brevin.fr/actualites/hommage-national-aux-victimes-de-lattentat-de-trappes-et-la-verriere/</link>
-<guid isPermaLink="false">intl-victims-of-the-trappes-and-la-verri-re-racist-terrorist-attack-of-23-october-2026-pengo-bossio-wangi-aged-26-killed-and-</guid>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<description>Ville de Saint-Brevin-les-Pins — France. Half-staff window: 2026-12-04 to 2026-12-04. Category: Mass-casualty event. Source: https://www.saint-brevin.fr/actualites/hommage-national-aux-victimes-de-lattentat-de-trappes-et-la-verriere/</description>
-</item>
-<item>
 <title>Kenneth Mace Gift — U.S. Navy Boatswain&#x27;s Mate Second Class; killed at Pearl Harbor; remains identified and buried December 1, 2026, in Blanchardville, WI</title>
 <link>https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/</link>
 <guid isPermaLink="false">wi-2026-kenneth-gift</guid>
@@ -159,13 +124,6 @@
 <guid isPermaLink="false">watch-francesco-capaldi-jr-south-kingstown-fire-captain-iaff-local-3365-died-after-a-medical-event-on-duty-governor-2026-11-30</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <description>Governor of Rhode Island — RI. Half-staff window: 2026-11-30 to 2026-12-06 (end date unconfirmed). Category: Firefighters. Source: https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-honor-fallen-fire-captain-francesco-capaldi-jr</description>
-</item>
-<item>
-<title>Patricia &#x27;Pat&#x27; Miller — Central Australian leader and former Deputy of the Administrator of the NT, State Funeral</title>
-<link>https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-30</link>
-<guid isPermaLink="false">intl-mrs-patricia-pat-miller-ao-central-australian-leader-and-former-deputy-of-the-administrator-of-the-nt-state-funeral-2026</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<description>Commonwealth Flag Officer, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Half-staff window: 2026-11-30 to 2026-11-30. Category: Public official. Source: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-30</description>
 </item>
 <item>
 <title>Andrea Stewart-Cousins — former New York State Senate Majority Leader and President Pro Tempore</title>
@@ -182,25 +140,11 @@
 <description>Governor of West Virginia — WV. Half-staff window: 2026-11-26 to 2026-11-27. Category: Service member. Source: https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe</description>
 </item>
 <item>
-<title>Delio Gómez Ochoa — Dominican National Hero and commander of the 14 June 1959 Constanza, Maimón and Estero Hondo expedition</title>
-<link>https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional</link>
-<guid isPermaLink="false">intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<description>President of the Dominican Republic — Dominican Republic. Half-staff window: 2026-11-25 to 2026-11-27. Category: Service member. Source: https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional</description>
-</item>
-<item>
 <title>Frank Prevedel — Former State Senator</title>
 <link>https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ</link>
 <guid isPermaLink="false">watch-former-state-senator-frank-prevedel-governor-2026-11-24</guid>
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
 <description>Governor of Wyoming — WY. Half-staff window: 2026-11-24 to 2026-11-24. Category: Public official. Source: https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ</description>
-</item>
-<item>
-<title>María Delfina Guzmán Correa — Chilean actress, doyenne of Chilean theatre, film and television, died aged 98</title>
-<link>https://clicknews.cl/se-fue-la-grande-la-matriarca-la-decana-la-despedida-de-boric-a-delfina-guzman-y-los-dos-dias-de-duelo-en-chile/</link>
-<guid isPermaLink="false">intl-mar-a-delfina-guzm-n-correa-chilean-actress-doyenne-of-chilean-theatre-film-and-television-died-aged-98-2026-11-24</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<description>President of the Republic of Chile — Chile. Half-staff window: 2026-11-24 to 2026-11-25. Category: Cultural figure. Source: https://clicknews.cl/se-fue-la-grande-la-matriarca-la-decana-la-despedida-de-boric-a-delfina-guzman-y-los-dos-dias-de-duelo-en-chile/</description>
 </item>
 <item>
 <title>Wally E. Horn</title>
@@ -229,13 +173,6 @@
 <guid isPermaLink="false">watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22</guid>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <description>Governor of Vermont — VT. Half-staff window: 2026-11-22 to 2026-11-22. Category: Public official. Source: https://www.mast.today/orders/ord_219078f481f4d98a0bb7/governor-phil-scott-orders-flags-to-half-staff-for-thom-lauzon</description>
-</item>
-<item>
-<title>Phumzile Mlambo-Ngcuka — former Deputy President and former UN Women Executive Director</title>
-<link>https://www.sanews.gov.za/south-africa/mlambo-ngcuka-receive-state-funeral-category-2</link>
-<guid isPermaLink="false">intl-phumzile-mlambo-ngcuka-former-deputy-president-and-former-un-women-executive-director-2026-11-22</guid>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<description>President of South Africa — South Africa. Half-staff window: 2026-11-22 to 2026-11-28. Category: Public official. Source: https://www.sanews.gov.za/south-africa/mlambo-ngcuka-receive-state-funeral-category-2</description>
 </item>
 <item>
 <title>Melissa Hart — Former Colorado Supreme Court Justice</title>
@@ -287,20 +224,6 @@
 <description>Governor of Virginia — VA. Half-staff window: 2026-11-14 to 2026-11-14. Category: Public official. Source: https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html</description>
 </item>
 <item>
-<title>Hubert Aiwanger — funeral ceremonies (Trauerfeierlichkeiten) in Munich for the late Bavarian Deputy Minister-President</title>
-<link>https://www.bayern.de/ministerpraesident-dr-markus-soeder-ordnet-trauerbeflaggung-aus-anlass-der-trauerfeierlichkeiten-fuer-den-verstorbenen-bayerischen-wirtschaftsminister-und-stellvertretenden-ministerpraesidenten-hub/</link>
-<guid isPermaLink="false">intl-hubert-aiwanger-funeral-ceremonies-trauerfeierlichkeiten-in-munich-for-the-late-bavarian-deputy-minister-president-2026-</guid>
-<pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-<description>Bavarian State Government (Land government of Bavaria) — Germany. Half-staff window: 2026-11-14 to 2026-11-14. Category: Public official. Source: https://www.bayern.de/ministerpraesident-dr-markus-soeder-ordnet-trauerbeflaggung-aus-anlass-der-trauerfeierlichkeiten-fuer-den-verstorbenen-bayerischen-wirtschaftsminister-und-stellvertretenden-ministerpraesidenten-hub/</description>
-</item>
-<item>
-<title>Ilias Valatsos and Giorgos Zympidis — firefighters of the 10th Fire Station, Athens, killed on 14 November 2026 in the Zefyri building fire</title>
-<link>https://www.appistos.gr/en/zefyri-pyrkagia-pyrosvestes-ekab-14-noemvriou-2026.html</link>
-<guid isPermaLink="false">intl-ilias-valatsos-and-giorgos-zympidis-firefighters-of-the-10th-fire-station-athens-killed-on-14-november-2026-in-the-zefyr</guid>
-<pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-<description>Hellenic Fire Service — Greece. Half-staff window: 2026-11-14 to open-ended (no end date announced). Category: Firefighters. Source: https://www.appistos.gr/en/zefyri-pyrkagia-pyrosvestes-ekab-14-noemvriou-2026.html</description>
-</item>
-<item>
 <title>Raymond Sarcletti — Former State Representative and Senator</title>
 <link>https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ</link>
 <guid isPermaLink="false">watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13</guid>
@@ -322,20 +245,6 @@
 <description>Governor of Maryland — MD. Half-staff window: 2026-11-12 to 2026-11-12. Category: Public official. Source: https://sos.maryland.gov/Pages/Services/PastFlagStatus.aspx?PageFirstRow=93</description>
 </item>
 <item>
-<title>Remembrance Day</title>
-<link>https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo</link>
-<guid isPermaLink="false">ca-2026-11-11-remembrance-day</guid>
-<pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-<description>Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-11-11 to 2026-11-11. Category: Remembrance day. Source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo</description>
-</item>
-<item>
-<title>Remembrance Day — commemoration of Australians who died or suffered in wars, conflicts and peace operations</title>
-<link>https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-11</link>
-<guid isPermaLink="false">intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11</guid>
-<pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-<description>Commonwealth Flag Officer, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Half-staff window: 2026-11-11 to 2026-11-11. Category: Remembrance day. Source: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-11</description>
-</item>
-<item>
 <title>Ryan Milligan — North Royalton Firefighter</title>
 <link>https://www.ohiostatehouse.org/news</link>
 <guid isPermaLink="false">watch-north-royalton-firefighter-ryan-milligan-governor-2026-11-09</guid>
@@ -350,32 +259,11 @@
 <description>Governor of Washington — WA. Half-staff window: 2026-11-09 to 2026-11-09. Category: Law enforcement. Source: https://content.govdelivery.com/accounts/WAGOV/bulletins/431fdcf</description>
 </item>
 <item>
-<title>Indigenous Veterans&#x27; Day — provincially initiated half-masting (Section 10)</title>
-<link>https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html</link>
-<guid isPermaLink="false">intl-indigenous-veterans-day-2026-provincially-initiated-half-masting-section-10-2026-11-08</guid>
-<pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-<description>Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-11-08 to 2026-11-08. Category: Remembrance day. Source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html</description>
-</item>
-<item>
-<title>Kraków Main Market Square attack victims — six people killed in the 7 November 2026 shooting/vehicle attack in Kraków</title>
-<link>https://BialystokOnline.pl/zaloba-narodowa-po-tragedii-w-krakowie-bialystok-odwoluje-wydarzenia,artykul,151669,1,1.html</link>
-<guid isPermaLink="false">intl-krak-w-main-market-square-attack-victims-six-people-killed-in-the-7-november-2026-shooting-vehicle-attack-in-krak-w-2026</guid>
-<pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-<description>President of the Republic of Poland — Poland. Half-staff window: 2026-11-08 to 2026-11-09. Category: Mass-casualty event. Source: https://BialystokOnline.pl/zaloba-narodowa-po-tragedii-w-krakowie-bialystok-odwoluje-wydarzenia,artykul,151669,1,1.html</description>
-</item>
-<item>
 <title>Robert Shove — U.S. Navy Fireman First Class</title>
 <link>https://governor.iowa.gov/press-release/2026-11-05/gov-reynolds-orders-flags-half-staff-saturday-honor-fallen-world-war-ii-sailor</link>
 <guid isPermaLink="false">watch-u-s-navy-fireman-first-class-robert-shove-governor-2026-11-07</guid>
 <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
 <description>Governor of Iowa — IA. Half-staff window: 2026-11-07 to 2026-11-07. Category: Service member. Source: https://governor.iowa.gov/press-release/2026-11-05/gov-reynolds-orders-flags-half-staff-saturday-honor-fallen-world-war-ii-sailor</description>
-</item>
-<item>
-<title>Sebastián Lelio Watt — Chilean filmmaker, Oscar-winning director of &#x27;A Fantastic Woman&#x27;</title>
-<link>https://copesa-la-tercera-staging.web.arc-cdn.net/culto/noticia/gobierno-decreta-duelo-oficial-por-fallecimiento-del-cineasta-sebastian-lelio/</link>
-<guid isPermaLink="false">intl-sebasti-n-lelio-watt-chilean-filmmaker-oscar-winning-director-of-a-fantastic-woman-2026-11-07</guid>
-<pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-<description>President of the Republic of Chile — Chile. Half-staff window: 2026-11-07 to 2026-11-08. Category: Cultural figure. Source: https://copesa-la-tercera-staging.web.arc-cdn.net/culto/noticia/gobierno-decreta-duelo-oficial-por-fallecimiento-del-cineasta-sebastian-lelio/</description>
 </item>
 <item>
 <title>Thomas Denton — LAPD Officer; died November 5, 2026, in an on-duty training exercise</title>
@@ -420,27 +308,6 @@
 <description>Governor of South Carolina — SC. Half-staff window: 2026-11-05 to 2026-11-05. Category: Public official. Source: https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-11-04%20FINAL%20Executive%20Order%20No.%202026-25%20Lowering%20Flags%20for%20Alex%20Sanders.pdf</description>
 </item>
 <item>
-<title>Gerard (Gerry) Collins — former TD and MEP, twice Minister for Foreign Affairs of Ireland</title>
-<link>https://www.gov.ie/en/department-of-foreign-affairs/press-releases/statement-by-minister-mcentee-on-the-passing-of-former-minister-for-foreign-affairs-gerard-collins/</link>
-<guid isPermaLink="false">intl-gerard-gerry-collins-former-td-and-mep-twice-minister-for-foreign-affairs-of-ireland-2026-11-05</guid>
-<pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-<description>Department of Foreign Affairs and Trade (Ireland) — Ireland. Half-staff window: 2026-11-05 to 2026-11-05. Category: Public official. Source: https://www.gov.ie/en/department-of-foreign-affairs/press-releases/statement-by-minister-mcentee-on-the-passing-of-former-minister-for-foreign-affairs-gerard-collins/</description>
-</item>
-<item>
-<title>Hubert Aiwanger — Bavarian Minister of Economic Affairs and Deputy Minister-President, Free Voters leader, died unexpectedly 4 November 2026</title>
-<link>https://www.heinersreuth.de/news/1/1306705/nachrichten/trauer-beflaggung-am-rathaus.html</link>
-<guid isPermaLink="false">intl-hubert-aiwanger-bavarian-minister-of-economic-affairs-and-deputy-minister-president-free-voters-leader-died-unexpectedly</guid>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-<description>Bavarian State Government (Land government of Bavaria) — Germany. Half-staff window: 2026-11-05 to 2026-11-05. Category: Public official. Source: https://www.heinersreuth.de/news/1/1306705/nachrichten/trauer-beflaggung-am-rathaus.html</description>
-</item>
-<item>
-<title>Norbert Nemeth — FPÖ National Council member, deputy parliamentary-group leader and long-time group director, died unexpectedly aged 57</title>
-<link>https://www.parlament.gv.at/aktuelles/news/FPOe-Abgeordneter-Norbert-Nemeth-unerwartet-verstorben</link>
-<guid isPermaLink="false">intl-norbert-nemeth-fp-national-council-member-deputy-parliamentary-group-leader-and-long-time-group-director-died-unexpected</guid>
-<pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-<description>Parliament of Austria — Austria. Half-staff window: 2026-11-04 to 2026-11-04. Category: Public official. Source: https://www.parlament.gv.at/aktuelles/news/FPOe-Abgeordneter-Norbert-Nemeth-unerwartet-verstorben</description>
-</item>
-<item>
 <title>Dan Goddard — State Representative</title>
 <link>https://content.govdelivery.com/accounts/KSOG/bulletins/4316468</link>
 <guid isPermaLink="false">watch-state-representative-dan-goddard-governor-2026-11-02</guid>
@@ -483,25 +350,11 @@
 <description>Governor of West Virginia — WV. Half-staff window: 2026-10-30 to 2026-10-31. Category: Law enforcement. Source: https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-honor-fallen-logan-county-deputy-caden-mullins</description>
 </item>
 <item>
-<title>Daniel Poon — Traffic Agent Special Constable, City of Toronto, killed on duty October 29, 2026</title>
-<link>https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html</link>
-<guid isPermaLink="false">intl-daniel-poon-traffic-agent-special-constable-city-of-toronto-killed-on-duty-october-29-2026-2026-10-30</guid>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-<description>Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-10-30 to 2026-11-02. Category: Law enforcement. Source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html</description>
-</item>
-<item>
 <title>Greg Witt — Rutland-Dundee Fire Protection District Firefighter; died in the line of duty October 25, 2026</title>
 <link>https://thelansingjournal.org/2026/10/28/honoring-illinois-fallen-greg-witt-rutland-dundee-fire-protection-district-firefighter/</link>
 <guid isPermaLink="false">il-2026-greg-witt</guid>
 <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
 <description>Governor of Illinois — IL. Half-staff window: 2026-10-29 to 2026-10-30. Category: Firefighters. Source: https://thelansingjournal.org/2026/10/28/honoring-illinois-fallen-greg-witt-rutland-dundee-fire-protection-district-firefighter/</description>
-</item>
-<item>
-<title>Urda railway accident victims — victims of the high-speed train accident at Urda (Toledo) on 28 October 2026</title>
-<link>https://www.boe.es/boe/dias/2026/10/28/index.php?lang=en</link>
-<guid isPermaLink="false">intl-urda-railway-accident-victims-victims-of-the-high-speed-train-accident-at-urda-toledo-on-28-october-2026-2026-10-29</guid>
-<pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-<description>Government of Spain — Council of Ministers — Spain. Half-staff window: 2026-10-29 to 2026-10-31. Category: Mass-casualty event. Source: https://www.boe.es/boe/dias/2026/10/28/index.php?lang=en</description>
 </item>
 <item>
 <title>Dolores Huerta — labor and civil rights leader, following her death</title>
@@ -516,13 +369,6 @@
 <guid isPermaLink="false">watch-former-state-senator-janet-d-howell-governor-2026-10-28</guid>
 <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
 <description>Governor of Virginia — VA. Half-staff window: 2026-10-28 to 2026-10-28. Category: Public official. Source: https://www.lovettsvilleva.gov/customer-service/page/governors-flag-order-memory-and-respect-state-senator-janet-d-howell</description>
-</item>
-<item>
-<title>Tim Read — former Victorian Greens MP for Brunswick, State Memorial Service</title>
-<link>https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-10-26</link>
-<guid isPermaLink="false">intl-dr-tim-read-former-victorian-greens-mp-for-brunswick-state-memorial-service-2026-10-28</guid>
-<pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-<description>Commonwealth Flag Officer, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Half-staff window: 2026-10-28 to 2026-10-28. Category: Public official. Source: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-10-26</description>
 </item>
 <item>
 <title>Kaitlyn “KK” Michelle Gallagher — U.S. Forest Service wildland firefighter who died in the line of duty responding to the Broken Creek Fire</title>
@@ -560,13 +406,6 @@
 <description>Governor of Kansas — KS. Half-staff window: 2026-10-24 to 2026-10-24. Category: Public official. Source: https://hayspost.com/posts/595268c5-3a2f-40a7-9fd5-1a490b50c389</description>
 </item>
 <item>
-<title>Victims of the Karak church terrorist attack — worshippers killed at St George Greek Orthodox Church, Humud, Karak Governorate</title>
-<link>https://petra.gov.jo/en/news/jordan-declares-three-day-national-mourning-for-karak-church-attack-martyrs</link>
-<guid isPermaLink="false">intl-victims-of-the-karak-church-terrorist-attack-worshippers-killed-at-st-george-greek-orthodox-church-humud-karak-governora</guid>
-<pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-<description>Prime Minister of Jordan — Jordan. Half-staff window: 2026-10-23 to 2026-10-25. Category: Mass-casualty event. Source: https://petra.gov.jo/en/news/jordan-declares-three-day-national-mourning-for-karak-church-attack-martyrs</description>
-</item>
-<item>
 <title>Bianca C. Wilkerson — U.S. Army Major</title>
 <link>https://www.governor.virginia.gov/newsroom/news-releases/2026/october-releases/name-1127552-en.html</link>
 <guid isPermaLink="false">watch-u-s-army-major-bianca-c-wilkerson-governor-2026-10-22</guid>
@@ -579,13 +418,6 @@
 <guid isPermaLink="false">watch-van-zandt-county-deputy-sheriff-adam-sherifi-governor-2026-10-21</guid>
 <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
 <description>Governor of Texas — TX. Half-staff window: 2026-10-21 to 2026-10-28. Category: Law enforcement. Source: https://newtools.cira.state.tx.us/upload/page/2685/2026/LETTER%20ORDER%20Van%20Zandt%20Deputy%20Sherifi%20IMAGE%2010-21-2026.pdf</description>
-</item>
-<item>
-<title>Neil Andrew — former Speaker of the House of Representatives, State Memorial Service</title>
-<link>https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-10-20</link>
-<guid isPermaLink="false">intl-the-honourable-neil-andrew-ao-former-speaker-of-the-house-of-representatives-state-memorial-service-2026-10-20</guid>
-<pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-<description>Commonwealth Flag Officer, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Half-staff window: 2026-10-20 to 2026-10-20. Category: Public official. Source: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-10-20</description>
 </item>
 <item>
 <title>Delmore W. Erwin — Corporal</title>
@@ -609,25 +441,11 @@
 <description>Governor of South Dakota — SD. Half-staff window: 2026-10-18 to 2026-10-19. Category: Law enforcement. Source: https://news.sd.gov/news?id=news_kb_article_view&amp;sys_id=060dd0bf97b34b107fc1b480f053affe</description>
 </item>
 <item>
-<title>Tragedy at Canadian Forces Base Wainwright — Alberta; Canadian Armed Forces members killed in a tragedy at the base on October 17, 2026</title>
-<link>https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html</link>
-<guid isPermaLink="false">intl-tragedy-at-canadian-forces-base-wainwright-alberta-canadian-armed-forces-members-killed-in-a-tragedy-at-the-base-on-octo</guid>
-<pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-<description>Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-10-18 to 2026-10-26. Category: Mass-casualty event. Source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html</description>
-</item>
-<item>
 <title>David Taylor — U.S. Fish and Wildlife Service officer and volunteer firefighter who died August 29, 2026 aiding Railroad South Fire evacuation efforts</title>
 <link>https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-david-taylor</link>
 <guid isPermaLink="false">watch-david-taylor-u-s-fish-and-wildlife-service-officer-and-volunteer-firefighter-who-died-august-29-2026-aiding-railroad-sou</guid>
 <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
 <description>Governor of Oregon — OR. Half-staff window: 2026-10-17 to 2026-10-17. Category: Firefighters. Source: https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-david-taylor</description>
-</item>
-<item>
-<title>Tragedy at Canadian Forces Base Wainwright — Alberta; October 17, 2026 (Ontario provincial order)</title>
-<link>http://www.ontario.ca/document/flag-protocol/2026</link>
-<guid isPermaLink="false">intl-tragedy-at-canadian-forces-base-wainwright-alberta-october-17-2026-ontario-provincial-order-2026-10-17</guid>
-<pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
-<description>Government of Ontario — Flag Protocol (Office of the Premier) — Canada. Half-staff window: 2026-10-17 to 2026-10-26. Category: Mass-casualty event. Source: http://www.ontario.ca/document/flag-protocol/2026</description>
 </item>
 <item>
 <title>Fourth Grade William Pershing &quot;Billy&quot; Butler — Technician</title>

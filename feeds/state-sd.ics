@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — SD Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-former-state-legislator-elmer-bietz-governor-2026-10-13@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Half-staff: Elmer Bietz — Former State Legislator
@@ -15,7 +15,7 @@ URL:https://governor.sd.gov/news/press-releases.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-minnehaha-county-sheriff-s-deputy-katherine-ann-frank-governor-2026-10-18@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261020
 SUMMARY:Half-staff: Katherine Ann Frank — Deputy\, Minnehaha County Sheriff's Office
@@ -24,7 +24,7 @@ URL:https://news.sd.gov/news?id=news_kb_article_view&sys_id=060dd0bf97b34b107fc1
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

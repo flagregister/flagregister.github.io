@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — WI Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:wi-2026-eo290-firefighters-memorial-day@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Half-staff: Wisconsin Firefighters Memorial Day — during Fire Prevention Week\, per Wis. Stat. 995.225(1)
@@ -15,7 +15,7 @@ URL:https://content.govdelivery.com/accounts/WIGOV/bulletins/4152267
 END:VEVENT
 BEGIN:VEVENT
 UID:wi-2026-kenneth-gift@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Half-staff: Kenneth Mace Gift — U.S. Navy Boatswain's Mate Second Class\; killed at Pearl Harbor\; remains identified and buried December 1\, 2026\, in Blanchardville\, WI
@@ -24,7 +24,7 @@ URL:https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CO Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Half-staff: Nick Graham — Lakewood Police Agent
@@ -15,7 +15,7 @@ URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flag
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Half-staff: Melissa Hart — Former Colorado Supreme Court Justice
@@ -24,7 +24,7 @@ URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flag
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

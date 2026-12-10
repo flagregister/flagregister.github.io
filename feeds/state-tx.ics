@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — TX Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-van-zandt-county-deputy-sheriff-adam-sherifi-governor-2026-10-21@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261029
 SUMMARY:Half-staff: Adam Sherifi — Van Zandt County Deputy Sheriff
@@ -15,7 +15,7 @@ URL:https://newtools.cira.state.tx.us/upload/page/2685/2026/LETTER%20ORDER%20Van
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

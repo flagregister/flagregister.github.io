@@ -7,7 +7,8 @@
 <meta name="description" content="Flag Register is the record of U.S. and international half-staff / half-mast flag events: presidential proclamations, governors' orders, and official flag notices, verified from official sources first.">
 <link rel="icon" type="image/svg+xml" href="assets/mark-c.svg">
 <link rel="stylesheet" href="assets/style.css">
-<link rel="alternate" type="application/rss+xml" title="Flag Register — All events" href="feeds/all.xml">
+<link rel="alternate" type="application/rss+xml" title="Flag Register — United States" href="feeds/us.xml">
+<link rel="alternate" type="application/rss+xml" title="Flag Register — International (incl. United States)" href="feeds/international.xml">
 <link rel="alternate" type="application/rss+xml" title="Flag Register — Nationwide" href="feeds/nationwide.xml">
 </head>
 <body>
@@ -35,66 +36,75 @@
     </div>
     <p class="generated-note">Register current as of December 10, 2026. Duplicate announcements of one lowering are consolidated under the highest-level authority; every entry links to its official source.</p>
 
-    <div class="controls">
-      <div class="control">
-        <label for="f-place">State</label>
-        <select id="f-place"></select>
+    <div class="filter-panel">
+      <div class="tabs" role="tablist" aria-label="Filter views">
+        <button type="button" class="tab" id="tab-btn-simple" role="tab" aria-selected="true" aria-controls="pane-simple">Simple<span class="tab-dot" id="dot-simple" hidden></span></button>
+        <button type="button" class="tab" id="tab-btn-advanced" role="tab" aria-selected="false" aria-controls="pane-advanced">Advanced<span class="tab-sum" id="adv-tab-sum"></span><span class="tab-dot" id="dot-advanced" hidden></span></button>
       </div>
-      <div class="control">
-        <label for="f-category">Category</label>
-        <select id="f-category">
-          <option value="">All categories</option>
-          <option value="public_official">Public official</option>
-          <option value="remembrance_day">Remembrance day</option>
-          <option value="law_enforcement">Law enforcement</option>
-          <option value="firefighters">Firefighters</option>
-          <option value="service_member">Service member</option>
-          <option value="cultural_figure">Cultural figure</option>
-          <option value="mass_casualty_event">Mass-casualty event</option>
-          <option value="state_employee">State employee</option>
-          <option value="other">Other</option>
-        </select>
-      </div>
-      <div class="control">
-        <label for="f-q">Search</label>
-        <input id="f-q" type="search" placeholder="Name or authority">
-      </div>
-      <div class="control nat-toggle" id="nat-wrap" hidden>
-        <label class="check" for="f-nat"><input type="checkbox" id="f-nat" checked> Include national events</label>
-        <span class="hint">Presidential orders apply in this state too. Uncheck to see only the state&rsquo;s own orders.</span>
-      </div>
-    </div>
 
-    <details class="advanced" id="advanced">
-      <summary>Advanced filters — international &amp; authority</summary>
-      <div class="adv-controls">
-        <div class="control">
-          <label>Scope</label>
-          <div class="scope-switch" role="group" aria-label="Scope">
-            <button type="button" data-scope="us" aria-pressed="true">United States</button>
-            <button type="button" data-scope="intl" aria-pressed="false">International</button>
-            <button type="button" data-scope="all" aria-pressed="false">All</button>
+      <div class="tab-pane" id="pane-simple" role="tabpanel" aria-labelledby="tab-btn-simple">
+        <div class="controls">
+          <div class="control">
+            <label for="f-place">State</label>
+            <select id="f-place"></select>
+          </div>
+          <div class="control">
+            <label for="f-category">Category</label>
+            <select id="f-category">
+              <option value="">All categories</option>
+              <option value="public_official">Public official</option>
+              <option value="remembrance_day">Remembrance day</option>
+              <option value="law_enforcement">Law enforcement</option>
+              <option value="firefighters">Firefighters</option>
+              <option value="service_member">Service member</option>
+              <option value="cultural_figure">Cultural figure</option>
+              <option value="mass_casualty_event">Mass-casualty event</option>
+              <option value="state_employee">State employee</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="control">
+            <label for="f-q">Search</label>
+            <input id="f-q" type="search" placeholder="Name or authority">
+          </div>
+          <div class="control nat-toggle" id="nat-wrap" hidden>
+            <label class="check" for="f-nat"><input type="checkbox" id="f-nat" checked> Include national events</label>
+            <span class="hint">Presidential orders apply in this state too. Uncheck to see only the state&rsquo;s own orders.</span>
           </div>
         </div>
-        <div class="control">
-          <label for="f-country">Country</label>
-          <select id="f-country"></select>
-        </div>
-        <div class="control">
-          <label for="f-authority">Authority</label>
-          <select id="f-authority"></select>
-        </div>
       </div>
-      <p class="adv-note">The Register opens on the United States. Switch the scope to International (or All) to browse half-mast events worldwide, and use the country filter to narrow them.</p>
-    </details>
+
+      <div class="tab-pane" id="pane-advanced" role="tabpanel" aria-labelledby="tab-btn-advanced" hidden>
+        <div class="adv-controls">
+          <div class="control">
+            <label>Scope</label>
+            <div class="scope-switch" role="group" aria-label="Scope">
+              <button type="button" data-scope="us" aria-pressed="true">United States</button>
+              <button type="button" data-scope="intl" aria-pressed="false">International</button>
+            </div>
+          </div>
+          <div class="control">
+            <label for="f-country">Country</label>
+            <select id="f-country"></select>
+          </div>
+          <div class="control">
+            <label for="f-authority">Authority</label>
+            <select id="f-authority"></select>
+          </div>
+        </div>
+        <p class="adv-note">Only the active tab&rsquo;s filters apply — the other tab&rsquo;s selections are saved, never combined. The International scope covers the whole world, the United States included; the Country filter applies in that scope only.</p>
+      </div>
+
+      <p class="view-summary" id="view-summary"></p>
+    </div>
 
     <div class="subscribe" id="subscribe">
       <h2>Subscribe to this view</h2>
       <p class="sub-actions">
-        <a class="sub-btn" id="sub-rss" href="feeds/all.xml">RSS — All events</a>
-        <a class="sub-btn" id="sub-cal" href="webcal://flagregister.github.io/feeds/all.ics">Calendar — All events</a>
+        <a class="sub-btn" id="sub-rss" href="feeds/us.xml">RSS — United States</a>
+        <a class="sub-btn" id="sub-cal" href="webcal://flagregister.github.io/feeds/us.ics">Calendar — United States</a>
       </p>
-      <p class="sub-note">Subscribe once — your calendar keeps pulling new events from this address as the Register is updated: <code id="sub-ics-url">https://flagregister.github.io/feeds/all.ics</code></p>
+      <p class="sub-note">Subscribe once — your calendar keeps pulling new events from this address as the Register is updated: <code id="sub-ics-url">https://flagregister.github.io/feeds/us.ics</code></p>
     </div>
 
     <section class="block" id="current" aria-labelledby="h-current">
@@ -117,7 +127,7 @@
 
     <section class="block" id="past-year" aria-labelledby="h-pastyear">
       <h2 id="h-pastyear">Past Year</h2>
-      <p class="section-note">Every authority on the record since 2025-12-09. Tallies credit each authority's own announcements, including its echoes of higher-level orders; opening a row lists the consolidated events credited to that authority. International entries are grouped by country, then by level — national, state / provincial, local — classified by the issuing authority.</p>
+      <p class="section-note">Every authority on the record since 2025-12-09. Tallies credit each authority's own announcements, including its echoes of higher-level orders; opening a row lists the consolidated events credited to that authority. International entries are grouped by country, then by level — national, state / provincial, local — classified by the issuing authority; in the International view the United States appears as a country in that list, grouped the same way.</p>
       <div id="pastyear-us"></div>
       <div id="pastyear-intl"></div>
     </section>
@@ -128,9 +138,10 @@
   <div class="wrap">
     <p class="feeds">
       <strong>Feeds:</strong>
-      <a href="feeds/all.xml">RSS — all events</a>
+      <a href="feeds/us.xml">RSS — United States</a>
+      <a href="feeds/international.xml">RSS — International (incl. U.S.)</a>
       <a href="feeds/nationwide.xml">RSS — nationwide</a>
-      <a href="feeds/all.ics">Calendar — all events</a>
+      <a href="feeds/international.ics">Calendar — International (incl. U.S.)</a>
     </p>
     <p>Flag Register records half-staff (half-mast) flag orders from official sources first — presidential proclamations, governors' orders, and official flag-honor notices — with news reports second. Totals describe verified records and are a floor, not a census. An end date marked <em>assumed</em> or <em>unconfirmed</em> is the register's best record, not a verified date. <a href="about.html">About the Register</a>.</p>
   </div>

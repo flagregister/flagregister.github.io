@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Law enforcement Half-Staff Events
 BEGIN:VEVENT
 UID:watch-minnehaha-county-sheriff-s-deputy-katherine-ann-frank-governor-2026-10-18@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261020
 SUMMARY:Half-staff: Katherine Ann Frank — Deputy\, Minnehaha County Sheriff's Office
@@ -15,7 +15,7 @@ URL:https://news.sd.gov/news?id=news_kb_article_view&sys_id=060dd0bf97b34b107fc1
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-van-zandt-county-deputy-sheriff-adam-sherifi-governor-2026-10-21@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261029
 SUMMARY:Half-staff: Adam Sherifi — Van Zandt County Deputy Sheriff
@@ -24,7 +24,7 @@ URL:https://newtools.cira.state.tx.us/upload/page/2685/2026/LETTER%20ORDER%20Van
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-cherokee-indian-police-detective-jeff-smith-governor-2026-10-25@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Half-staff: Jeff Smith — Cherokee Indian Police Detective
@@ -33,7 +33,7 @@ URL:https://www.doa.nc.gov/news/press-releases/2026/10/24/lowering-us-and-nc-fla
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-sterling-police-corporal-kelton-reese-governor-2026-10-30@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261103
 SUMMARY:Half-staff: Kelton Reese — Sterling Police Corporal
@@ -42,7 +42,7 @@ URL:https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-orders-f
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-logan-county-sheriff-s-deputy-caden-r-mullins-governor-2026-10-30@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261101
 SUMMARY:Half-staff: Caden R. Mullins — Deputy\, Logan County Sheriff's Office
@@ -51,7 +51,7 @@ URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-honor
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-daniel-poon-traffic-agent-special-constable-city-of-toronto-killed-on-duty-october-29-2026-2026-10-30@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261103
 SUMMARY:Half-staff: Daniel Poon — Traffic Agent Special Constable\, City of Toronto\, killed on duty October 29\, 2026
@@ -60,7 +60,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261113
 SUMMARY:Half-staff: Thomas Denton — LAPD Officer\; died November 5\, 2026\, in an on-duty training exercise
@@ -69,7 +69,7 @@ URL:https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-whitman-county-sheriff-brett-myers-died-october-27-2026-governor-2026-11-06@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Half-staff: Brett Myers — Whitman County Sheriff\; died October 27\, 2026
@@ -78,7 +78,7 @@ URL:https://news.wsu.edu/news/2026/11/04/flags-being-lowered-nov-6-in-honor-of-w
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-spokane-county-deputy-sheriffs-mason-acheson-and-parker-perry-killed-in-the-line-of-duty-governor-2026-11-09@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Half-staff: Mason Acheson and Parker Perry — Spokane County Deputy Sheriffs\; killed in the line of duty
@@ -87,7 +87,7 @@ URL:https://content.govdelivery.com/accounts/WAGOV/bulletins/431fdcf
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Half-staff: Nick Graham — Lakewood Police Agent
@@ -96,7 +96,7 @@ URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flag
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Half-staff: Devin James — Sgt.\, Greene County Sheriff's Office
@@ -105,7 +105,7 @@ URL:https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-fla
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Half-staff: Craig Bell — Elko New Market Police Chief and Emergency Management Director\; killed December 4\, 2026\, off duty\, confronting a prowler in Minneapolis
@@ -114,7 +114,7 @@ URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026
@@ -123,7 +123,7 @@ URL:https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat
 END:VEVENT
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: Joshua Phillip Kerr — Raytown Police Corporal\; killed November 24\, 2026\, during a SWAT operation
@@ -132,7 +132,7 @@ URL:https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-f
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Half-staff: Joshua Kerr — Corporal\, Raytown Police Department\; killed in the line of duty November 24\, 2026
@@ -141,7 +141,7 @@ URL:https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-k
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026

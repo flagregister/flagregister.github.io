@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — OK Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-sterling-police-corporal-kelton-reese-governor-2026-10-30@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261103
 SUMMARY:Half-staff: Kelton Reese — Sterling Police Corporal
@@ -15,7 +15,7 @@ URL:https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-orders-f
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

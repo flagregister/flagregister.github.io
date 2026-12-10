@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MD Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-dennis-c-mccoy-former-state-delegate-district-44-1975-1986-funeral-service-day-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Half-staff: Dennis C. McCoy — former State Delegate (District 44\, 1975–1986)\; funeral service day
@@ -15,7 +15,7 @@ URL:https://sos.maryland.gov/Pages/Services/PastFlagStatus.aspx?PageFirstRow=93
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

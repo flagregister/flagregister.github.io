@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Governor of Louisiana Half-Staff Events
 BEGIN:VEVENT
 UID:watch-technician-fourth-grade-william-pershing-billy-butler-governor-2026-10-16@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Half-staff: Fourth Grade William Pershing "Billy" Butler — Technician
@@ -15,7 +15,7 @@ URL:https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26
 END:VEVENT
 BEGIN:VEVENT
 UID:la-2026-kaitlyn-gallagher@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Half-staff: Kaitlyn “KK” Michelle Gallagher — U.S. Forest Service wildland firefighter who died in the line of duty responding to the Broken Creek Fire
@@ -24,7 +24,7 @@ URL:https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-dale-duward-brown-governor-2026-10-31@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Half-staff: Dale Duward Brown
@@ -33,7 +33,7 @@ URL:https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Half-staff: Michael Robert "Mike" Bayham — State Representative

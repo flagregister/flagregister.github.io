@@ -1,9 +1,41 @@
-/* Flag Register — client-side rendering over assets/data.js */
+/* Flag Register — client-side rendering over assets/data.js
+ *
+ * Filter model (Bill, 2026-12-10): the filter panel has two tabs,
+ * Simple and Advanced, and exactly one tab's filter set is active at
+ * a time. The inactive tab's selections are saved (switching back
+ * restores them as they were left) but never applied and never
+ * combined with the active tab's — an earlier build let a Simple-tab
+ * state selection silently combine with an Advanced scope choice,
+ * which made no sense. `state` below is always the EFFECTIVE filter
+ * set, rebuilt from the active tab on every render; all matching,
+ * counts, Past Year rollups, and the Subscribe feed links follow it
+ * alone.
+ *
+ * Scopes: "us" is the United States only. "intl" is the whole world,
+ * United States included — browsing internationally never makes the
+ * U.S. disappear. There is no separate "all" scope.
+ */
 (function () {
   "use strict";
   var DATA = window.FLAG_REGISTER_DATA;
-  var state = { scope: "us", place: "", country: "", authority: "", category: "", q: "", includeNational: true };
+  var tab = "simple";
+  var simple = { place: "", category: "", q: "", includeNational: true };
+  var adv = { scope: "us", country: "", authority: "" };
+  var state = null; // effective filters for the active tab
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var US_LEVEL = { president: "national", governor: "state_provincial",
+    territorial_governor: "state_provincial", mayor: "local", local: "local" };
+
+  function syncState() {
+    if (tab === "simple") {
+      state = { scope: "us", place: simple.place, country: "", authority: "",
+        category: simple.category, q: simple.q, includeNational: simple.includeNational };
+    } else {
+      state = { scope: adv.scope, place: "",
+        country: adv.scope === "intl" ? adv.country : "",
+        authority: adv.authority, category: "", q: "", includeNational: true };
+    }
+  }
 
   function fmtDate(iso) {
     if (!iso) return "";
@@ -16,7 +48,8 @@
       .replace(/"/g, "&quot;");
   }
   function inScope(ev) {
-    return state.scope === "all" || ev.scope === state.scope;
+    /* International is the whole world, the United States included. */
+    return state.scope === "intl" || ev.scope === "us";
   }
   /* True when the selected place is a U.S. state/territory jurisdiction
      (a code from the U.S. filter index), as opposed to a country. */
@@ -24,20 +57,23 @@
     return !!place && DATA.filters && DATA.filters.us &&
       DATA.filters.us.places.indexOf(place) !== -1;
   }
-  /* A consolidated event matches a place filter when the event's own
-     jurisdiction is the selected place OR one of its announcements came
-     from that place (e.g. a governor's echo of a presidential order) —
-     the same rule the Illinois RSS feed uses. Authority matching is
-     symmetric: the event's own authority or any announcing authority.
-     Additionally, when a U.S. state/territory is selected and the
-     "Include national events" toggle is on (the default), every
-     national (presidential) event matches: a presidential order lowers
-     flags in that state whether or not its governor echoed it. */
+  /* Place matching. In the International scope the unit is the
+     country, and every event carries its country (U.S. events carry
+     "United States"). In the U.S. scope a consolidated event matches a
+     state filter when the event's own jurisdiction is the selected
+     place OR one of its announcements came from that place (e.g. a
+     governor's echo of a presidential order) — the same rule the
+     Illinois RSS feed uses. Additionally, when a U.S. state/territory
+     is selected and the "Include national events" toggle is on (the
+     default), every national (presidential) event matches: a
+     presidential order lowers flags in that state whether or not its
+     governor echoed it. Authority matching is symmetric: the event's
+     own authority or any announcing authority. */
   function placeMatches(ev) {
-    if (ev.scope === "intl") {
-      /* International events answer to the country filter (Advanced). */
-      return !state.country || ev.place === state.country;
+    if (state.scope === "intl") {
+      return !state.country || ev.country === state.country;
     }
+    if (ev.scope !== "us") return false;
     if (!state.place) return true;
     if (ev.place === state.place) return true;
     if ((ev.announcements || []).some(function (a) { return a.jurisdiction === state.place; })) return true;
@@ -88,9 +124,16 @@
 
   function eventCard(ev, section) {
     var who = esc(ev.authority) + (ev.authorityName ? " — " + esc(ev.authorityName) : "");
-    var place = ev.scope === "us" ? esc(ev.place) : esc(ev.country);
+    var place;
+    if (state.scope === "intl") {
+      /* In the world view every card names its country; U.S. cards
+         add their jurisdiction so a state order is still placed. */
+      place = esc(ev.country) + (ev.scope === "us" && ev.place && ev.place !== "US" ? " · " + esc(ev.place) : "");
+    } else {
+      place = ev.scope === "us" ? esc(ev.place) : esc(ev.country);
+    }
     var chips = '<span class="chip">' + esc(DATA.meta.categories[ev.category] || ev.category) + "</span>";
-    if (ev.scope === "intl" && ev.level) {
+    if (state.scope === "intl" && ev.level) {
       chips += '<span class="chip level">' + esc(DATA.meta.levelLabels[ev.level] || ev.level) + "</span>";
     }
     var also = "";
@@ -175,10 +218,6 @@
     return events.map(function (e) { return eventCard(e, "past"); }).join("");
   }
 
-  function filtersActive() {
-    return !!(state.place || state.country || state.authority || state.category || state.q);
-  }
-
   function addDaysToSet(set, startIso, endIso) {
     if (!startIso) return;
     var sp = startIso.split("-"), ep = (endIso || startIso).split("-");
@@ -254,10 +293,28 @@
     });
   }
 
-  /* Filtered Past Year (international): same treatment by
-     country → level → authority; each event is its authority's own
-     record, so an event passing the filters credits its authority. */
+  /* Filtered Past Year (international): rebuilt by
+     country → level → authority. Crediting follows the register's
+     announcement semantics: an event credits each of its announcing
+     authorities (U.S. consolidated events carry their announcements;
+     other countries' records credit their issuing authority), and the
+     country/authority filters apply per credit, so a filtered tally
+     here matches the same authority's U.S.-rollup tally. The United
+     States is one of the countries — its events sit in the same
+     structure. */
   var LEVEL_ORDER = ["national", "state_provincial", "local"];
+  function intlCredits(ev) {
+    if (ev.announcements && ev.announcements.length) {
+      return ev.announcements.map(function (a) {
+        return { country: ev.country, level: US_LEVEL[a.authorityKind] || ev.level || "national",
+          authority: a.authority, authorityName: a.authorityName,
+          start: a.start || ev.start || ev.startRecorded, end: a.end || ev.effEnd || ev.end };
+      });
+    }
+    return [{ country: ev.country, level: ev.level || "national",
+      authority: ev.authority, authorityName: ev.authorityName,
+      start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end }];
+  }
   function filteredIntlRollups() {
     var byId = {};
     DATA.pastYearIntl.forEach(function (c) {
@@ -270,24 +327,26 @@
     var countries = {};
     Object.keys(byId).forEach(function (id) {
       var ev = byId[id];
-      if (!matches(ev)) return;
-      var c = countries[ev.country];
-      if (!c) c = countries[ev.country] = { country: ev.country, daySet: {}, levels: {} };
-      addDaysToSet(c.daySet, ev.start || ev.startRecorded, ev.effEnd || ev.end);
-      var lvlName = ev.level || "national";
-      var lvl = c.levels[lvlName];
-      if (!lvl) {
-        lvl = c.levels[lvlName] = { level: lvlName,
-          label: (DATA.meta.levelLabels && DATA.meta.levelLabels[lvlName]) || lvlName, authorities: {} };
-      }
-      var g = lvl.authorities[ev.authority];
-      if (!g) {
-        g = lvl.authorities[ev.authority] = { authority: ev.authority,
-          authorityName: ev.authorityName || null, records: 0, daySet: {}, events: [] };
-      }
-      g.records++;
-      addDaysToSet(g.daySet, ev.start || ev.startRecorded, ev.effEnd || ev.end);
-      g.events.push(ev);
+      intlCredits(ev).forEach(function (cr) {
+        if (state.country && cr.country !== state.country) return;
+        if (state.authority && cr.authority !== state.authority) return;
+        var c = countries[cr.country];
+        if (!c) c = countries[cr.country] = { country: cr.country, daySet: {}, levels: {} };
+        addDaysToSet(c.daySet, cr.start, cr.end);
+        var lvl = c.levels[cr.level];
+        if (!lvl) {
+          lvl = c.levels[cr.level] = { level: cr.level,
+            label: (DATA.meta.levelLabels && DATA.meta.levelLabels[cr.level]) || cr.level, authorities: {} };
+        }
+        var g = lvl.authorities[cr.authority];
+        if (!g) {
+          g = lvl.authorities[cr.authority] = { authority: cr.authority,
+            authorityName: cr.authorityName || null, records: 0, daySet: {}, events: {} };
+        }
+        g.records++;
+        addDaysToSet(g.daySet, cr.start, cr.end);
+        g.events[ev.id] = ev;
+      });
     });
     return Object.keys(countries).map(function (name) {
       var c = countries[name];
@@ -296,7 +355,8 @@
         var auths = Object.keys(lvl.authorities).map(function (k) {
           var g = lvl.authorities[k];
           return { authority: g.authority, authorityName: g.authorityName, records: g.records,
-            days: Object.keys(g.daySet).length, events: sortEventsDesc(g.events) };
+            days: Object.keys(g.daySet).length,
+            events: sortEventsDesc(Object.keys(g.events).map(function (id) { return g.events[id]; })) };
         }).sort(function (a, b) { return (b.records - a.records) || (a.authority < b.authority ? -1 : 1); });
         return { level: lvl.level, label: lvl.label, authorities: auths,
           count: auths.reduce(function (n, a) { return n + a.records; }, 0) };
@@ -336,13 +396,11 @@
      and shared by renderPastYear and renderStats so the stat boxes and
      the rollups always describe the same filtered set. Unfiltered, the
      rows are the store's own Past Year tallies; with any filter active
-     (place, authority, category, search) they are rebuilt from the
-     filtered announcements/events. */
+     they are rebuilt from the filtered announcements/events. The U.S.
+     view renders the U.S. rollup; the International view renders the
+     country rollup, in which the United States is one country among
+     the rest. */
   function pastYearRows() {
-    /* Each side decides separately whether it renders the store's own
-       tallies or rollups rebuilt from the filtered set: the U.S. side
-       answers to the state/authority/category/search filters, the
-       international side to country/authority/category/search. */
     var usFiltered = !!(state.place || state.authority || state.category || state.q);
     var intlFiltered = !!(state.country || state.authority || state.category || state.q);
     return {
@@ -372,59 +430,64 @@
     /* Dropdown contents come from the generator's filter index, built
        from ALL events in the dataset — never from the 30-day section
        windows, which made states whose orders are all older (e.g.
-       Illinois) vanish from the list. The State dropdown always lists
-       U.S. jurisdictions (the primary row is the U.S. experience); the
-       Country dropdown, in Advanced Filters, always lists countries;
-       the Authority dropdown follows the selected scope. */
+       Illinois) vanish from the list. The State dropdown (Simple tab)
+       lists U.S. jurisdictions; the Country dropdown (Advanced tab)
+       lists every country in the record, the United States included;
+       the Authority dropdown follows the Advanced tab's scope. */
     var F = DATA.filters || {};
     var placeSel = document.getElementById("f-place");
     placeSel.innerHTML = '<option value="">All states</option>' +
-      (F.us ? F.us.places : []).map(function (p) { return '<option' + (state.place === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+      (F.us ? F.us.places : []).map(function (p) { return '<option' + (simple.place === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
     var countrySel = document.getElementById("f-country");
     countrySel.innerHTML = '<option value="">All countries</option>' +
-      (F.intl ? F.intl.places : []).map(function (p) { return '<option' + (state.country === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
-    var idx = F[state.scope] || { authorities: [] };
+      (F.intl ? F.intl.places : []).map(function (p) { return '<option' + (adv.country === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+    var idx = F[adv.scope] || { authorities: [] };
     var authSel = document.getElementById("f-authority");
     authSel.innerHTML = '<option value="">All authorities</option>' +
-      idx.authorities.map(function (a) { return '<option' + (state.authority === a ? " selected" : "") + ' value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
+      idx.authorities.map(function (a) { return '<option' + (adv.authority === a ? " selected" : "") + ' value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
   }
 
   /* Subscribe area: links point at the generated feed slice matching
-     the active filters. Priority: state/country (a U.S. state respects
-     the national-inclusion toggle) > authority > category > the scope
-     default. The calendar link is a webcal subscription — the feed
-     file lives at a stable address that the daily regeneration keeps
-     current, so a calendar subscribed once keeps receiving events. */
+     the ACTIVE tab's filters — never the inactive tab's. Simple tab:
+     state (respecting the national-inclusion toggle) > category >
+     United States. Advanced tab: country > authority > the scope's
+     own feed (International is the whole world, U.S. included). The
+     calendar link is a webcal subscription — the feed file lives at a
+     stable address that the daily regeneration keeps current, so a
+     calendar subscribed once keeps receiving events. */
   var SITE_HOST = "flagregister.github.io";
   function currentFeed() {
     var F = DATA.feeds;
     if (!F) return null;
-    if (state.scope !== "intl" && state.place && F.states && F.states[state.place]) {
-      var s = F.states[state.place];
-      return state.includeNational
-        ? { rss: s.rss, ics: s.ics, label: state.place + " (incl. national)" }
-        : { rss: s.rssOnly, ics: s.icsOnly, label: state.place + " (state orders only)" };
+    if (tab === "simple") {
+      if (simple.place && F.states && F.states[simple.place]) {
+        var s = F.states[simple.place];
+        return state.includeNational
+          ? { rss: s.rss, ics: s.ics, label: simple.place + " (incl. national)" }
+          : { rss: s.rssOnly, ics: s.icsOnly, label: simple.place + " (state orders only)" };
+      }
+      if (simple.category && F.categories && F.categories[simple.category]) {
+        var cg = F.categories[simple.category];
+        return { rss: cg.rss, ics: cg.ics, label: DATA.meta.categories[simple.category] || simple.category };
+      }
+      return F.us ? { rss: F.us.rss, ics: F.us.ics, label: "United States" } : null;
     }
-    if (state.scope !== "us" && state.country && F.countries && F.countries[state.country]) {
-      var c = F.countries[state.country];
-      return { rss: c.rss, ics: c.ics, label: state.country };
+    if (adv.scope === "intl") {
+      if (adv.country && F.countries && F.countries[adv.country]) {
+        var c = F.countries[adv.country];
+        return { rss: c.rss, ics: c.ics, label: adv.country };
+      }
+      if (adv.authority && F.authorities && F.authorities[adv.authority]) {
+        var a = F.authorities[adv.authority];
+        return { rss: a.rss, ics: a.ics, label: adv.authority };
+      }
+      return F.international ? { rss: F.international.rss, ics: F.international.ics, label: "International (incl. United States)" } : null;
     }
-    if (state.authority && F.authorities && F.authorities[state.authority]) {
-      var a = F.authorities[state.authority];
-      return { rss: a.rss, ics: a.ics, label: state.authority };
+    if (adv.authority && F.authorities && F.authorities[adv.authority]) {
+      var au = F.authorities[adv.authority];
+      return { rss: au.rss, ics: au.ics, label: adv.authority };
     }
-    if (state.category && F.categories && F.categories[state.category]) {
-      var cg = F.categories[state.category];
-      return { rss: cg.rss, ics: cg.ics, label: DATA.meta.categories[state.category] || state.category };
-    }
-    if (state.scope === "intl" && F.international) {
-      return { rss: F.international.rss, ics: F.international.ics, label: "International" };
-    }
-    if (state.scope === "all" && F.all) {
-      return { rss: F.all.rss, ics: F.all.ics, label: "All events" };
-    }
-    if (F.us) return { rss: F.us.rss, ics: F.us.ics, label: "United States" };
-    return F.all ? { rss: F.all.rss, ics: F.all.ics, label: "All events" } : null;
+    return F.us ? { rss: F.us.rss, ics: F.us.ics, label: "United States" } : null;
   }
 
   function renderSubscribe() {
@@ -440,15 +503,85 @@
     urlEl.textContent = "https://" + SITE_HOST + "/" + f.ics;
   }
 
-  /* The national-inclusion toggle is offered only when a U.S.
-     state/territory is selected ("US" itself is the nationwide
-     jurisdiction, where the toggle would mean nothing). */
+  /* The national-inclusion toggle is offered only on the Simple tab
+     when a U.S. state/territory is selected ("US" itself is the
+     nationwide jurisdiction, where the toggle would mean nothing). */
   function updateNatToggle() {
     var wrap = document.getElementById("nat-wrap");
-    wrap.hidden = !(state.place && state.place !== "US" && isUSPlace(state.place) && state.scope !== "intl");
+    wrap.hidden = !(tab === "simple" && simple.place && simple.place !== "US" && isUSPlace(simple.place));
+  }
+
+  /* Tab chrome: the active tab is unmistakable (navy fill, its pane
+     the only one visible), the Advanced tab button names its active
+     choices, an inactive tab holding saved selections carries a dot,
+     and the summary line under the panel states in plain words what
+     is filtering now — and, when the other tab holds selections, that
+     they are saved but not applied. */
+  function simpleIsSet() {
+    return !!(simple.place || simple.category || simple.q);
+  }
+  function advIsSet() {
+    return adv.scope !== "us" || !!adv.country || !!adv.authority;
+  }
+  function advSummaryText() {
+    if (!advIsSet()) return "";
+    var bits = [adv.scope === "intl" ? "International" : "United States"];
+    if (adv.scope === "intl" && adv.country) bits.push(adv.country);
+    if (adv.authority) bits.push(adv.authority);
+    return " — " + bits.join(" · ");
+  }
+  function simpleDescriptor() {
+    var bits = [];
+    if (simple.place) bits.push(simple.place === "US" ? "nationwide" : simple.place);
+    if (simple.category) bits.push(DATA.meta.categories[simple.category] || simple.category);
+    if (simple.q) bits.push('search "' + simple.q + '"');
+    return bits.join(", ");
+  }
+  function renderChrome() {
+    document.getElementById("tab-btn-simple").setAttribute("aria-selected", tab === "simple" ? "true" : "false");
+    document.getElementById("tab-btn-advanced").setAttribute("aria-selected", tab === "advanced" ? "true" : "false");
+    document.getElementById("pane-simple").hidden = tab !== "simple";
+    document.getElementById("pane-advanced").hidden = tab !== "advanced";
+    document.getElementById("adv-tab-sum").textContent = advSummaryText();
+    document.getElementById("dot-simple").hidden = !(tab !== "simple" && simpleIsSet());
+    document.getElementById("dot-advanced").hidden = !(tab !== "advanced" && advIsSet());
+    var html;
+    if (tab === "simple") {
+      var bits = ["United States"];
+      if (simple.place) {
+        bits.push(simple.place === "US" ? "nationwide"
+          : esc(simple.place) + (simple.includeNational ? " (including national events)" : " (state orders only)"));
+      }
+      if (simple.category) bits.push(esc(DATA.meta.categories[simple.category] || simple.category));
+      if (simple.q) bits.push('search &ldquo;' + esc(simple.q) + "&rdquo;");
+      html = "<strong>Now showing:</strong> " + bits.join(" · ") + ".";
+      if (advIsSet()) {
+        html += " Advanced selections are saved but not applied while the Simple tab is active.";
+      }
+    } else {
+      var abits = [adv.scope === "intl" ? "International (United States included)" : "United States"];
+      if (adv.scope === "intl" && adv.country) abits.push(esc(adv.country));
+      if (adv.authority) abits.push(esc(adv.authority));
+      html = "<strong>Now showing:</strong> " + abits.join(" · ") + ".";
+      if (simpleIsSet()) {
+        html += " Your Simple selections (" + esc(simpleDescriptor()) + ") are saved but not applied while the Advanced tab is active.";
+      }
+    }
+    document.getElementById("view-summary").innerHTML = html;
+  }
+
+  /* Controls that don't apply under the Advanced tab's scope are
+     disabled rather than left to conflict silently: the Country
+     filter exists only in the International scope. */
+  function updateAdvControls() {
+    document.getElementById("f-country").disabled = adv.scope !== "intl";
+    document.querySelectorAll(".scope-switch button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-scope") === adv.scope ? "true" : "false");
+    });
   }
 
   function render() {
+    syncState();
     var py = pastYearRows();
     renderStats(py);
     renderSection("list-current", DATA.sections.current, "current");
@@ -457,27 +590,32 @@
     renderPastYear(py);
     renderSubscribe();
     updateNatToggle();
+    updateAdvControls();
+    renderChrome();
   }
 
+  document.getElementById("tab-btn-simple").addEventListener("click", function () {
+    if (tab !== "simple") { tab = "simple"; render(); }
+  });
+  document.getElementById("tab-btn-advanced").addEventListener("click", function () {
+    if (tab !== "advanced") { tab = "advanced"; render(); }
+  });
   document.querySelectorAll(".scope-switch button").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      state.scope = btn.getAttribute("data-scope");
-      /* State and country selections are separate filters and survive
-         a scope switch; the authority list is scope-specific, so it
-         resets. */
-      state.authority = "";
-      document.querySelectorAll(".scope-switch button").forEach(function (b) {
-        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
-      });
+      adv.scope = btn.getAttribute("data-scope");
+      /* The authority list is scope-specific, so it resets; the
+         country selection is kept but simply does not apply under
+         the United States scope. */
+      adv.authority = "";
       fillFilters(); render();
     });
   });
-  document.getElementById("f-place").addEventListener("change", function (e) { state.place = e.target.value; render(); });
-  document.getElementById("f-country").addEventListener("change", function (e) { state.country = e.target.value; render(); });
-  document.getElementById("f-nat").addEventListener("change", function (e) { state.includeNational = e.target.checked; render(); });
-  document.getElementById("f-authority").addEventListener("change", function (e) { state.authority = e.target.value; render(); });
-  document.getElementById("f-category").addEventListener("change", function (e) { state.category = e.target.value; render(); });
-  document.getElementById("f-q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
+  document.getElementById("f-place").addEventListener("change", function (e) { simple.place = e.target.value; render(); });
+  document.getElementById("f-country").addEventListener("change", function (e) { adv.country = e.target.value; render(); });
+  document.getElementById("f-nat").addEventListener("change", function (e) { simple.includeNational = e.target.checked; render(); });
+  document.getElementById("f-authority").addEventListener("change", function (e) { adv.authority = e.target.value; render(); });
+  document.getElementById("f-category").addEventListener("change", function (e) { simple.category = e.target.value; render(); });
+  document.getElementById("f-q").addEventListener("input", function (e) { simple.q = e.target.value; render(); });
 
   fillFilters();
   render();

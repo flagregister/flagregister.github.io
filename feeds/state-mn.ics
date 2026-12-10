@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MN Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Half-staff: Craig Bell — Elko New Market Police Chief and Emergency Management Director\; killed December 4\, 2026\, off duty\, confronting a prowler in Minneapolis
@@ -15,7 +15,7 @@ URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

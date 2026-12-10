@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Governor of Florida Half-Staff Events
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Half-staff: Naval Air Station Pensacola Remembrance Day — victims of the December 6\, 2019 terrorist attack (ENS Joshua K. Watson\, Airman Mohammed S. Haitham\, Airman Apprentice Cameron S. Walters)
@@ -15,7 +15,7 @@ URL:https://flgov.com/eog/node/7060
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

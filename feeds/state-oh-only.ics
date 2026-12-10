@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — OH Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-former-state-representative-marilyn-slaby-governor-2026-10-31@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Half-staff: Marilyn Slaby — Former State Representative
@@ -15,7 +15,7 @@ URL:https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/10/28/file_att
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-north-royalton-firefighter-ryan-milligan-governor-2026-11-09@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Half-staff: Ryan Milligan — North Royalton Firefighter

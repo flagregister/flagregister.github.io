@@ -99,17 +99,36 @@ a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 .control.nat-toggle .check input { width: 17px; height: 17px; accent-color: var(--navy); margin: 0; }
 .control.nat-toggle .hint { font-size: 13px; color: var(--muted); }
 
-/* Advanced filters — its own collapsed block under the primary row */
-.advanced {
-  margin: 10px 0 4px; padding: 10px 14px;
+/* Filter tabs — exactly one tab's filter set is active at a time.
+   The active tab is filled navy so the governing view is unmistakable;
+   a red dot on an inactive tab means it holds saved selections that
+   are not currently applied. */
+.filter-panel { margin: 20px 0 4px; }
+.tabs { display: flex; gap: 6px; }
+.tab {
+  appearance: none; font: inherit; font-size: 15px; font-weight: 700;
+  padding: 9px 20px; cursor: pointer;
+  background: var(--cream-dark); color: var(--muted);
+  border: 1px solid var(--line); border-bottom: none;
+}
+.tab:hover { color: var(--navy); }
+.tab[aria-selected="true"] { background: var(--navy); color: var(--cream); border-color: var(--navy); }
+.tab[aria-selected="true"]:hover { color: var(--cream); }
+.tab .tab-sum { font-weight: 400; font-size: 13px; margin-left: 6px; }
+.tab-dot {
+  display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--red); margin-left: 8px; vertical-align: middle;
+}
+.tab-pane {
   background: var(--cream-dark); border: 1px solid var(--line);
+  border-top: 3px solid var(--navy); padding: 14px;
 }
-.advanced > summary {
-  cursor: pointer; font-size: 12.5px; text-transform: uppercase;
-  letter-spacing: .08em; color: var(--navy); font-weight: 700;
-}
-.adv-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 12px; }
+.tab-pane .controls { margin: 0; padding: 0; background: none; border: none; }
+.adv-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
 .adv-note { color: var(--muted); font-size: 13.5px; margin: 10px 0 2px; max-width: 78ch; }
+.control select:disabled { opacity: .45; cursor: not-allowed; }
+.view-summary { font-size: 14px; color: var(--ink); margin: 10px 2px 0; }
+.view-summary strong { color: var(--navy); }
 
 /* Subscribe area */
 .subscribe {

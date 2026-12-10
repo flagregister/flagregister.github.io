@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — IL Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:il-2026-greg-witt@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261031
 SUMMARY:Half-staff: Greg Witt — Rutland-Dundee Fire Protection District Firefighter\; died in the line of duty October 25\, 2026
@@ -15,7 +15,7 @@ URL:https://thelansingjournal.org/2026/10/28/honoring-illinois-fallen-greg-witt-
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

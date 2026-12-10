@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Remembrance day Half-Staff Events
 BEGIN:VEVENT
 UID:intl-indigenous-veterans-day-2026-provincially-initiated-half-masting-section-10-2026-11-08@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Half-staff: Indigenous Veterans' Day — provincially initiated half-masting (Section 10)
@@ -15,7 +15,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Half-staff: Remembrance Day
@@ -24,7 +24,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Half-staff: Remembrance Day — commemoration of Australians who died or suffered in wars\, conflicts and peace operations
@@ -33,7 +33,7 @@ URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/austr
 END:VEVENT
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Half-staff: Naval Air Station Pensacola Remembrance Day — victims of the December 6\, 2019 terrorist attack (ENS Joshua K. Watson\, Airman Mohammed S. Haitham\, Airman Apprentice Cameron S. Walters)
@@ -42,7 +42,7 @@ URL:https://flgov.com/eog/node/7060
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Half-staff: National Day of Remembrance and Action on Violence Against Women
@@ -51,7 +51,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack

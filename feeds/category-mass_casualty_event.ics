@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Mass-casualty event Half-Staff Events
 BEGIN:VEVENT
 UID:or-2026-silver-rail-shooting@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Half-staff: Victims and survivors of the Silver Rail Elementary School shooting — October 15\, 2026
@@ -15,7 +15,7 @@ URL:https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-ord
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-tragedy-at-canadian-forces-base-wainwright-alberta-october-17-2026-ontario-provincial-order-2026-10-17@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261027
 SUMMARY:Half-staff: Tragedy at Canadian Forces Base Wainwright — Alberta\; October 17\, 2026 (Ontario provincial order)
@@ -24,7 +24,7 @@ URL:http://www.ontario.ca/document/flag-protocol/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-tragedy-at-canadian-forces-base-wainwright-alberta-canadian-armed-forces-members-killed-in-a-tragedy-at-the-base-on-octo@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261027
 SUMMARY:Half-staff: Tragedy at Canadian Forces Base Wainwright — Alberta\; Canadian Armed Forces members killed in a tragedy at the base on October 17\, 2026
@@ -33,7 +33,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-victims-of-the-karak-church-terrorist-attack-worshippers-killed-at-st-george-greek-orthodox-church-humud-karak-governora@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261026
 SUMMARY:Half-staff: Victims of the Karak church terrorist attack — worshippers killed at St George Greek Orthodox Church\, Humud\, Karak Governorate
@@ -42,7 +42,7 @@ URL:https://petra.gov.jo/en/news/jordan-declares-three-day-national-mourning-for
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-victims-and-survivors-of-the-lewiston-tragedy-three-year-anniversary-of-the-october-25-2023-mass-shootings-18-killed-gov@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Half-staff: Victims and survivors of the Lewiston tragedy — three-year anniversary of the October 25\, 2023 mass shootings (18 killed)
@@ -51,7 +51,7 @@ URL:https://www.maine.gov/governor/mills/newsroom
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-urda-railway-accident-victims-victims-of-the-high-speed-train-accident-at-urda-toledo-on-28-october-2026-2026-10-29@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261101
 SUMMARY:Half-staff: Urda railway accident victims — victims of the high-speed train accident at Urda (Toledo) on 28 October 2026
@@ -60,7 +60,7 @@ URL:https://www.boe.es/boe/dias/2026/10/28/index.php?lang=en
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-krak-w-main-market-square-attack-victims-six-people-killed-in-the-7-november-2026-shooting-vehicle-attack-in-krak-w-2026@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261110
 SUMMARY:Half-staff: Kraków Main Market Square attack victims — six people killed in the 7 November 2026 shooting/vehicle attack in Kraków
@@ -69,7 +69,7 @@ URL:https://BialystokOnline.pl/zaloba-narodowa-po-tragedii-w-krakowie-bialystok-
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-victims-of-the-trappes-and-la-verri-re-racist-terrorist-attack-of-23-october-2026-pengo-bossio-wangi-aged-26-killed-and-@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Half-staff: Victims of the Trappes and La Verrière racist terrorist attack of 23 October — Pengo Bossio Wangi\, aged 26\, killed and seven people wounded (municipal lowering at Saint-Brevin-les-Pins for the national tribute)
@@ -78,7 +78,7 @@ URL:https://www.saint-brevin.fr/actualites/hommage-national-aux-victimes-de-latt
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Half-staff: Bondi Beach Attack – Commemoration — victims of the antisemitic terrorist attack at Bondi Beach\, one year on

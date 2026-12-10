@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Government of Canada — Department of Canadian Heritage Half-Staff Events
 BEGIN:VEVENT
 UID:intl-tragedy-at-canadian-forces-base-wainwright-alberta-canadian-armed-forces-members-killed-in-a-tragedy-at-the-base-on-octo@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261027
 SUMMARY:Half-staff: Tragedy at Canadian Forces Base Wainwright — Alberta\; Canadian Armed Forces members killed in a tragedy at the base on October 17\, 2026
@@ -15,7 +15,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-daniel-poon-traffic-agent-special-constable-city-of-toronto-killed-on-duty-october-29-2026-2026-10-30@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261103
 SUMMARY:Half-staff: Daniel Poon — Traffic Agent Special Constable\, City of Toronto\, killed on duty October 29\, 2026
@@ -24,7 +24,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-indigenous-veterans-day-2026-provincially-initiated-half-masting-section-10-2026-11-08@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Half-staff: Indigenous Veterans' Day — provincially initiated half-masting (Section 10)
@@ -33,7 +33,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Half-staff: Remembrance Day
@@ -42,7 +42,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Half-staff: National Day of Remembrance and Action on Violence Against Women
@@ -51,7 +51,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.github.io
-DTSTAMP:20261210T131010Z
+DTSTAMP:20261210T132741Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261215
 SUMMARY:Half-staff: L. Yves Fortier — former federal cabinet minister\, died December 6\, 2026
