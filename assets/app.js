@@ -18,10 +18,25 @@
   function inScope(ev) {
     return state.scope === "all" || ev.scope === state.scope;
   }
+  /* A consolidated event matches a place filter when the event's own
+     jurisdiction is the selected place OR one of its announcements came
+     from that place (e.g. a governor's echo of a presidential order) —
+     the same rule the Illinois RSS feed uses. Authority matching is
+     symmetric: the event's own authority or any announcing authority. */
+  function placeMatches(ev) {
+    if (!state.place) return true;
+    if (ev.place === state.place) return true;
+    return (ev.announcements || []).some(function (a) { return a.jurisdiction === state.place; });
+  }
+  function authorityMatches(ev) {
+    if (!state.authority) return true;
+    if (ev.authority === state.authority) return true;
+    return (ev.announcements || []).some(function (a) { return a.authority === state.authority; });
+  }
   function matches(ev) {
     if (!inScope(ev)) return false;
-    if (state.place && ev.place !== state.place) return false;
-    if (state.authority && ev.authority !== state.authority) return false;
+    if (!placeMatches(ev)) return false;
+    if (!authorityMatches(ev)) return false;
     if (state.category && ev.category !== state.category) return false;
     if (state.q) {
       var hay = (ev.name + " " + ev.authority + " " + (ev.authorityName || "") + " " + ev.place).toLowerCase();
@@ -66,6 +81,25 @@
       var others = ev.announcements.slice(1).map(function (a) { return esc(a.authority); }).join("; ");
       also = '<div class="announce">Also announced by: ' + others + "</div>";
     }
+    /* When this card is in the result set only because an announcement
+       (not the event's own jurisdiction/authority) matched the active
+       filter, say so — otherwise a presidential order in an Illinois
+       result set looks like a mistake. */
+    var via = [];
+    if (state.place && ev.place !== state.place) {
+      via = via.concat((ev.announcements || []).filter(function (a) { return a.jurisdiction === state.place; }));
+    }
+    if (state.authority && ev.authority !== state.authority) {
+      (ev.announcements || []).forEach(function (a) {
+        if (a.authority === state.authority && via.indexOf(a) === -1) via.push(a);
+      });
+    }
+    var viaLine = "";
+    if (via.length) {
+      var viaNames = [];
+      via.forEach(function (a) { if (viaNames.indexOf(a.authority) === -1) viaNames.push(a.authority); });
+      viaLine = '<div class="announce match-note">Also announced by ' + viaNames.map(esc).join("; ") + "</div>";
+    }
     var notes = ev.notes ? '<details><summary>Details &amp; notes</summary><div class="notes">' + esc(ev.notes) + "</div></details>" : "";
     var scopeText = ev.scopeText ? '<div class="scope-text">' + esc(ev.scopeText) + "</div>" : "";
     var source = ev.sourceUrl ? '<div class="source">Source (' + esc(ev.sourceType || "official") + '): <a href="' + esc(ev.sourceUrl) + '" rel="noopener">official record</a></div>' : "";
@@ -73,7 +107,7 @@
       "<h3>" + esc(ev.name) + "</h3>" +
       '<div class="meta"><span class="who">' + who + '</span> · ' + place + "</div>" +
       '<div class="dates">' + windowText(ev) + "</div>" +
-      scopeText + '<div class="chips">' + chips + "</div>" + also + notes + source +
+      scopeText + '<div class="chips">' + chips + "</div>" + viaLine + also + notes + source +
       "</article>";
   }
 
@@ -113,6 +147,24 @@
     return events.map(function (e) { return eventCard(e, "past"); }).join("");
   }
 
+  function filtersActive() {
+    return !!(state.place || state.authority || state.category || state.q);
+  }
+
+  /* With filters active, a rollup shows the drill events that match
+     (place matching includes announcement jurisdictions, so a state
+     filter surfaces both the state's own orders and its echoes of
+     national orders under the national authority's rollup). A rollup
+     whose own place/authority is the selected one stays visible even
+     when none of its credited events match the other filters. */
+  function drillFor(events, direct) {
+    if (!filtersActive()) return { show: true, events: events };
+    var matched = events.filter(matches);
+    if (matched.length) return { show: true, events: matched };
+    if (direct) return { show: true, events: events };
+    return { show: false, events: [] };
+  }
+
   function renderPastYear() {
     var usEl = document.getElementById("pastyear-us");
     var intlEl = document.getElementById("pastyear-intl");
@@ -120,26 +172,36 @@
     intlEl.style.display = state.scope === "us" ? "none" : "";
     if (state.scope !== "intl") {
       usEl.innerHTML = DATA.pastYearUS.map(function (r) {
+        var direct = (state.place && r.place === state.place) ||
+                     (state.authority && r.authority === state.authority);
+        var d = drillFor(r.events, direct);
+        if (!d.show) return "";
         return '<details class="rollup"><summary>' +
           '<span class="r-name">' + esc(r.authority) + "</span>" +
           (r.authorityName ? '<span class="r-sub">' + esc(r.authorityName) + "</span>" : "") +
           '<span class="r-sub">' + esc(r.place) + "</span>" +
           '<span class="r-nums">' + r.records + (r.records === 1 ? " announcement" : " announcements") + " · " + r.days + " days at half-staff</span>" +
-          "</summary>" + '<div class="drill">' + drillEvents(r.events) + "</div></details>";
+          "</summary>" + '<div class="drill">' + drillEvents(d.events) + "</div></details>";
       }).join("");
     }
     if (state.scope !== "us") {
       intlEl.innerHTML = DATA.pastYearIntl.map(function (c) {
         var levels = c.levels.map(function (l) {
           var auths = l.authorities.map(function (a) {
+            var direct = (state.place && c.country === state.place) ||
+                         (state.authority && a.authority === state.authority);
+            var d = drillFor(a.events, direct);
+            if (!d.show) return "";
             return '<details class="rollup"><summary>' +
               '<span class="r-name">' + esc(a.authority) + "</span>" +
               (a.authorityName ? '<span class="r-sub">' + esc(a.authorityName) + "</span>" : "") +
               '<span class="r-nums">' + a.records + (a.records === 1 ? " event" : " events") + " · " + a.days + " days at half-staff</span>" +
-              "</summary>" + '<div class="drill">' + drillEvents(a.events) + "</div></details>";
+              "</summary>" + '<div class="drill">' + drillEvents(d.events) + "</div></details>";
           }).join("");
+          if (!auths) return "";
           return '<div class="level-head">' + esc(l.label) + " — " + l.count + (l.count === 1 ? " event" : " events") + "</div>" + auths;
         }).join("");
+        if (!levels) return "";
         return '<div class="country-head"><h3>' + esc(c.country) + '</h3>' +
           '<span class="r-nums">' + c.count + (c.count === 1 ? " event" : " events") + " · " + c.days + " days at half-staff</span></div>" + levels;
       }).join("");
@@ -147,18 +209,17 @@
   }
 
   function fillFilters() {
-    var places = {}, authorities = {};
-    ["current", "upcoming", "recent"].forEach(function (s) {
-      DATA.sections[s].forEach(function (e) {
-        if (inScope(e)) { places[e.place] = 1; authorities[e.authority] = 1; }
-      });
-    });
+    /* Dropdown contents come from the generator's filter index, built
+       from ALL events in the dataset — never from the 30-day section
+       windows, which made states whose orders are all older (e.g.
+       Illinois) vanish from the list. */
+    var idx = (DATA.filters && DATA.filters[state.scope]) || { places: [], authorities: [] };
     var placeSel = document.getElementById("f-place");
     var authSel = document.getElementById("f-authority");
     placeSel.innerHTML = '<option value="">All ' + (state.scope === "intl" ? "countries" : "states &amp; jurisdictions") + "</option>" +
-      Object.keys(places).sort().map(function (p) { return '<option' + (state.place === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
+      idx.places.map(function (p) { return '<option' + (state.place === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
     authSel.innerHTML = '<option value="">All authorities</option>' +
-      Object.keys(authorities).sort().map(function (a) { return '<option' + (state.authority === a ? " selected" : "") + ' value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
+      idx.authorities.map(function (a) { return '<option' + (state.authority === a ? " selected" : "") + ' value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
     document.getElementById("f-place-label").textContent = state.scope === "intl" ? "Country" : "State / jurisdiction";
   }
 

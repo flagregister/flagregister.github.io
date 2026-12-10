@@ -118,6 +118,7 @@ section.block > h2 .count { color: var(--red); }
 .event summary { cursor: pointer; color: var(--navy); font-size: 13.5px; }
 .event .notes { color: var(--ink); white-space: pre-wrap; margin-top: 6px; }
 .event .announce { margin-top: 6px; font-size: 13.5px; color: var(--muted); }
+.event .announce.match-note { color: var(--red); font-weight: 600; }
 .event .source { font-size: 13.5px; margin-top: 6px; }
 
 /* Past year rollups */
