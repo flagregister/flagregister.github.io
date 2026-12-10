@@ -1,31 +1,64 @@
-/* Flag Register — shared visitor preferences (Changes 3 & 4,
- * Bill, 2026-12-10).
+/* Flag Register — shared preferences + location bootstrap
+ * (Changes 3 & 4, as amended by Bill, 2026-12-10).
  *
- * One first-party cookie, `fr_prefs`, a small JSON object, ~180-day
- * expiry, path=/, SameSite=Lax. It stores ONLY preference values:
- * the register's last-used filters, the Calendar / Flag Code country
- * selection, the widget picker's place, the visitor's resolved home
- * place (state / country / territory codes, set by "Use my location"
- * or a manual place pick), and whether the cookie notice has been
- * dismissed. NEVER raw latitude/longitude or anything else. There is
- * no tracking and no advertising; nothing is sent to third parties.
+ * ONE first-party cookie, `fr_prefs`, a small JSON object, ~180-day
+ * expiry, path=/, SameSite=Lax, shared by every surface (register,
+ * Flag Calendar, Flag Code, widget landing). Schema (v2):
  *
- * Precedence everywhere: explicit URL query params (shared links)
- * beat the cookie; the cookie beats first-visit inference (the
- * timezone country below); any manual change updates the cookie
- * immediately.
+ *   country         covered-country code: us | ca | au | gb | nz
+ *   usState         U.S. state/territory code, or null
+ *   source          how the location was set: geo | manual | inferred
+ *   locateAttempted true once the one-time locate attempt has run
+ *   filters         the register's last-used filter values
+ *   widget          the widget picker's last place code
+ *   notice          1 once the cookie notice has been dismissed
  *
- * The timezone inference preselects a covered country WITHOUT any
- * geolocation permission prompt: Intl.DateTimeFormat's resolved
- * timezone is mapped to a country for the covered set (United
- * States, Canada, Australia, United Kingdom, New Zealand), falling
- * back to the United States for any other zone. The register's
- * "Use my location" button remains the only prompted flow.
+ * The cookie stores ONLY place codes and preference values — never
+ * raw latitude/longitude or anything else. No tracking, no
+ * advertising; nothing is sent to third parties.
+ *
+ * LOCATION BOOTSTRAP — identical on every surface:
+ *   1. An explicit URL query parameter beats everything (a shared
+ *      link reproduces its view; surfaces implement this in their
+ *      own init and the bootstrap never overrides a URL choice).
+ *   2. A saved cookie location beats inference and is applied as-is.
+ *   3. First visit (no cookie location yet): the bootstrap tries to
+ *      locate the visitor — it writes locateAttempted to the cookie
+ *      IMMEDIATELY, then calls the browser geolocation API (which
+ *      prompts once; the flag means the prompt can only ever fire
+ *      once per visitor, from whichever surface they land on first).
+ *      On success the coordinates are resolved by bounding box to a
+ *      country (and, for the U.S., a state) and saved with
+ *      source "geo". On denial, timeout, or unavailability, the
+ *      timezone-inferred country is saved as the soft default with
+ *      source "inferred" (state unset), falling back to the United
+ *      States when the timezone is outside the covered set.
+ *   A resolved location is announced on window as a "fr-location"
+ *   CustomEvent ({country, usState, source}); surfaces that have
+ *   not been given a URL choice and have not been touched by the
+ *   visitor apply it when it arrives.
+ *
+ * MANUAL CHANGES WIN EVERYWHERE: picking a place on the register,
+ * a country on the calendar / flag-code switcher, or a place in the
+ * widget picker all go through FRPrefs.setLocation(), which keeps
+ * country + usState in sync (picking Illinois implies country US;
+ * picking Canada clears the U.S. state), marks source "manual", and
+ * syncs the register's saved filters and the widget picker's saved
+ * place to the same location, so every other surface's next load
+ * opens on it.
  */
 (function () {
   "use strict";
   var COOKIE = "fr_prefs";
   var DAYS = 180;
+
+  var COUNTRY_NAMES = { us: "United States", ca: "Canada", au: "Australia",
+    gb: "United Kingdom", nz: "New Zealand" };
+  var NAME_TO_CODE = { "United States": "us", "Canada": "ca", "Australia": "au",
+    "United Kingdom": "gb", "New Zealand": "nz" };
+  var WIDGET_NATIONAL = { us: "us", ca: "canada", au: "australia",
+    gb: "united-kingdom", nz: "new-zealand" };
+  var COUNTRY_CODES = ["us", "ca", "au", "gb", "nz"];
 
   function read() {
     try {
@@ -56,17 +89,54 @@
       for (var k in patch) {
         if (Object.prototype.hasOwnProperty.call(patch, k)) p[k] = patch[k];
       }
-      p.v = 1;
+      p.v = 2;
       write(p);
       return p;
     },
     clear: function () {
       document.cookie = COOKIE + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax";
+    },
+    /* The one writer for location changes (bootstrap + every
+       manual pick on every surface). loc: {country, usState,
+       source}. Keeps the register's saved filters and the widget
+       picker's saved place in sync with the location, unless
+       opts.keepWidget is set (the change came from the widget
+       picker itself, which records its exact place separately). */
+    setLocation: function (loc, opts) {
+      opts = opts || {};
+      var p = read();
+      p.country = loc.country;
+      p.usState = loc.usState || null;
+      p.source = loc.source;
+      if (opts.attempted) p.locateAttempted = true;
+      var f = p.filters || {};
+      if (loc.country === "us") {
+        f.scope = "us";
+        f.place = loc.usState || "";
+        f.country = "";
+        f.territory = "";
+      } else {
+        f.scope = "intl";
+        f.place = "";
+        f.country = COUNTRY_NAMES[loc.country] || "";
+        f.territory = "";
+      }
+      if (f.category === undefined) f.category = "";
+      if (f.nat === undefined) f.nat = true;
+      p.filters = f;
+      if (!opts.keepWidget) {
+        p.widget = loc.country === "us" && loc.usState
+          ? loc.usState.toLowerCase()
+          : (WIDGET_NATIONAL[loc.country] || "us");
+      }
+      p.v = 2;
+      write(p);
+      return p;
     }
   };
   window.FRPrefs = FRPrefs;
 
-  /* ---- timezone -> country (covered set) ---- */
+  /* ---- geography: timezone inference + bounding boxes ---- */
   var CA_TZ = ["America/Toronto", "America/Montreal", "America/Vancouver",
     "America/Winnipeg", "America/Edmonton", "America/Halifax", "America/St_Johns",
     "America/Regina", "America/Whitehorse", "America/Yellowknife", "America/Iqaluit",
@@ -94,25 +164,132 @@
     if (tz === "Pacific/Auckland" || tz === "Pacific/Chatham") return "nz";
     return "us";
   }
-  window.FRGeo = { countryFromTimezone: countryFromTimezone };
+
+  /* U.S. state bounding boxes [latMin, latMax, lngMin, lngMax] —
+     the canonical copy of the register's table (the register's own
+     locate keeps a fallback copy and prefers this resolver). */
+  var STATE_BBOX = {
+    AL: [30.2, 35.0, -88.5, -84.9], AK: [51.2, 71.4, -179.9, -129.9], AZ: [31.3, 37.0, -114.8, -109.0],
+    AR: [33.0, 36.5, -94.6, -89.6], CA: [32.5, 42.0, -124.4, -114.1], CO: [36.9, 41.0, -109.1, -102.0],
+    CT: [40.9, 42.1, -73.7, -71.8], DE: [38.4, 39.9, -75.8, -75.0], DC: [38.8, 39.0, -77.1, -76.9],
+    FL: [24.4, 31.0, -87.6, -79.8], GA: [30.4, 35.0, -85.6, -80.8], HI: [18.9, 22.2, -161.0, -154.8],
+    ID: [42.0, 49.0, -117.2, -111.0], IL: [36.9, 42.5, -91.5, -87.5], IN: [37.8, 41.8, -88.1, -84.8],
+    IA: [40.4, 43.5, -96.6, -91.1], KS: [37.0, 40.0, -102.1, -94.6], KY: [36.5, 39.2, -89.5, -82.0],
+    LA: [28.9, 33.0, -94.1, -88.9], ME: [43.1, 47.5, -71.1, -66.9], MD: [37.9, 39.7, -79.5, -75.0],
+    MA: [41.2, 42.9, -73.5, -69.9], MI: [41.7, 48.3, -90.4, -82.4], MN: [43.5, 49.4, -97.2, -89.5],
+    MS: [30.2, 35.0, -91.7, -88.1], MO: [35.9, 40.6, -95.8, -89.1], MT: [44.4, 49.0, -116.1, -104.0],
+    NE: [39.9, 43.0, -104.1, -95.3], NV: [35.0, 42.0, -120.0, -114.0], NH: [42.7, 45.3, -72.6, -70.6],
+    NJ: [38.9, 41.4, -75.6, -73.9], NM: [31.3, 37.0, -109.1, -103.0], NY: [40.5, 45.0, -79.8, -71.9],
+    NC: [33.8, 36.6, -84.3, -75.4], ND: [45.9, 49.0, -104.1, -96.6], OH: [38.4, 41.9, -84.8, -80.5],
+    OK: [33.6, 37.0, -103.0, -94.4], OR: [42.0, 46.3, -124.2, -116.5], PA: [39.7, 42.3, -80.5, -74.7],
+    RI: [41.3, 42.0, -71.9, -71.1], SC: [32.0, 35.2, -83.4, -78.5], SD: [42.5, 45.9, -104.1, -96.4],
+    TN: [34.9, 36.7, -90.3, -81.6], TX: [25.8, 36.5, -106.6, -93.5], UT: [37.0, 42.0, -114.1, -109.0],
+    VT: [42.7, 45.0, -73.4, -71.5], VA: [36.5, 39.5, -83.7, -75.2], WA: [45.5, 49.0, -124.7, -116.9],
+    WV: [37.2, 40.6, -82.6, -77.7], WI: [42.5, 47.1, -92.9, -86.8], WY: [40.9, 45.0, -111.1, -104.0],
+    AS: [-14.4, -14.2, -170.8, -169.4], GU: [13.2, 13.7, 144.6, 145.0], MP: [14.0, 20.6, 144.9, 146.1],
+    PR: [17.9, 18.5, -67.3, -65.6], VI: [17.6, 18.4, -65.1, -64.6]
+  };
+  /* Country bounding boxes, checked after the state boxes (a point
+     in a U.S. state box is the U.S. by definition here) and before
+     the broad U.S. box. Bounding boxes are approximate — the same
+     limitation the register's locate has always carried. */
+  var COUNTRY_BBOX = [
+    ["ca", [41.7, 83.1, -141.0, -52.6]],
+    ["au", [-43.6, -10.4, 113.0, 153.6]],
+    ["gb", [49.9, 58.7, -8.2, 1.8]],
+    ["nz", [-47.3, -34.4, 166.4, 178.6]],
+    ["us", [24.4, 71.4, -180.0, -66.9]]
+  ];
+  function inBox(lat, lng, b) {
+    return lat >= b[0] && lat <= b[1] && lng >= b[2] && lng <= b[3];
+  }
+  function resolveCoordinates(lat, lng) {
+    var code = "";
+    Object.keys(STATE_BBOX).forEach(function (c) {
+      if (inBox(lat, lng, STATE_BBOX[c])) code = c;
+    });
+    if (code) return { country: "us", usState: code };
+    for (var i = 0; i < COUNTRY_BBOX.length; i++) {
+      if (inBox(lat, lng, COUNTRY_BBOX[i][1])) {
+        return { country: COUNTRY_BBOX[i][0], usState: null };
+      }
+    }
+    return null;
+  }
+  window.FRGeo = {
+    countryFromTimezone: countryFromTimezone,
+    resolveCoordinates: resolveCoordinates,
+    countryNames: COUNTRY_NAMES,
+    nameToCode: NAME_TO_CODE,
+    widgetNational: WIDGET_NATIONAL
+  };
+
+  function announceLocation(loc) {
+    try {
+      window.dispatchEvent(new window.CustomEvent("fr-location", {
+        detail: { country: loc.country, usState: loc.usState || null, source: loc.source }
+      }));
+    } catch (e) { /* older engines: surfaces fall back to the cookie on next load */ }
+  }
+
+  /* ---- the first-visit locate flow ---- */
+  function softDefault() {
+    var loc = { country: countryFromTimezone(), usState: null, source: "inferred" };
+    FRPrefs.setLocation(loc);
+    announceLocation(loc);
+  }
+  function firstVisitLocate() {
+    /* The attempt flag is written FIRST, before the prompt can
+       fire: whatever happens next — grant, denial, dismissal —
+       the prompt can never fire again for this visitor. */
+    FRPrefs.set({ locateAttempted: true });
+    if (!("geolocation" in navigator) || !navigator.geolocation) {
+      softDefault();
+      return;
+    }
+    var settled = false;
+    function fail() { if (!settled) { settled = true; softDefault(); } }
+    try {
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        if (settled) return;
+        settled = true;
+        var loc = resolveCoordinates(pos.coords.latitude, pos.coords.longitude);
+        if (loc) {
+          loc.source = "geo";
+          FRPrefs.setLocation(loc);
+          announceLocation(loc);
+        } else {
+          softDefault();
+        }
+      }, fail, { timeout: 8000, maximumAge: 600000 });
+    } catch (e) { fail(); }
+  }
+  function bootstrapLocation() {
+    var p = FRPrefs.get();
+    if (p.country && COUNTRY_CODES.indexOf(p.country) !== -1) return; // cookie wins
+    if (p.locateAttempted) { softDefault(); return; } // attempted once, nothing saved
+    firstVisitLocate();
+  }
 
   /* ---- country switcher (Calendar & Flag Code pages) ----
-   * Markup convention: links/buttons with [data-country-btn="us|ca|
-   * au|gb|nz"] and sections with [data-country-section="<code>"].
-   * Resolution: ?country= param -> cookie -> timezone -> "us".
-   * A manual switch updates the cookie and the URL (?country=, via
-   * replaceState) immediately. Without JavaScript every section
-   * simply stays visible. */
-  var COUNTRY_CODES = ["us", "ca", "au", "gb", "nz"];
+   * Markup convention: links with [data-country-btn="us|ca|au|gb|
+   * nz"] and sections with [data-country-section="<code>"].
+   * Resolution: ?country= param -> cookie -> timezone (provisional,
+   * until the bootstrap's geo result arrives) -> "us". A manual
+   * switch goes through setLocation (source "manual") and updates
+   * the URL (?country=, via replaceState) immediately. Without
+   * JavaScript every section simply stays visible. */
   function initSwitcher() {
     var btns = document.querySelectorAll("[data-country-btn]");
     var sections = document.querySelectorAll("[data-country-section]");
     if (!btns.length || !sections.length) return;
-    var chosen = "";
+    var manual = false;
+    var urlCountry = "";
     try {
       var q = new URLSearchParams(window.location.search || "").get("country");
-      if (q && COUNTRY_CODES.indexOf(q) !== -1) chosen = q;
-    } catch (e) { chosen = ""; }
+      if (q && COUNTRY_CODES.indexOf(q) !== -1) urlCountry = q;
+    } catch (e) { urlCountry = ""; }
+    var chosen = urlCountry || "";
     if (!chosen) {
       var saved = FRPrefs.get().country;
       if (saved && COUNTRY_CODES.indexOf(saved) !== -1) chosen = saved;
@@ -130,7 +307,6 @@
         if (on) b.setAttribute("aria-current", "true");
         else b.removeAttribute("aria-current");
       });
-      FRPrefs.set({ country: code });
       if (push && window.history && window.history.replaceState) {
         var p = new URLSearchParams(window.location.search || "");
         p.set("country", code);
@@ -140,8 +316,21 @@
     btns.forEach(function (b) {
       b.addEventListener("click", function (e) {
         e.preventDefault();
-        apply(b.getAttribute("data-country-btn"), true);
+        manual = true;
+        var code = b.getAttribute("data-country-btn");
+        var cur = FRPrefs.get();
+        FRPrefs.setLocation({
+          country: code,
+          usState: code === "us" ? (cur.usState || null) : null,
+          source: "manual"
+        });
+        apply(code, true);
       });
+    });
+    window.addEventListener("fr-location", function (e) {
+      if (manual || urlCountry) return;
+      var c = e.detail && e.detail.country;
+      if (c && COUNTRY_CODES.indexOf(c) !== -1) apply(c, false);
     });
     apply(chosen, false);
   }
@@ -199,6 +388,7 @@
     initSwitcher();
     initNotice();
     initClearButton();
+    bootstrapLocation();
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);

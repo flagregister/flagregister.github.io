@@ -623,26 +623,36 @@
     }
   }
 
-  /* Preference cookie (Change 4): the last-used filters are saved
-     on every render — manual changes therefore update the cookie
-     immediately — and restored on load only when the URL carries
-     no filter parameters (a shared link always wins). Only place
-     and filter values are stored; the search text is not. The home
-     place is the resolved place from "Use my location" or a manual
-     pick: state/country/territory codes only, never coordinates. */
+  /* Preference cookie (Change 4, as amended): the last-used
+     filters are saved on every render and restored on load only
+     when the URL carries no filter parameters (a shared link
+     always wins). Only place and filter values are stored; the
+     search text is not. MANUAL changes also write the shared
+     location (FRPrefs.setLocation) so a pick here becomes the
+     default on the calendar, flag-code, and widget surfaces —
+     userTouched is what distinguishes a manual change from the
+     initial restore render, so a restored or bootstrap-applied
+     view is never re-marked "manual". */
+  var userTouched = false;
   var lastSavedPrefs = "";
   function savePrefs() {
     if (!window.FRPrefs) return;
     var filters = { scope: state.scope, place: sel.usPlace || "",
       country: state.country, territory: state.territory,
       category: state.category, nat: state.includeNational };
-    var home = state.scope === "us"
-      ? { state: sel.usPlace || "", country: "", territory: "" }
-      : { state: "", country: state.country, territory: state.territory };
-    var key = JSON.stringify([filters, home]);
+    var key = JSON.stringify(filters);
     if (key === lastSavedPrefs) return;
     lastSavedPrefs = key;
-    window.FRPrefs.set({ filters: filters, home: home });
+    window.FRPrefs.set({ filters: filters });
+    if (!userTouched || !window.FRGeo) return;
+    if (state.scope === "us") {
+      window.FRPrefs.setLocation({ country: "us",
+        usState: sel.usPlace || null, source: "manual" });
+    } else if (state.country && window.FRGeo.nameToCode[state.country]) {
+      window.FRPrefs.setLocation({
+        country: window.FRGeo.nameToCode[state.country],
+        usState: null, source: "manual" });
+    }
   }
 
   function render(first) {
@@ -659,6 +669,7 @@
   }
 
   function resetFilters() {
+    userTouched = true;
     state.scope = "us"; sel.usPlace = ""; state.place = "";
     state.country = ""; state.territory = ""; state.category = "";
     state.q = ""; state.includeNational = true;
@@ -697,11 +708,23 @@
     if (!("geolocation" in navigator)) { say("Location is not available in this browser — pick a state from the list."); return; }
     navigator.geolocation.getCurrentPosition(function (pos) {
       var lat = pos.coords.latitude, lng = pos.coords.longitude;
-      var found = "";
-      Object.keys(STATE_BBOX).forEach(function (code) {
-        var b = STATE_BBOX[code];
-        if (lat >= b[0] && lat <= b[1] && lng >= b[2] && lng <= b[3]) found = code;
-      });
+      /* The shared resolver (prefs.js) is canonical; the local
+         table below is the fallback if the helper failed to load. */
+      var resolved = (window.FRGeo && window.FRGeo.resolveCoordinates)
+        ? window.FRGeo.resolveCoordinates(lat, lng) : null;
+      var found = resolved && resolved.country === "us" ? (resolved.usState || "") : "";
+      if (!resolved) {
+        Object.keys(STATE_BBOX).forEach(function (code) {
+          var b = STATE_BBOX[code];
+          if (lat >= b[0] && lat <= b[1] && lng >= b[2] && lng <= b[3]) found = code;
+        });
+        if (found) resolved = { country: "us", usState: found };
+      }
+      userTouched = true;
+      if (resolved && window.FRPrefs) {
+        window.FRPrefs.setLocation({ country: resolved.country,
+          usState: resolved.usState || null, source: "geo" }, { attempted: true });
+      }
       if (found) {
         /* The same path as picking the state in the dropdown:
            set sel.usPlace, rebuild the controls (fillFilters
@@ -711,6 +734,12 @@
         state.scope = "us";
         fillFilters(); render();
         say("Showing " + placeName(found) + " — set from your approximate location.");
+      } else if (resolved && resolved.country !== "us" && window.FRGeo) {
+        state.scope = "intl";
+        state.country = window.FRGeo.countryNames[resolved.country] || "";
+        state.territory = "";
+        fillFilters(); render();
+        say("Showing " + state.country + " — set from your approximate location.");
       } else {
         say("That location is outside the United States in the record — pick a state from the list.");
       }
@@ -840,20 +869,22 @@
   document.querySelectorAll(".scope-switch button").forEach(function (btn) {
     btn.addEventListener("click", function () {
       if (state.scope !== btn.getAttribute("data-scope")) {
+        userTouched = true;
         state.scope = btn.getAttribute("data-scope");
         fillFilters(); render();
       }
     });
   });
   document.getElementById("f-place").addEventListener("change", function (e) {
+    userTouched = true;
     if (state.scope === "intl") { state.country = e.target.value; state.territory = ""; }
     else { sel.usPlace = e.target.value; }
     fillFilters(); render();
   });
-  document.getElementById("f-territory").addEventListener("change", function (e) { state.territory = e.target.value; render(); });
-  document.getElementById("f-nat").addEventListener("change", function (e) { state.includeNational = e.target.checked; render(); });
-  document.getElementById("f-category").addEventListener("change", function (e) { state.category = e.target.value; render(); });
-  document.getElementById("f-q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
+  document.getElementById("f-territory").addEventListener("change", function (e) { userTouched = true; state.territory = e.target.value; render(); });
+  document.getElementById("f-nat").addEventListener("change", function (e) { userTouched = true; state.includeNational = e.target.checked; render(); });
+  document.getElementById("f-category").addEventListener("change", function (e) { userTouched = true; state.category = e.target.value; render(); });
+  document.getElementById("f-q").addEventListener("input", function (e) { userTouched = true; state.q = e.target.value; render(); });
   document.getElementById("btn-reset").addEventListener("click", resetFilters);
   document.getElementById("btn-locate").addEventListener("click", locate);
   document.getElementById("btn-more").addEventListener("click", function () {
@@ -958,6 +989,27 @@
   }
   fillFilters();
   render(true);
+  /* Location bootstrap (amended Change 4): when the shared
+     bootstrap resolves a first-visit location, apply it here —
+     unless the URL spoke (parameters or a deep link) or the
+     visitor has already taken the controls. */
+  window.addEventListener("fr-location", function (e) {
+    if (hadFilterParams || deepId || userTouched) return;
+    var d = (e && e.detail) || {};
+    if (d.country === "us" && d.usState) {
+      state.scope = "us"; sel.usPlace = d.usState;
+    } else if (d.country && d.country !== "us" && window.FRGeo) {
+      state.scope = "intl";
+      state.country = window.FRGeo.countryNames[d.country] || "";
+      state.territory = "";
+    } else if (d.country === "us") {
+      state.scope = "us"; sel.usPlace = "";
+    } else {
+      return;
+    }
+    fillFilters();
+    render();
+  });
   if (deepId) {
     var nodes = document.querySelectorAll('[data-ev="' + deepId + '"]');
     if (nodes && nodes.length) {

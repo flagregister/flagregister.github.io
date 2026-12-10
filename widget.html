@@ -60,26 +60,62 @@
         var code = sel.value, name = sel.options[sel.selectedIndex].text;
         ta.value = '<iframe src="https://flagregister.com/widget/' + code + '.html" width="360" height="200" style="border:0;max-width:100%" title="Flag status — ' + name + '" loading="lazy"></iframe>';
       }
+      var touched = false;
+      var SLUG_TO_CODE = { canada: "ca", australia: "au",
+        "united-kingdom": "gb", "new-zealand": "nz" };
+      function locationOf(code) {
+        if (code === "us") return { country: "us", usState: null };
+        if (SLUG_TO_CODE[code]) return { country: SLUG_TO_CODE[code], usState: null };
+        var dash = code.indexOf("-");
+        if (dash > 0 && SLUG_TO_CODE[code.slice(0, dash)]) {
+          return { country: SLUG_TO_CODE[code.slice(0, dash)], usState: null };
+        }
+        return { country: "us", usState: code.toUpperCase() };
+      }
+      function codeOf(loc) {
+        if (!loc || !loc.country) return "";
+        if (loc.country === "us") return loc.usState ? loc.usState.toLowerCase() : "us";
+        return { ca: "canada", au: "australia", gb: "united-kingdom",
+                  nz: "new-zealand" }[loc.country] || "";
+      }
+      function choose(code) {
+        for (var i = 0; i < sel.options.length; i++) {
+          if (sel.options[i].value === code) { sel.value = code; update(); return true; }
+        }
+        return false;
+      }
       sel.addEventListener("change", function () {
+        touched = true;
         update();
-        if (window.FRPrefs) window.FRPrefs.set({ widget: sel.value });
+        if (window.FRPrefs) {
+          /* A widget pick is a manual location change like any
+             other (amended Change 4): it writes the shared cookie
+             location, and records the exact widget place too. */
+          var loc = locationOf(sel.value);
+          loc.source = "manual";
+          window.FRPrefs.setLocation(loc, { keepWidget: true });
+          window.FRPrefs.set({ widget: sel.value });
+        }
       });
       /* Preselect for convenience only: the saved widget place
-         (cookie) wins, then the timezone-inferred country's
-         national widget. The generated widgets themselves are
-         fixed to their places. prefs.js loads after this script,
-         so the preference read waits for DOMContentLoaded. */
+         (kept in sync with the shared location by setLocation)
+         wins, then the bootstrap's resolved location, then the
+         timezone-inferred country's national widget. The
+         generated widgets themselves are fixed to their places.
+         prefs.js loads after this script, so the preference read
+         waits for DOMContentLoaded. */
       document.addEventListener("DOMContentLoaded", function () {
-        var pick = (window.FRPrefs && window.FRPrefs.get().widget) || "";
+        var p = (window.FRPrefs && window.FRPrefs.get()) || {};
+        var pick = p.widget || codeOf(p) || "";
         if (!pick && window.FRGeo) {
-          pick = { us: "us", ca: "canada", au: "australia",
-                   gb: "united-kingdom", nz: "new-zealand" }[window.FRGeo.countryFromTimezone()] || "us";
+          pick = codeOf({ country: window.FRGeo.countryFromTimezone(), usState: null });
         }
-        if (pick) {
-          for (var i = 0; i < sel.options.length; i++) {
-            if (sel.options[i].value === pick) { sel.value = pick; update(); break; }
-          }
-        }
+        if (pick) choose(pick);
+      });
+      window.addEventListener("fr-location", function (e) {
+        if (touched) return;
+        var code = codeOf(e.detail);
+        if (code) choose(code);
       });
       update();
       document.getElementById("w-copy").addEventListener("click", function () {
@@ -97,6 +133,6 @@
     <p>Flag Register — every lowering, on the record. Register current as of December 10, 2026. <a href="index.html">The Register</a> · <a href="about.html">About</a></p>
   </div>
 </footer>
-<script src="assets/prefs.js?v=8b133c9cb6"></script>
+<script src="assets/prefs.js?v=b61e8b514c"></script>
 </body>
 </html>
