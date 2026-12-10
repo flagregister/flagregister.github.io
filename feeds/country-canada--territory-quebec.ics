@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Canada · Quebec Half-Staff Events
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Remembrance Day — Canadian Heritage
@@ -15,7 +15,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Canadian Heritage
@@ -24,7 +24,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261215
 SUMMARY:L. Yves Fortier — Canadian Heritage

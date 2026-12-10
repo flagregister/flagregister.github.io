@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Australia · Public official Half-Staff Events
 BEGIN:VEVENT
 UID:intl-mrs-patricia-pat-miller-ao-central-australian-leader-and-former-deputy-of-the-administrator-of-the-nt-state-funeral-2026@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Patricia 'Pat' Miller — Commonwealth Flag Officer
@@ -15,7 +15,7 @@ URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/austr
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-the-honourable-dr-sharman-stone-am-former-federal-member-for-murray-1996-2016-and-former-minister-for-workforce-particip@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Sharman Stone — Commonwealth Flag Officer

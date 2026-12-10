@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — United States Half-Staff Events
 BEGIN:VEVENT
 UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261117
 SUMMARY:Joseph Wyatt Gates — Governor of Idaho
@@ -15,7 +15,7 @@ URL:https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Thomas Denton — Governor of California
@@ -24,7 +24,7 @@ URL:https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-
 END:VEVENT
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-statewide@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261114
 SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
@@ -33,7 +33,7 @@ URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Nick Graham — Governor of Colorado
@@ -42,7 +42,7 @@ URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flag
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-dennis-c-mccoy-former-state-delegate-district-44-1975-1986-funeral-service-day-governor-2026-11-12@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Dennis C. McCoy — Governor of Maryland
@@ -51,7 +51,7 @@ URL:https://sos.maryland.gov/Pages/Services/PastFlagStatus.aspx?PageFirstRow=93
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Raymond Sarcletti — Governor of Wyoming
@@ -60,7 +60,7 @@ URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMj
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ron Canestrari — Governor of New York
@@ -69,7 +69,7 @@ URL:https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:George William Whitehurst — Governor of Virginia
@@ -78,7 +78,7 @@ URL:https://www.governor.virginia.gov/constituent-services/flag-information/flag
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Devin James — Governor of North Carolina
@@ -87,7 +87,7 @@ URL:https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-fla
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-dolores-huerta@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Dolores Huerta — Governor of California
@@ -96,7 +96,7 @@ URL:https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lowe
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:John Reilly — Governor of Michigan
@@ -105,7 +105,7 @@ URL:https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Melissa Hart — Governor of Colorado
@@ -114,7 +114,7 @@ URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flag
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Michael Robert "Mike" Bayham — Governor of Louisiana
@@ -123,7 +123,7 @@ URL:https://www.doa.louisiana.gov/doa/osr/executive-orders/
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Thom Lauzon — Governor of Vermont
@@ -132,7 +132,7 @@ URL:https://www.mast.today/orders/ord_219078f481f4d98a0bb7/governor-phil-scott-o
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-wally-e-horn-governor-2026-11-23@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Wally E. Horn — Governor of Iowa
@@ -141,7 +141,7 @@ URL:https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:David Hollister — Governor of Michigan
@@ -150,7 +150,7 @@ URL:https://politicalemails.org/messages/2522716
 END:VEVENT
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-funeral@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART:20261123T110000
 DTEND:20261123T235959
 SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
@@ -159,7 +159,7 @@ URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Frank Prevedel — Governor of Wyoming
@@ -168,7 +168,7 @@ URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMj
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261128
 SUMMARY:Sarah Beckstrom and Andrew Wolfe — Governor of West Virginia
@@ -177,7 +177,7 @@ URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261212
 SUMMARY:Andrea Stewart-Cousins — Governor of New York
@@ -186,7 +186,7 @@ URL:https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-f
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-francesco-capaldi-jr-south-kingstown-fire-captain-iaff-local-3365-died-after-a-medical-event-on-duty-governor-2026-11-30@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Francesco Capaldi Jr. — Governor of Rhode Island
@@ -195,7 +195,7 @@ URL:https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-
 END:VEVENT
 BEGIN:VEVENT
 UID:wi-2026-kenneth-gift@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Kenneth Mace Gift — Governor of Wisconsin
@@ -204,7 +204,7 @@ URL:https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Craig Bell — Governor of Minnesota
@@ -213,7 +213,7 @@ URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-paul-macdonald-longtime-rhode-island-labor-union-leader-lowered-on-the-day-he-was-laid-to-rest-governor-2026-12-04@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Paul MacDonald — Governor of Rhode Island
@@ -222,7 +222,7 @@ URL:https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
@@ -231,7 +231,7 @@ URL:https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat
 END:VEVENT
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Naval Air Station Pensacola Remembrance Day — Governor of Florida
@@ -240,7 +240,7 @@ URL:https://flgov.com/eog/node/7060
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -249,7 +249,7 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbo
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:William A. Gervais Jr. — Governor of Massachusetts
@@ -258,7 +258,7 @@ URL:http://www.westfordma.gov/m/newsflash/Home/Detail/2811
 END:VEVENT
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Joshua Phillip Kerr — Governor of Missouri
@@ -267,7 +267,7 @@ URL:https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-f
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico
@@ -276,7 +276,7 @@ URL:https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Ken Lancaster — Governor of Alaska
@@ -285,7 +285,7 @@ URL:https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Mike Bowers — Governor of Georgia
@@ -294,7 +294,7 @@ URL:https://gov.georgia.gov/document/2026-executive-order/12072601/download
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Steve Olson — Governor of Iowa
@@ -303,7 +303,7 @@ URL:https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Glenn Anderson — Governor of Michigan
@@ -312,7 +312,7 @@ URL:https://mi.thestatepage.com/briefing/2026-12-07/midday
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Shawn Corbeil — Mayor of Biddeford\, Maine
@@ -321,7 +321,7 @@ URL:http://www.biddefordmaine.org/m/newsflash/Home/Detail/557
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri
@@ -330,7 +330,7 @@ URL:https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-k
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.com
-DTSTAMP:20261210T160714Z
+DTSTAMP:20261210T160916Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Governor of New Jersey
