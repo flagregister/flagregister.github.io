@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Flag Register — OH Half-Staff Events (state orders only)</title>
+<link>https://flagregister.github.io/</link>
+<atom:link href="https://flagregister.github.io/feeds/state-oh-only.xml" rel="self" type="application/rss+xml"/>
+<description>Verified half-staff events for OH itself: its own orders and its announcements of national orders. National orders it did not announce are excluded.</description>
+<lastBuildDate>Thu, 10 Dec 2026 13:10:10 +0000</lastBuildDate>
+<item>
+<title>Ryan Milligan — North Royalton Firefighter</title>
+<link>https://www.ohiostatehouse.org/news</link>
+<guid isPermaLink="false">watch-north-royalton-firefighter-ryan-milligan-governor-2026-11-09</guid>
+<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+<description>Governor of Ohio — OH. Half-staff window: 2026-11-09 to 2026-11-09. Category: Firefighters. Source: https://www.ohiostatehouse.org/news</description>
+</item>
+<item>
+<title>Marilyn Slaby — Former State Representative</title>
+<link>https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/10/28/file_attachments/3835057/Flag%20Lowering%20%E2%80%93%20State%20Representative%20Marilyn%20Slaby.pdf</link>
+<guid isPermaLink="false">watch-former-state-representative-marilyn-slaby-governor-2026-10-31</guid>
+<pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+<description>Governor of Ohio — OH. Half-staff window: 2026-10-31 to 2026-10-31. Category: Public official. Source: https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/10/28/file_attachments/3835057/Flag%20Lowering%20%E2%80%93%20State%20Representative%20Marilyn%20Slaby.pdf</description>
+</item>
+</channel>
+</rss>

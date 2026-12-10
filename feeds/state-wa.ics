@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — WA Half-Staff Events (including national)
+BEGIN:VEVENT
+UID:watch-whitman-county-sheriff-brett-myers-died-october-27-2026-governor-2026-11-06@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Half-staff: Brett Myers — Whitman County Sheriff\; died October 27\, 2026
+DESCRIPTION:Governor of Washington — WA. Window: 2026-11-06 to 2026-11-06. Source (news): https://news.wsu.edu/news/2026/11/04/flags-being-lowered-nov-6-in-honor-of-whitman-co-sheriff-brett-myers/
+URL:https://news.wsu.edu/news/2026/11/04/flags-being-lowered-nov-6-in-honor-of-whitman-co-sheriff-brett-myers/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-spokane-county-deputy-sheriffs-mason-acheson-and-parker-perry-killed-in-the-line-of-duty-governor-2026-11-09@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Half-staff: Mason Acheson and Parker Perry — Spokane County Deputy Sheriffs\; killed in the line of duty
+DESCRIPTION:Governor of Washington — WA. Window: 2026-11-09 to 2026-11-09. Source (official bulletin (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/WAGOV/bulletins/431fdcf
+URL:https://content.govdelivery.com/accounts/WAGOV/bulletins/431fdcf
+END:VEVENT
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+END:VCALENDAR

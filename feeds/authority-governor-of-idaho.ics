@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of Idaho Half-Staff Events
+BEGIN:VEVENT
+UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261117
+SUMMARY:Half-staff: Joseph Wyatt Gates — Raft River Firefighter\; died in the line of duty in Cassia County
+DESCRIPTION:Governor of Idaho — ID. Window: 2026-11-05 to 2026-11-16. Source (official bulletin (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
+URL:https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
+END:VEVENT
+END:VCALENDAR

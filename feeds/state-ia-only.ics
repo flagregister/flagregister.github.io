@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — IA Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-council-bluffs-firefighter-paramedic-charles-chuck-jones-governor-2026-10-14@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261016
+SUMMARY:Half-staff: Charles "Chuck" Jones — Council Bluffs Firefighter/Paramedic
+DESCRIPTION:Governor of Iowa — IA. Window: 2026-10-14 to 2026-10-15. Source (official press release): https://governor.iowa.gov/press-release/2026-10-12/gov-reynolds-orders-flags-half-staff-honor-and-remembrance-council-bluffs-firefighter-and-paramedic
+URL:https://governor.iowa.gov/press-release/2026-10-12/gov-reynolds-orders-flags-half-staff-honor-and-remembrance-council-bluffs-firefighter-and-paramedic
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-u-s-navy-fireman-first-class-robert-shove-governor-2026-11-07@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Half-staff: Robert Shove — U.S. Navy Fireman First Class
+DESCRIPTION:Governor of Iowa — IA. Window: 2026-11-07 to 2026-11-07. Source (official press release): https://governor.iowa.gov/press-release/2026-11-05/gov-reynolds-orders-flags-half-staff-saturday-honor-fallen-world-war-ii-sailor
+URL:https://governor.iowa.gov/press-release/2026-11-05/gov-reynolds-orders-flags-half-staff-saturday-honor-fallen-world-war-ii-sailor
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-wally-e-horn-governor-2026-11-23@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Half-staff: Wally E. Horn
+DESCRIPTION:Governor of Iowa — IA. Window: 2026-11-23 to 2026-11-23. Source (official press release): https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags-half-staff-monday-honor-and-remembrance-wally-e-horn
+URL:https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags-half-staff-monday-honor-and-remembrance-wally-e-horn
+END:VEVENT
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Half-staff: Steve Olson — former Iowa legislator and chair of the Iowa Telecommunications and Technology Commission
+DESCRIPTION:Governor of Iowa — IA. Window: 2026-12-08 to 2026-12-08. Source (official press release): https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson
+URL:https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson
+END:VEVENT
+END:VCALENDAR

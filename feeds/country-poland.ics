@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Poland Half-Staff Events
+BEGIN:VEVENT
+UID:intl-krak-w-main-market-square-attack-victims-six-people-killed-in-the-7-november-2026-shooting-vehicle-attack-in-krak-w-2026@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261110
+SUMMARY:Half-staff: Kraków Main Market Square attack victims — six people killed in the 7 November 2026 shooting/vehicle attack in Kraków
+DESCRIPTION:President of the Republic of Poland — Poland. Window: 2026-11-08 to 2026-11-09. Source (news): https://BialystokOnline.pl/zaloba-narodowa-po-tragedii-w-krakowie-bialystok-odwoluje-wydarzenia\,artykul\,151669\,1\,1.html
+URL:https://BialystokOnline.pl/zaloba-narodowa-po-tragedii-w-krakowie-bialystok-odwoluje-wydarzenia,artykul,151669,1,1.html
+END:VEVENT
+END:VCALENDAR

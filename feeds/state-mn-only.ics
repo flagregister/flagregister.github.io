@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — MN Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:mn-2026-craig-bell@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261210
+SUMMARY:Half-staff: Craig Bell — Elko New Market Police Chief and Emergency Management Director\; killed December 4\, 2026\, off duty\, confronting a prowler in Minneapolis
+DESCRIPTION:Governor of Minnesota — MN. Window: 2026-12-04 to 2026-12-09. Source (official bulletin (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
+URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
+END:VEVENT
+END:VCALENDAR

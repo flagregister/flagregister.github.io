@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Jordan Half-Staff Events
+BEGIN:VEVENT
+UID:intl-victims-of-the-karak-church-terrorist-attack-worshippers-killed-at-st-george-greek-orthodox-church-humud-karak-governora@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261026
+SUMMARY:Half-staff: Victims of the Karak church terrorist attack — worshippers killed at St George Greek Orthodox Church\, Humud\, Karak Governorate
+DESCRIPTION:Prime Minister of Jordan — Jordan. Window: 2026-10-23 to 2026-10-25. Source (official announcement (state news agency — Petra)): https://petra.gov.jo/en/news/jordan-declares-three-day-national-mourning-for-karak-church-attack-martyrs
+URL:https://petra.gov.jo/en/news/jordan-declares-three-day-national-mourning-for-karak-church-attack-martyrs
+END:VEVENT
+END:VCALENDAR

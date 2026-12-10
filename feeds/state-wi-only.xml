@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Flag Register — WI Half-Staff Events (state orders only)</title>
+<link>https://flagregister.github.io/</link>
+<atom:link href="https://flagregister.github.io/feeds/state-wi-only.xml" rel="self" type="application/rss+xml"/>
+<description>Verified half-staff events for WI itself: its own orders and its announcements of national orders. National orders it did not announce are excluded.</description>
+<lastBuildDate>Thu, 10 Dec 2026 13:10:10 +0000</lastBuildDate>
+<item>
+<title>National Pearl Harbor Remembrance Day — 85th anniversary of the December 7, 1941 attack</title>
+<link>https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/</link>
+<guid isPermaLink="false">us-2026-pearl-harbor</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>President of the United States — US. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/</description>
+</item>
+<item>
+<title>Kenneth Mace Gift — U.S. Navy Boatswain&#x27;s Mate Second Class; killed at Pearl Harbor; remains identified and buried December 1, 2026, in Blanchardville, WI</title>
+<link>https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/</link>
+<guid isPermaLink="false">wi-2026-kenneth-gift</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>Governor of Wisconsin — WI. Half-staff window: 2026-12-01 to 2026-12-01. Category: Service member. Source: https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/</description>
+</item>
+<item>
+<title>Wisconsin Firefighters Memorial Day — during Fire Prevention Week, per Wis. Stat. 995.225(1)</title>
+<link>https://content.govdelivery.com/accounts/WIGOV/bulletins/4152267</link>
+<guid isPermaLink="false">wi-2026-eo290-firefighters-memorial-day</guid>
+<pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+<description>Governor of Wisconsin — WI. Half-staff window: 2026-10-10 to 2026-10-10. Category: Firefighters. Source: https://content.govdelivery.com/accounts/WIGOV/bulletins/4152267</description>
+</item>
+</channel>
+</rss>

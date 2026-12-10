@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Flag Register — SC Half-Staff Events (including national)</title>
+<link>https://flagregister.github.io/</link>
+<atom:link href="https://flagregister.github.io/feeds/state-sc.xml" rel="self" type="application/rss+xml"/>
+<description>Verified half-staff events for SC: its own orders, its announcements of national orders, and every national (presidential) order, which applies in SC.</description>
+<lastBuildDate>Thu, 10 Dec 2026 13:10:10 +0000</lastBuildDate>
+<item>
+<title>National Pearl Harbor Remembrance Day — 85th anniversary of the December 7, 1941 attack</title>
+<link>https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/</link>
+<guid isPermaLink="false">us-2026-pearl-harbor</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>President of the United States — US. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/</description>
+</item>
+<item>
+<title>Alexander M. Sanders, Jr. — former Chief Judge, SC Court of Appeals</title>
+<link>https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-11-04%20FINAL%20Executive%20Order%20No.%202026-25%20Lowering%20Flags%20for%20Alex%20Sanders.pdf</link>
+<guid isPermaLink="false">watch-alexander-m-sanders-jr-former-chief-judge-sc-court-of-appeals-governor-2026-11-05</guid>
+<pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+<description>Governor of South Carolina — SC. Half-staff window: 2026-11-05 to 2026-11-05. Category: Public official. Source: https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-11-04%20FINAL%20Executive%20Order%20No.%202026-25%20Lowering%20Flags%20for%20Alex%20Sanders.pdf</description>
+</item>
+</channel>
+</rss>

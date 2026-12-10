@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of Maine Half-Staff Events
+BEGIN:VEVENT
+UID:watch-victims-and-survivors-of-the-lewiston-tragedy-three-year-anniversary-of-the-october-25-2023-mass-shootings-18-killed-gov@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Half-staff: Victims and survivors of the Lewiston tragedy — three-year anniversary of the October 25\, 2023 mass shootings (18 killed)
+DESCRIPTION:Governor of Maine — ME. Window: 2026-10-25 to 2026-10-25. Source (official press release (governor's newsroom)): https://www.maine.gov/governor/mills/newsroom
+URL:https://www.maine.gov/governor/mills/newsroom
+END:VEVENT
+END:VCALENDAR

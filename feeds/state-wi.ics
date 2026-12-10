@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — WI Half-Staff Events (including national)
+BEGIN:VEVENT
+UID:wi-2026-eo290-firefighters-memorial-day@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Half-staff: Wisconsin Firefighters Memorial Day — during Fire Prevention Week\, per Wis. Stat. 995.225(1)
+DESCRIPTION:Governor of Wisconsin — WI. Window: 2026-10-10 to 2026-10-10. Source (official press release (governor's office via GovDelivery)): https://content.govdelivery.com/accounts/WIGOV/bulletins/4152267
+URL:https://content.govdelivery.com/accounts/WIGOV/bulletins/4152267
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-2026-kenneth-gift@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Half-staff: Kenneth Mace Gift — U.S. Navy Boatswain's Mate Second Class\; killed at Pearl Harbor\; remains identified and buried December 1\, 2026\, in Blanchardville\, WI
+DESCRIPTION:Governor of Wisconsin — WI. Window: 2026-12-01 to 2026-12-01. Source (official executive order page (Wisconsin Dept. of Military Affairs)): https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/
+URL:https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+END:VCALENDAR

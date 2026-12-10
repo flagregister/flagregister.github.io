@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Government of Spain — Council of Ministers Half-Staff Events
+BEGIN:VEVENT
+UID:intl-urda-railway-accident-victims-victims-of-the-high-speed-train-accident-at-urda-toledo-on-28-october-2026-2026-10-29@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261101
+SUMMARY:Half-staff: Urda railway accident victims — victims of the high-speed train accident at Urda (Toledo) on 28 October 2026
+DESCRIPTION:Government of Spain — Council of Ministers — Spain. Window: 2026-10-29 to 2026-10-31. Source (official decree/gazette): https://www.boe.es/boe/dias/2026/10/28/index.php?lang=en
+URL:https://www.boe.es/boe/dias/2026/10/28/index.php?lang=en
+END:VEVENT
+END:VCALENDAR

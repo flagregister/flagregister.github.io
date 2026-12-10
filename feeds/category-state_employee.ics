@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — State employee Half-Staff Events
+BEGIN:VEVENT
+UID:watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Half-staff: Shawn Corbeil — Biddeford Public Works Department member
+DESCRIPTION:Mayor of Biddeford\, Maine — ME. Window: 2026-12-09 to 2026-12-09. Source (City of Biddeford news announcement): http://www.biddefordmaine.org/m/newsflash/Home/Detail/557
+URL:http://www.biddefordmaine.org/m/newsflash/Home/Detail/557
+END:VEVENT
+END:VCALENDAR

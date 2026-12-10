@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Mass-casualty event Half-Staff Events
+BEGIN:VEVENT
+UID:or-2026-silver-rail-shooting@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Half-staff: Victims and survivors of the Silver Rail Elementary School shooting — October 15\, 2026
+DESCRIPTION:Governor of Oregon — OR. Window: 2026-10-16 to 2026-10-16. Source (official press release): https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-the-victims-and-survivors-of-the-silver-rail-elementary-school-shooting
+URL:https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-orders-flags-lowered-in-honor-of-the-victims-and-survivors-of-the-silver-rail-elementary-school-shooting
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-tragedy-at-canadian-forces-base-wainwright-alberta-october-17-2026-ontario-provincial-order-2026-10-17@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261027
+SUMMARY:Half-staff: Tragedy at Canadian Forces Base Wainwright — Alberta\; October 17\, 2026 (Ontario provincial order)
+DESCRIPTION:Government of Ontario — Flag Protocol (Office of the Premier) — Canada. Window: 2026-10-17 to 2026-10-26. Source (official flag protocol page): http://www.ontario.ca/document/flag-protocol/2026
+URL:http://www.ontario.ca/document/flag-protocol/2026
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-tragedy-at-canadian-forces-base-wainwright-alberta-canadian-armed-forces-members-killed-in-a-tragedy-at-the-base-on-octo@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261027
+SUMMARY:Half-staff: Tragedy at Canadian Forces Base Wainwright — Alberta\; Canadian Armed Forces members killed in a tragedy at the base on October 17\, 2026
+DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Window: 2026-10-18 to 2026-10-26. Source (official half-masting notice): https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-victims-of-the-karak-church-terrorist-attack-worshippers-killed-at-st-george-greek-orthodox-church-humud-karak-governora@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261026
+SUMMARY:Half-staff: Victims of the Karak church terrorist attack — worshippers killed at St George Greek Orthodox Church\, Humud\, Karak Governorate
+DESCRIPTION:Prime Minister of Jordan — Jordan. Window: 2026-10-23 to 2026-10-25. Source (official announcement (state news agency — Petra)): https://petra.gov.jo/en/news/jordan-declares-three-day-national-mourning-for-karak-church-attack-martyrs
+URL:https://petra.gov.jo/en/news/jordan-declares-three-day-national-mourning-for-karak-church-attack-martyrs
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-victims-and-survivors-of-the-lewiston-tragedy-three-year-anniversary-of-the-october-25-2023-mass-shootings-18-killed-gov@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Half-staff: Victims and survivors of the Lewiston tragedy — three-year anniversary of the October 25\, 2023 mass shootings (18 killed)
+DESCRIPTION:Governor of Maine — ME. Window: 2026-10-25 to 2026-10-25. Source (official press release (governor's newsroom)): https://www.maine.gov/governor/mills/newsroom
+URL:https://www.maine.gov/governor/mills/newsroom
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-urda-railway-accident-victims-victims-of-the-high-speed-train-accident-at-urda-toledo-on-28-october-2026-2026-10-29@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261101
+SUMMARY:Half-staff: Urda railway accident victims — victims of the high-speed train accident at Urda (Toledo) on 28 October 2026
+DESCRIPTION:Government of Spain — Council of Ministers — Spain. Window: 2026-10-29 to 2026-10-31. Source (official decree/gazette): https://www.boe.es/boe/dias/2026/10/28/index.php?lang=en
+URL:https://www.boe.es/boe/dias/2026/10/28/index.php?lang=en
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-krak-w-main-market-square-attack-victims-six-people-killed-in-the-7-november-2026-shooting-vehicle-attack-in-krak-w-2026@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261110
+SUMMARY:Half-staff: Kraków Main Market Square attack victims — six people killed in the 7 November 2026 shooting/vehicle attack in Kraków
+DESCRIPTION:President of the Republic of Poland — Poland. Window: 2026-11-08 to 2026-11-09. Source (news): https://BialystokOnline.pl/zaloba-narodowa-po-tragedii-w-krakowie-bialystok-odwoluje-wydarzenia\,artykul\,151669\,1\,1.html
+URL:https://BialystokOnline.pl/zaloba-narodowa-po-tragedii-w-krakowie-bialystok-odwoluje-wydarzenia,artykul,151669,1,1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-victims-of-the-trappes-and-la-verri-re-racist-terrorist-attack-of-23-october-2026-pengo-bossio-wangi-aged-26-killed-and-@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Half-staff: Victims of the Trappes and La Verrière racist terrorist attack of 23 October — Pengo Bossio Wangi\, aged 26\, killed and seven people wounded (municipal lowering at Saint-Brevin-les-Pins for the national tribute)
+DESCRIPTION:Ville de Saint-Brevin-les-Pins — France. Window: 2026-12-04 to 2026-12-04. Source (official municipal announcement (Ville de Saint-Brevin-les-Pins)): https://www.saint-brevin.fr/actualites/hommage-national-aux-victimes-de-lattentat-de-trappes-et-la-verriere/
+URL:https://www.saint-brevin.fr/actualites/hommage-national-aux-victimes-de-lattentat-de-trappes-et-la-verriere/
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Half-staff: Bondi Beach Attack – Commemoration — victims of the antisemitic terrorist attack at Bondi Beach\, one year on
+DESCRIPTION:Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Window: 2026-12-14 to 2026-12-14. Source (official flag network announcement to Flag Marshals): https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
+URL:https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
+END:VEVENT
+END:VCALENDAR

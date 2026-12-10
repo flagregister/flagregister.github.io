@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Flag Register — TX Half-Staff Events (state orders only)</title>
+<link>https://flagregister.github.io/</link>
+<atom:link href="https://flagregister.github.io/feeds/state-tx-only.xml" rel="self" type="application/rss+xml"/>
+<description>Verified half-staff events for TX itself: its own orders and its announcements of national orders. National orders it did not announce are excluded.</description>
+<lastBuildDate>Thu, 10 Dec 2026 13:10:10 +0000</lastBuildDate>
+<item>
+<title>Adam Sherifi — Van Zandt County Deputy Sheriff</title>
+<link>https://newtools.cira.state.tx.us/upload/page/2685/2026/LETTER%20ORDER%20Van%20Zandt%20Deputy%20Sherifi%20IMAGE%2010-21-2026.pdf</link>
+<guid isPermaLink="false">watch-van-zandt-county-deputy-sheriff-adam-sherifi-governor-2026-10-21</guid>
+<pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+<description>Governor of Texas — TX. Half-staff window: 2026-10-21 to 2026-10-28. Category: Law enforcement. Source: https://newtools.cira.state.tx.us/upload/page/2685/2026/LETTER%20ORDER%20Van%20Zandt%20Deputy%20Sherifi%20IMAGE%2010-21-2026.pdf</description>
+</item>
+</channel>
+</rss>

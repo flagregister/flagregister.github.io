@@ -9,7 +9,6 @@
 <link rel="stylesheet" href="assets/style.css">
 <link rel="alternate" type="application/rss+xml" title="Flag Register — All events" href="feeds/all.xml">
 <link rel="alternate" type="application/rss+xml" title="Flag Register — Nationwide" href="feeds/nationwide.xml">
-<link rel="alternate" type="application/rss+xml" title="Flag Register — Illinois" href="feeds/illinois.xml">
 </head>
 <body>
 <header class="site-header">
@@ -34,24 +33,12 @@
       <a class="stat" href="#recent"><span class="num" id="stat-recent">–</span><span class="lbl">Recent · 30 days</span></a>
       <a class="stat" href="#past-year"><span class="num" id="stat-past-year">–</span><span class="lbl">Past Year</span></a>
     </div>
-    <p class="generated-note">Register current as of December 09, 2026. Duplicate announcements of one lowering are consolidated under the highest-level authority; every entry links to its official source.</p>
+    <p class="generated-note">Register current as of December 10, 2026. Duplicate announcements of one lowering are consolidated under the highest-level authority; every entry links to its official source.</p>
 
     <div class="controls">
       <div class="control">
-        <label>Scope</label>
-        <div class="scope-switch" role="group" aria-label="Scope">
-          <button type="button" data-scope="us" aria-pressed="true">United States</button>
-          <button type="button" data-scope="intl" aria-pressed="false">International</button>
-          <button type="button" data-scope="all" aria-pressed="false">All</button>
-        </div>
-      </div>
-      <div class="control">
-        <label id="f-place-label" for="f-place">State / jurisdiction</label>
+        <label for="f-place">State</label>
         <select id="f-place"></select>
-      </div>
-      <div class="control">
-        <label for="f-authority">Authority</label>
-        <select id="f-authority"></select>
       </div>
       <div class="control">
         <label for="f-category">Category</label>
@@ -72,6 +59,42 @@
         <label for="f-q">Search</label>
         <input id="f-q" type="search" placeholder="Name or authority">
       </div>
+      <div class="control nat-toggle" id="nat-wrap" hidden>
+        <label class="check" for="f-nat"><input type="checkbox" id="f-nat" checked> Include national events</label>
+        <span class="hint">Presidential orders apply in this state too. Uncheck to see only the state&rsquo;s own orders.</span>
+      </div>
+    </div>
+
+    <details class="advanced" id="advanced">
+      <summary>Advanced filters — international &amp; authority</summary>
+      <div class="adv-controls">
+        <div class="control">
+          <label>Scope</label>
+          <div class="scope-switch" role="group" aria-label="Scope">
+            <button type="button" data-scope="us" aria-pressed="true">United States</button>
+            <button type="button" data-scope="intl" aria-pressed="false">International</button>
+            <button type="button" data-scope="all" aria-pressed="false">All</button>
+          </div>
+        </div>
+        <div class="control">
+          <label for="f-country">Country</label>
+          <select id="f-country"></select>
+        </div>
+        <div class="control">
+          <label for="f-authority">Authority</label>
+          <select id="f-authority"></select>
+        </div>
+      </div>
+      <p class="adv-note">The Register opens on the United States. Switch the scope to International (or All) to browse half-mast events worldwide, and use the country filter to narrow them.</p>
+    </details>
+
+    <div class="subscribe" id="subscribe">
+      <h2>Subscribe to this view</h2>
+      <p class="sub-actions">
+        <a class="sub-btn" id="sub-rss" href="feeds/all.xml">RSS — All events</a>
+        <a class="sub-btn" id="sub-cal" href="webcal://flagregister.github.io/feeds/all.ics">Calendar — All events</a>
+      </p>
+      <p class="sub-note">Subscribe once — your calendar keeps pulling new events from this address as the Register is updated: <code id="sub-ics-url">https://flagregister.github.io/feeds/all.ics</code></p>
     </div>
 
     <section class="block" id="current" aria-labelledby="h-current">
@@ -107,8 +130,7 @@
       <strong>Feeds:</strong>
       <a href="feeds/all.xml">RSS — all events</a>
       <a href="feeds/nationwide.xml">RSS — nationwide</a>
-      <a href="feeds/illinois.xml">RSS — Illinois</a>
-      <a href="feeds/all.ics">iCal — all events</a>
+      <a href="feeds/all.ics">Calendar — all events</a>
     </p>
     <p>Flag Register records half-staff (half-mast) flag orders from official sources first — presidential proclamations, governors' orders, and official flag-honor notices — with news reports second. Totals describe verified records and are a floor, not a census. An end date marked <em>assumed</em> or <em>unconfirmed</em> is the register's best record, not a verified date. <a href="about.html">About the Register</a>.</p>
   </div>

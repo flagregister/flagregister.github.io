@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — NE Half-Staff Events (including national)
+BEGIN:VEVENT
+UID:watch-yutan-volunteer-firefighter-emt-wendell-d-pascarelli-governor-2026-09-21@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20261013
+SUMMARY:Half-staff: Wendell D. Pascarelli — Yutan Volunteer Firefighter/EMT
+DESCRIPTION:Governor of Nebraska — NE. Window: 2026-09-21 to 2026-10-12. Source (official press release): https://governor.nebraska.gov/gov-pillen-orders-flags-flown-half-staff-honor-yutan-firefighter
+URL:https://governor.nebraska.gov/gov-pillen-orders-flags-flown-half-staff-honor-yutan-firefighter
+END:VEVENT
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+END:VCALENDAR

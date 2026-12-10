@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of North Carolina Half-Staff Events
+BEGIN:VEVENT
+UID:watch-cherokee-indian-police-detective-jeff-smith-governor-2026-10-25@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Half-staff: Jeff Smith — Cherokee Indian Police Detective
+DESCRIPTION:Governor of North Carolina — NC. Window: 2026-10-25 to 2026-10-25. Source (official press release): https://www.doa.nc.gov/news/press-releases/2026/10/24/lowering-us-and-nc-flags-half-staff-honor-cherokee-detective-jeff-smith
+URL:https://www.doa.nc.gov/news/press-releases/2026/10/24/lowering-us-and-nc-flags-half-staff-honor-cherokee-detective-jeff-smith
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-dolores-huerta-labor-and-civil-rights-leader-following-her-death-governor-2026-10-28@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261103
+SUMMARY:Half-staff: Dolores Huerta — labor and civil rights leader\, following her death
+DESCRIPTION:Governor of California — CA. Window: 2026-10-28 to 2026-11-02 (end date unconfirmed). Source (official press release): https://www.gov.ca.gov/2026/10/28/governor-first-partner-issue-statement-on-the-passing-of-dolores-huerta-state-to-lower-flags-in-her-honor/
+URL:https://www.gov.ca.gov/2026/10/28/governor-first-partner-issue-statement-on-the-passing-of-dolores-huerta-state-to-lower-flags-in-her-honor/
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Half-staff: Devin James — Sgt.\, Greene County Sheriff's Office
+DESCRIPTION:Governor of North Carolina — NC. Window: 2026-11-15 to 2026-11-15. Source (official press release): https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
+URL:https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
+END:VEVENT
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+END:VCALENDAR

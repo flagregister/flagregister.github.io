@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — WV Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-logan-county-sheriff-s-deputy-caden-r-mullins-governor-2026-10-30@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261101
+SUMMARY:Half-staff: Caden R. Mullins — Deputy\, Logan County Sheriff's Office
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-10-30 to 2026-10-31. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-honor-fallen-logan-county-deputy-caden-mullins
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-honor-fallen-logan-county-deputy-caden-mullins
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-2026-rockefeller-statewide@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261114
+SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-06 to 2026-11-13. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
+END:VEVENT
+BEGIN:VEVENT
+UID:wv-2026-rockefeller-funeral@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Half-staff: John D. “Jay” Rockefeller IV — former Governor of West Virginia and U.S. Senator (funeral-day order)
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-23 to 2026-11-23. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261128
+SUMMARY:Half-staff: Sarah Beckstrom and Andrew Wolfe — Sgt. and Staff Sgt.\; WV National Guard
+DESCRIPTION:Governor of West Virginia — WV. Window: 2026-11-26 to 2026-11-27. Source (official press release): https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
+URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
+END:VEVENT
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+END:VCALENDAR

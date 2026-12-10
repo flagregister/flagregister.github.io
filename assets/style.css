@@ -86,6 +86,47 @@ a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
   background: var(--card); color: var(--ink); max-width: 240px;
 }
 
+/* Include-national toggle (appears in the primary row once a state is
+   chosen) */
+.control.nat-toggle {
+  flex-basis: 100%; flex-direction: row; align-items: center; gap: 10px;
+  padding-top: 6px;
+}
+.control.nat-toggle .check {
+  font-size: 14.5px; text-transform: none; letter-spacing: 0; color: var(--ink);
+  display: flex; align-items: center; gap: 7px; cursor: pointer; white-space: nowrap;
+}
+.control.nat-toggle .check input { width: 17px; height: 17px; accent-color: var(--navy); margin: 0; }
+.control.nat-toggle .hint { font-size: 13px; color: var(--muted); }
+
+/* Advanced filters — its own collapsed block under the primary row */
+.advanced {
+  margin: 10px 0 4px; padding: 10px 14px;
+  background: var(--cream-dark); border: 1px solid var(--line);
+}
+.advanced > summary {
+  cursor: pointer; font-size: 12.5px; text-transform: uppercase;
+  letter-spacing: .08em; color: var(--navy); font-weight: 700;
+}
+.adv-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 12px; }
+.adv-note { color: var(--muted); font-size: 13.5px; margin: 10px 0 2px; max-width: 78ch; }
+
+/* Subscribe area */
+.subscribe {
+  margin: 18px 0 4px; padding: 14px 16px;
+  background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--red);
+}
+.subscribe h2 { font-size: 19px; margin: 0 0 8px; }
+.sub-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
+.sub-btn {
+  display: inline-block; padding: 7px 14px; border: 2px solid var(--navy);
+  color: var(--navy); text-decoration: none; font-weight: 600; font-size: 14.5px;
+  background: var(--cream);
+}
+.sub-btn:hover { background: var(--navy); color: var(--cream); }
+.sub-note { margin: 0; font-size: 13.5px; color: var(--muted); }
+.sub-note code { color: var(--ink); word-break: break-all; }
+
 /* Sections */
 section.block { margin-top: 34px; scroll-margin-top: 16px; }
 section.block > h2 {

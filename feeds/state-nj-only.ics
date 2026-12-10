@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — NJ Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-state-senator-sandra-bolden-cunningham-executive-order-no-27-governor-2026-10-13@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Half-staff: Sandra Bolden Cunningham — State Senator\; Executive Order No. 27
+DESCRIPTION:Governor of New Jersey — NJ. Window: 2026-10-13 to 2026-10-13. Source (official flag status page): https://www.nj.gov/state/dos-flag-status.shtml
+URL:https://www.nj.gov/state/dos-flag-status.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261217
+SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026
+DESCRIPTION:Borough of Fair Haven\, New Jersey — NJ. Window: 2026-12-05 to 2026-12-16. Source (official press release): https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
+URL:https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Half-staff: Evan Sands — Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026
+DESCRIPTION:Governor of New Jersey — NJ. Window: 2026-12-16 to 2026-12-16. Source (official press release): https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
+URL:https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
+END:VEVENT
+END:VCALENDAR

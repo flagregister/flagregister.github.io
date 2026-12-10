@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Governor of Colorado Half-Staff Events
+BEGIN:VEVENT
+UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Half-staff: Nick Graham — Lakewood Police Agent
+DESCRIPTION:Governor of Colorado — CO. Window: 2026-11-12 to 2026-11-12. Source (official press release): http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
+URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Half-staff: Melissa Hart — Former Colorado Supreme Court Justice
+DESCRIPTION:Governor of Colorado — CO. Window: 2026-11-20 to 2026-11-20. Source (official press release): http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
+URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
+END:VEVENT
+BEGIN:VEVENT
+UID:us-2026-pearl-harbor@flagregister.github.io
+DTSTAMP:20261210T131010Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Half-staff: National Pearl Harbor Remembrance Day — 85th anniversary of the December 7\, 1941 attack
+DESCRIPTION:President of the United States — US. Window: 2026-12-07 to 2026-12-07. Source (official proclamation): https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+END:VEVENT
+END:VCALENDAR
