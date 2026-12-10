@@ -550,7 +550,7 @@
      subscription — the feed file lives at a stable address that
      the daily regeneration keeps current, so a calendar subscribed
      once keeps receiving events. */
-  var SITE_HOST = "flagregister.github.io";
+  var SITE_HOST = "flagregister.com";
   function catLabel(k) { return DATA.meta.categories[k] || k; }
   function placeLabel(code) { return code === "US" ? "Nationwide" : code; }
   function comboFeed(key, label) {
@@ -765,8 +765,8 @@
   /* Deep links (Bill, 2026-12-10): feed descriptions link to
      <site>/?event=<record id> — the canonical base is
      flagregister.com, and the handling is host-independent (a
-     query parameter), so the same link works on
-     flagregister.github.io. On load: find the record, switch to
+     query parameter), so the same link works on any host serving
+     the site. On load: find the record, switch to
      the tab/scope that shows it, render, then open any Past Year
      group containing its card, scroll to the card, and highlight
      it. An unknown id simply loads the page as usual. */

@@ -15,7 +15,7 @@ clean, documented JSON schema, so anyone can build on the record.
 Both files are JSON arrays of event objects, ordered newest first by
 start date, pretty-printed, UTF-8. They are refreshed four times daily
 from the Flag Register's records, on the same cycle that rebuilds the
-website at flagregister.github.io, and each regeneration replaces them
+website at flagregister.com, and each regeneration replaces them
 wholesale.
 
 ## Schema
@@ -95,4 +95,4 @@ source, so no part of the record is lost in consolidation.
 The Flag Register dataset is dedicated to the public domain under CC0
 1.0 Universal — you may copy, modify, and use it for any purpose,
 without asking permission. Attribution is appreciated but not
-required: "Flag Register — flagregister.github.io".
+required: "Flag Register — flagregister.com".

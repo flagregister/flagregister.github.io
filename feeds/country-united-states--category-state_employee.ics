@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — United States · State employee Half-Staff Events
 BEGIN:VEVENT
-UID:watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Shawn Corbeil — Mayor of Biddeford\, Maine

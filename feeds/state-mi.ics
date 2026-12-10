@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MI Half-Staff Events (including national)
 BEGIN:VEVENT
-UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:John Reilly — Governor of Michigan
@@ -14,8 +14,8 @@ DESCRIPTION:RELEASE: Governor Whitmer Lowers Flags to Honor Former State Represe
 URL:https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:David Hollister — Governor of Michigan
@@ -23,8 +23,8 @@ DESCRIPTION:RELEASE: Gov. Whitmer Lowers Flags to Honor Former State Representat
 URL:https://politicalemails.org/messages/2522716
 END:VEVENT
 BEGIN:VEVENT
-UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:us-2026-pearl-harbor@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -32,8 +32,8 @@ DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. President of the Unite
 URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Glenn Anderson — Governor of Michigan

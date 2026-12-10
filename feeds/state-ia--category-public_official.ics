@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — IA · Public official Half-Staff Events
 BEGIN:VEVENT
-UID:watch-wally-e-horn-governor-2026-11-23@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:watch-wally-e-horn-governor-2026-11-23@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Wally E. Horn — Governor of Iowa
@@ -14,8 +14,8 @@ DESCRIPTION:Gov. Reynolds orders flags at half-staff Monday in honor and remembr
 URL:https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags-half-staff-monday-honor-and-remembrance-wally-e-horn
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Steve Olson — Governor of Iowa

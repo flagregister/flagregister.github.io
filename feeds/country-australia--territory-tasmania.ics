@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Australia · Tasmania Half-Staff Events
 BEGIN:VEVENT
-UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART:20261111T103000
 DTEND:20261111T110200
 SUMMARY:Remembrance Day — Commonwealth Flag Officer
@@ -14,8 +14,8 @@ DESCRIPTION:commemoration of Australians who died or suffered in wars\, conflict
 URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-11
 END:VEVENT
 BEGIN:VEVENT
-UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Bondi Beach Attack – Commemoration — Commonwealth Flag Officer

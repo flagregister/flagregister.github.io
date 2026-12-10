@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NJ Half-Staff Events (state orders only)
 BEGIN:VEVENT
-UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
@@ -14,8 +14,8 @@ DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty Decemb
 URL:https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Governor of New Jersey

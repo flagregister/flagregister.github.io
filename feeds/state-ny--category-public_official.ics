@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NY · Public official Half-Staff Events
 BEGIN:VEVENT
-UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ron Canestrari — Governor of New York
@@ -14,8 +14,8 @@ DESCRIPTION:Governor Hochul Directs Flags to Half-Staff to Honor Former Assembly
 URL:https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261212
 SUMMARY:Andrea Stewart-Cousins — Governor of New York

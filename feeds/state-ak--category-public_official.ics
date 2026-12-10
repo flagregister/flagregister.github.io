@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — AK · Public official Half-Staff Events
 BEGIN:VEVENT
-UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Ken Lancaster — Governor of Alaska

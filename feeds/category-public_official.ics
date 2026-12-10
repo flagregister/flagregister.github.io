@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Public official Half-Staff Events
 BEGIN:VEVENT
-UID:wv-2026-rockefeller-statewide@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:wv-2026-rockefeller-statewide@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261114
 SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
@@ -14,8 +14,8 @@ DESCRIPTION:Governor Morrisey Orders Flags Lowered to Half-Staff in Honor of For
 URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-lowered-half-staff-honor-former-governor-and-us-senator-jay
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-dennis-c-mccoy-former-state-delegate-district-44-1975-1986-funeral-service-day-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-dennis-c-mccoy-former-state-delegate-district-44-1975-1986-funeral-service-day-governor-2026-11-12@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Dennis C. McCoy — Governor of Maryland
@@ -23,8 +23,8 @@ DESCRIPTION:former State Delegate (District 44\, 1975–1986)\; funeral service 
 URL:https://sos.maryland.gov/Pages/Services/PastFlagStatus.aspx?PageFirstRow=93
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Raymond Sarcletti — Governor of Wyoming
@@ -32,8 +32,8 @@ DESCRIPTION:Former State Representative and Senator. Governor of Wyoming — WY\
 URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ron Canestrari — Governor of New York
@@ -41,8 +41,8 @@ DESCRIPTION:Governor Hochul Directs Flags to Half-Staff to Honor Former Assembly
 URL:https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:George William Whitehurst — Governor of Virginia
@@ -50,8 +50,8 @@ DESCRIPTION:Governor’s Flag Order in Memory and Respect of The Honorable Georg
 URL:https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
 END:VEVENT
 BEGIN:VEVENT
-UID:intl-hubert-aiwanger-funeral-ceremonies-trauerfeierlichkeiten-in-munich-for-the-late-bavarian-deputy-minister-president-2026-@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:intl-hubert-aiwanger-funeral-ceremonies-trauerfeierlichkeiten-in-munich-for-the-late-bavarian-deputy-minister-president-2026-@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Hubert Aiwanger — Bavarian State Government
@@ -59,8 +59,8 @@ DESCRIPTION:Ministerpräsident Dr. Markus Söder ordnet Trauerbeflaggung aus Anl
 URL:https://www.bayern.de/ministerpraesident-dr-markus-soeder-ordnet-trauerbeflaggung-aus-anlass-der-trauerfeierlichkeiten-fuer-den-verstorbenen-bayerischen-wirtschaftsminister-und-stellvertretenden-ministerpraesidenten-hub/
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:John Reilly — Governor of Michigan
@@ -68,8 +68,8 @@ DESCRIPTION:RELEASE: Governor Whitmer Lowers Flags to Honor Former State Represe
 URL:https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Melissa Hart — Governor of Colorado
@@ -77,8 +77,8 @@ DESCRIPTION:Governor Polis Orders Flags to Half-Staff in Honor of Former Supreme
 URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Michael Robert "Mike" Bayham — Governor of Louisiana
@@ -86,8 +86,8 @@ DESCRIPTION:State Representative. Governor of Louisiana — LA\, United States. 
 URL:https://www.doa.louisiana.gov/doa/osr/executive-orders/
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Thom Lauzon — Governor of Vermont
@@ -95,8 +95,8 @@ DESCRIPTION:Governor Phil Scott orders flags to half-staff for Thom Lauzon. Gove
 URL:https://www.mast.today/orders/ord_219078f481f4d98a0bb7/governor-phil-scott-orders-flags-to-half-staff-for-thom-lauzon
 END:VEVENT
 BEGIN:VEVENT
-UID:intl-phumzile-mlambo-ngcuka-former-deputy-president-and-former-un-women-executive-director-2026-11-22@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:intl-phumzile-mlambo-ngcuka-former-deputy-president-and-former-un-women-executive-director-2026-11-22@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261129
 SUMMARY:Phumzile Mlambo-Ngcuka — President of South Africa
@@ -104,8 +104,8 @@ DESCRIPTION:Mlambo-Ngcuka to receive State Funeral Category 2. President of Sout
 URL:https://www.sanews.gov.za/south-africa/mlambo-ngcuka-receive-state-funeral-category-2
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-wally-e-horn-governor-2026-11-23@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-wally-e-horn-governor-2026-11-23@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Wally E. Horn — Governor of Iowa
@@ -113,8 +113,8 @@ DESCRIPTION:Gov. Reynolds orders flags at half-staff Monday in honor and remembr
 URL:https://governor.iowa.gov/press-release/2026-11-21/gov-reynolds-orders-flags-half-staff-monday-honor-and-remembrance-wally-e-horn
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:David Hollister — Governor of Michigan
@@ -122,8 +122,8 @@ DESCRIPTION:RELEASE: Gov. Whitmer Lowers Flags to Honor Former State Representat
 URL:https://politicalemails.org/messages/2522716
 END:VEVENT
 BEGIN:VEVENT
-UID:wv-2026-rockefeller-funeral@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:wv-2026-rockefeller-funeral@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART:20261123T110000
 DTEND:20261123T235959
 SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
@@ -131,8 +131,8 @@ DESCRIPTION:Governor Morrisey Orders Flags to Half-Staff in Honor of Former Gove
 URL:https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-former-governor-and-us-senator-jay
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Frank Prevedel — Governor of Wyoming
@@ -140,8 +140,8 @@ DESCRIPTION:Former State Senator. Governor of Wyoming — WY\, United States. Ha
 URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261212
 SUMMARY:Andrea Stewart-Cousins — Governor of New York
@@ -149,8 +149,8 @@ DESCRIPTION:Governor Hochul\, New York State Senate and Family of State Senate M
 URL:https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
 END:VEVENT
 BEGIN:VEVENT
-UID:intl-mrs-patricia-pat-miller-ao-central-australian-leader-and-former-deputy-of-the-administrator-of-the-nt-state-funeral-2026@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:intl-mrs-patricia-pat-miller-ao-central-australian-leader-and-former-deputy-of-the-administrator-of-the-nt-state-funeral-2026@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Patricia 'Pat' Miller — Commonwealth Flag Officer
@@ -158,8 +158,8 @@ DESCRIPTION:Central Australian leader and former Deputy of the Administrator of 
 URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-30
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-paul-macdonald-longtime-rhode-island-labor-union-leader-lowered-on-the-day-he-was-laid-to-rest-governor-2026-12-04@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-paul-macdonald-longtime-rhode-island-labor-union-leader-lowered-on-the-day-he-was-laid-to-rest-governor-2026-12-04@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Paul MacDonald — Governor of Rhode Island
@@ -167,8 +167,8 @@ DESCRIPTION:longtime Rhode Island labor union leader\; lowered on the day he was
 URL:https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be-lowered-honor-paul-macdonald
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Ken Lancaster — Governor of Alaska
@@ -176,8 +176,8 @@ DESCRIPTION:Governor Kreiss-Tomkins Orders Flags of to Half-Staff In Honor of Fo
 URL:https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Mike Bowers — Governor of Georgia
@@ -185,8 +185,8 @@ DESCRIPTION:FLAGS ON ALL STATE BUILDINGS AND GROUNDS ORDERED LOWERED TO HALF-STA
 URL:https://gov.georgia.gov/document/2026-executive-order/12072601/download
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Steve Olson — Governor of Iowa
@@ -194,8 +194,8 @@ DESCRIPTION:Gov. Reynolds orders flags at half-staff Tuesday in honor and rememb
 URL:https://governor.iowa.gov/press-release/2026-12-07/gov-reynolds-orders-flags-half-staff-tuesday-honor-and-remembrance-steve-olson
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Glenn Anderson — Governor of Michigan
@@ -203,8 +203,8 @@ DESCRIPTION:former state Senator and Wayne County Commissioner. Governor of Mich
 URL:https://mi.thestatepage.com/briefing/2026-12-07/midday
 END:VEVENT
 BEGIN:VEVENT
-UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261215
 SUMMARY:L. Yves Fortier — Canadian Heritage
@@ -212,8 +212,8 @@ DESCRIPTION:former federal cabinet minister\, died December 6\, 2026. Government
 URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
 END:VEVENT
 BEGIN:VEVENT
-UID:intl-the-honourable-dr-sharman-stone-am-former-federal-member-for-murray-1996-2016-and-former-minister-for-workforce-particip@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:intl-the-honourable-dr-sharman-stone-am-former-federal-member-for-murray-1996-2016-and-former-minister-for-workforce-particip@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Sharman Stone — Commonwealth Flag Officer

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MN Half-Staff Events (including national)
 BEGIN:VEVENT
-UID:mn-2026-craig-bell@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:mn-2026-craig-bell@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Craig Bell — Governor of Minnesota
@@ -14,8 +14,8 @@ DESCRIPTION:Governor Walz Orders Flags at Half-Staff to Honor Elko New Market Po
 URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
 END:VEVENT
 BEGIN:VEVENT
-UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:us-2026-pearl-harbor@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

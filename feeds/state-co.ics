@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CO Half-Staff Events (including national)
 BEGIN:VEVENT
-UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Nick Graham — Governor of Colorado
@@ -14,8 +14,8 @@ DESCRIPTION:Governor Polis Orders Flags to Half-Staff In Honor of Lakewood Polic
 URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Melissa Hart — Governor of Colorado
@@ -23,8 +23,8 @@ DESCRIPTION:Governor Polis Orders Flags to Half-Staff in Honor of Former Supreme
 URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
 END:VEVENT
 BEGIN:VEVENT
-UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:us-2026-pearl-harbor@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

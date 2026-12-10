@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — VA Half-Staff Events (state orders only)
 BEGIN:VEVENT
-UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:George William Whitehurst — Governor of Virginia
@@ -14,8 +14,8 @@ DESCRIPTION:Governor’s Flag Order in Memory and Respect of The Honorable Georg
 URL:https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
 END:VEVENT
 BEGIN:VEVENT
-UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:us-2026-pearl-harbor@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

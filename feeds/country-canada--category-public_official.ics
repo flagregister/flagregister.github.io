@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Canada · Public official Half-Staff Events
 BEGIN:VEVENT
-UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261215
 SUMMARY:L. Yves Fortier — Canadian Heritage

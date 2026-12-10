@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Flag Register — CA · Cultural figure Half-Staff Events</title>
-<link>https://flagregister.github.io/</link>
-<atom:link href="https://flagregister.github.io/feeds/state-ca--category-cultural_figure.xml" rel="self" type="application/rss+xml"/>
+<link>https://flagregister.com/</link>
+<atom:link href="https://flagregister.com/feeds/state-ca--category-cultural_figure.xml" rel="self" type="application/rss+xml"/>
 <description>Verified half-staff events for CA in the Cultural figure category.</description>
-<lastBuildDate>Thu, 10 Dec 2026 14:54:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 15:46:26 +0000</lastBuildDate>
 <item>
 <title>Dolores Huerta — Governor of California</title>
 <link>https://flagregister.com/?event=ca-2026-dolores-huerta</link>

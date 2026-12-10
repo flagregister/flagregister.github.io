@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NC Half-Staff Events (including national)
 BEGIN:VEVENT
-UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Devin James — Governor of North Carolina
@@ -14,8 +14,8 @@ DESCRIPTION:Lowering U.S. and N.C. Flags to Half-Staff in Honor of Sergeant Devi
 URL:https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
 END:VEVENT
 BEGIN:VEVENT
-UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:us-2026-pearl-harbor@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

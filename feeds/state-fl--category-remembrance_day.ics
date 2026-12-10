@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — FL · Remembrance day Half-Staff Events
 BEGIN:VEVENT
-UID:fl-2026-nas-pensacola@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:fl-2026-nas-pensacola@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Naval Air Station Pensacola Remembrance Day — Governor of Florida
@@ -14,8 +14,8 @@ DESCRIPTION:victims of the December 6\, 2019 terrorist attack (ENS Joshua K. Wat
 URL:https://flgov.com/eog/node/7060
 END:VEVENT
 BEGIN:VEVENT
-UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T145410Z
+UID:us-2026-pearl-harbor@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Flag Register — MI Half-Staff Events (including national)</title>
-<link>https://flagregister.github.io/</link>
-<atom:link href="https://flagregister.github.io/feeds/state-mi.xml" rel="self" type="application/rss+xml"/>
+<link>https://flagregister.com/</link>
+<atom:link href="https://flagregister.com/feeds/state-mi.xml" rel="self" type="application/rss+xml"/>
 <description>Verified half-staff events for MI: its own orders, its announcements of national orders, and every national (presidential) order, which applies in MI.</description>
-<lastBuildDate>Thu, 10 Dec 2026 14:54:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 15:46:26 +0000</lastBuildDate>
 <item>
 <title>Glenn Anderson — Governor of Michigan</title>
 <link>https://flagregister.com/?event=watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08</link>

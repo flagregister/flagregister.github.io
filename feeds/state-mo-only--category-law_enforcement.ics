@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MO · Law enforcement Half-Staff Events (state orders only)
 BEGIN:VEVENT
-UID:mo-2026-joshua-kerr@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:mo-2026-joshua-kerr@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Joshua Phillip Kerr — Governor of Missouri
@@ -14,8 +14,8 @@ DESCRIPTION:Governor Kehoe Orders Flags to Fly at Half-Staff in Honor of Raytown
 URL:https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.github.io
-DTSTAMP:20261210T145411Z
+UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.com
+DTSTAMP:20261210T154626Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri
