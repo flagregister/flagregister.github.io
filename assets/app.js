@@ -163,7 +163,7 @@
       '<button type="button" class="mini-btn" data-act="cal" data-ev="' + esc(ev.id) + '" aria-expanded="false">Add to calendar</button>' +
       '<span class="cal-menu" hidden></span></div>';
     return '<article class="event' + (section === "current" ? " current" : "") + '" data-ev="' + esc(ev.id) + '">' +
-      '<h3><a class="ev-link" href="event/' + esc(ev.id) + '.html">' + esc(ev.title || ev.name) + "</a></h3>" +
+      '<h3><a class="ev-link" href="event/' + esc(ev.slug) + '">' + esc(ev.title || ev.name) + "</a></h3>" +
       (ev.subtitle ? '<div class="event-sub">' + esc(ev.subtitle) + "</div>" : "") +
       '<div class="meta"><span class="who">' + who + '</span> · ' + place + "</div>" +
       '<div class="dates">' + windowText(ev) + "</div>" + applies +
@@ -698,7 +698,7 @@
       (ev.endAssumed ? " (end date assumed)" : ev.endUnconfirmed ? " (end date unconfirmed)" :
        ev.endInterment ? " (until interment)" : ""));
     if (ev.sourceUrl) lines.push("Official source: " + ev.sourceUrl);
-    lines.push("Flag Register: https://flagregister.com/event/" + ev.id + ".html");
+    lines.push("Flag Register: https://flagregister.com/event/" + ev.slug);
     return lines.join("\n");
   }
 
@@ -733,7 +733,7 @@
       "DTSTART;VALUE=DATE:" + ymd(start), "DTEND;VALUE=DATE:" + nextDay(end),
       "SUMMARY:" + escI("Flag at half-staff — " + (ev.title || ev.name)),
       "DESCRIPTION:" + escI(noticeText(ev)),
-      "URL:https://flagregister.com/event/" + ev.id + ".html",
+      "URL:https://flagregister.com/event/" + ev.slug,
       "END:VEVENT", "END:VCALENDAR"].join("\r\n") + "\r\n";
   }
 

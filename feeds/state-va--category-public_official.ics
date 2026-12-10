@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — VA · Public official Half-Staff Events
 BEGIN:VEVENT
 UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:George William Whitehurst — Governor of Virginia
-DESCRIPTION:Governor’s Flag Order in Memory and Respect of The Honorable George William “Bill” Whitehurst. Governor of Virginia — VA\, United States. Half-staff window: 2026-11-14 to 2026-11-14. Category: Public official. Notes: Opened flag order page\; Whitehurst represented VA-02\, 1969-1987. Event: https://flagregister.com/event/watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14.html Official source: https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
-URL:https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
+DESCRIPTION:Governor’s Flag Order in Memory and Respect of The Honorable George William “Bill” Whitehurst. Half-staff: 2026-11-14 to 2026-11-14. Ordered by Governor of Virginia. Event: https://flagregister.com/event/george-william-whitehurst-2026 Official proclamation: https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1129016-en.html
+URL:https://flagregister.com/event/george-william-whitehurst-2026
 END:VEVENT
 END:VCALENDAR

@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — GA · Public official Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Mike Bowers — Governor of Georgia
-DESCRIPTION:FLAGS ON ALL STATE BUILDINGS AND GROUNDS ORDERED LOWERED TO HALF-STAFF. Governor of Georgia — GA\, United States. Half-staff window: 2026-12-08 to 2026-12-08. Category: Public official. Notes: Executive Order 12.07.26.01\, signed Dec. 7\, 2026: U.S. and Georgia flags flown at half-staff on all state buildings and grounds on Tuesday\, December 8\, 2026\, the day of Attorney General Bowers' interment\, until sunset. Bowers passed away Friday\, December 4\, 2026\; served as Georgia Attorney General 1981-1997 and seven years in the U.S. Air Force. Verified on the official Georgia governor executive-order PDF opened this run\; also listed on gov.georgia.gov 2026 executive orders page and reported by Forsyth County. Event: https://flagregister.com/event/watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08.html Official source: https://gov.georgia.gov/document/2026-executive-order/12072601/download
-URL:https://gov.georgia.gov/document/2026-executive-order/12072601/download
+DESCRIPTION:FLAGS ON ALL STATE BUILDINGS AND GROUNDS ORDERED LOWERED TO HALF-STAFF. Half-staff: 2026-12-08 to 2026-12-08. Ordered by Governor of Georgia. Event: https://flagregister.com/event/mike-bowers-2026 Official proclamation: https://gov.georgia.gov/document/2026-executive-order/12072601/download
+URL:https://flagregister.com/event/mike-bowers-2026
 END:VEVENT
 END:VCALENDAR

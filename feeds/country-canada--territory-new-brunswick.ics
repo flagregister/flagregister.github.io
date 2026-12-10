@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Canada · New Brunswick Half-Staff Events
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Remembrance Day — Canadian Heritage
-DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-11-11 to 2026-11-11. Category: Remembrance day. Notes: Standing annual half-masting under Section 11 of the Rules for Half-masting the National Flag of Canada. Collected in the international collection\; shown in the Space only under the International or All scope. Event: https://flagregister.com/event/ca-2026-11-11-remembrance-day.html Official source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
-URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+DESCRIPTION:Half-staff: 2026-11-11 to 2026-11-11. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Canadian Heritage
-DESCRIPTION:Government of Canada — Department of Canadian Heritage — Canada. Half-staff window: 2026-12-06 to 2026-12-06. Category: Remembrance day. Notes: Standing annual half-masting under Section 11 of the Rules for Half-masting the National Flag of Canada\, marking the December 6\, 1989 murders of 14 women at École Polytechnique de Montréal. Collected in the international collection\; shown in the Space only under the International or All scope. Event: https://flagregister.com/event/ca-2026-12-06-violence-against-women.html Official source: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
-URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+DESCRIPTION:Half-staff: 2026-12-06 to 2026-12-06. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2026 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+URL:https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2026
 END:VEVENT
 END:VCALENDAR

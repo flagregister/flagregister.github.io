@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NC Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Devin James — Governor of North Carolina
-DESCRIPTION:Lowering U.S. and N.C. Flags to Half-Staff in Honor of Sergeant Devin James. Governor of North Carolina — NC\, United States. Half-staff window: 2026-11-15 to 2026-11-15. Category: Law enforcement. Notes: Died assisting Farmville police in a vehicle chase\; also on opened NC DOA listing. Event: https://flagregister.com/event/watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15.html Official source: https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
-URL:https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
+DESCRIPTION:Lowering U.S. and N.C. Flags to Half-Staff in Honor of Sergeant Devin James. Half-staff: 2026-11-15 to 2026-11-15. Ordered by Governor of North Carolina. Event: https://flagregister.com/event/devin-james-2026 Official proclamation: https://www.doa.nc.gov/news/press-releases/2026/11/14/lowering-us-and-nc-flags-half-staff-honor-sergeant-devin-james
+URL:https://flagregister.com/event/devin-james-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
-DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/event/us-2026-pearl-harbor.html Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
-URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. Half-staff: 2026-12-07 to 2026-12-07. Ordered by President of the United States. Event: https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026 Official proclamation: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
 END:VEVENT
 END:VCALENDAR

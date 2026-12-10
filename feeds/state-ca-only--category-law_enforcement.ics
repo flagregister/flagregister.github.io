@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CA · Law enforcement Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Thomas Denton — Governor of California
-DESCRIPTION:Governor Newsom honors fallen Los Angeles Police Department Officer Denton. Governor of California — CA\, United States. Half-staff window: 2026-11-06 to open-ended (no end date announced). Category: Law enforcement. Notes: Denton\, 46\, a 20-year LAPD Metropolitan Division officer. The opened release states flags will be flown at half-staff at the Capitol but gives no explicit lowering date — dates left null/open. Event: https://flagregister.com/event/watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-.html Official source: https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
-URL:https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
+DESCRIPTION:Governor Newsom honors fallen Los Angeles Police Department Officer Denton. Half-staff: 2026-11-06 to open-ended (no end date announced). Ordered by Governor of California. Event: https://flagregister.com/event/thomas-denton-2026 Official proclamation: https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/
+URL:https://flagregister.com/event/thomas-denton-2026
 END:VEVENT
 END:VCALENDAR

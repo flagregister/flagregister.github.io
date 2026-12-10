@@ -6,29 +6,29 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — WY Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Raymond Sarcletti — Governor of Wyoming
-DESCRIPTION:Former State Representative and Senator. Governor of Wyoming — WY\, United States. Half-staff window: 2026-11-13 to 2026-11-13. Category: Public official. Event: https://flagregister.com/event/watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13.html Official source: https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
-URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
+DESCRIPTION:Former State Representative and Senator. Half-staff: 2026-11-13 to 2026-11-13. Ordered by Governor of Wyoming. Event: https://flagregister.com/event/raymond-sarcletti-2026 Official proclamation: https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
+URL:https://flagregister.com/event/raymond-sarcletti-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Frank Prevedel — Governor of Wyoming
-DESCRIPTION:Former State Senator. Governor of Wyoming — WY\, United States. Half-staff window: 2026-11-24 to 2026-11-24. Category: Public official. Event: https://flagregister.com/event/watch-former-state-senator-frank-prevedel-governor-2026-11-24.html Official source: https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
-URL:https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
+DESCRIPTION:Former State Senator. Half-staff: 2026-11-24 to 2026-11-24. Ordered by Governor of Wyoming. Event: https://flagregister.com/event/frank-prevedel-2026 Official proclamation: https://politicalemails.org/organizations/3172?profile_cursor=eyJkYXRlIjoiMjAyNi0wOS0xOCAyMTo0ODo1NiIsImlkIjoyNDE3NjY5LCJfcG9pbnRzVG9OZXh0SXRlbXMiOmZhbHNlfQ
+URL:https://flagregister.com/event/frank-prevedel-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
-DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/event/us-2026-pearl-harbor.html Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
-URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. Half-staff: 2026-12-07 to 2026-12-07. Ordered by President of the United States. Event: https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026 Official proclamation: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
 END:VEVENT
 END:VCALENDAR

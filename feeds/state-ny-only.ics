@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NY Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ron Canestrari — Governor of New York
-DESCRIPTION:Governor Hochul Directs Flags to Half-Staff to Honor Former Assembly Majority Leader Ron Canestrari. Governor of New York — NY\, United States. Half-staff window: 2026-11-14 to 2026-11-14. Category: Public official. Event: https://flagregister.com/event/watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14.html Official source: https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
-URL:https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
+DESCRIPTION:Governor Hochul Directs Flags to Half-Staff to Honor Former Assembly Majority Leader Ron Canestrari. Half-staff: 2026-11-14 to 2026-11-14. Ordered by Governor of New York. Event: https://flagregister.com/event/ron-canestrari-2026 Official proclamation: https://www.governor.ny.gov/news/governor-hochul-directs-flags-half-staff-honor-former-assembly-majority-leader-ron-canestrari
+URL:https://flagregister.com/event/ron-canestrari-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261212
 SUMMARY:Andrea Stewart-Cousins — Governor of New York
-DESCRIPTION:Governor Hochul\, New York State Senate and Family of State Senate Majority Leader Andrea Stewart-Cousins Announce Plans for Majority Leader Stewart-Cousins to Lie in State at New York State Capitol. Governor of New York — NY\, United States. Half-staff window: 2026-11-27 to 2026-12-11. Category: Public official. Notes: Governor Hochul first directed flags to half-staff on Nov. 27\, 2026\, after Stewart-Cousins' death (Governor's office gives Nov. 26\, 2026\, age 76). Her Dec. 6\, 2026 announcement of the Dec. 9 lying-in-state at the State Capitol and Dec. 10 public memorial confirmed flags will remain at half-staff through sunset on December 11\, 2026. Event: https://flagregister.com/event/watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27.html Official source: https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
-URL:https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
+DESCRIPTION:Governor Hochul\, New York State Senate and Family of State Senate Majority Leader Andrea Stewart-Cousins Announce Plans for Majority Leader Stewart-Cousins to Lie in State at New York State Capitol. Half-staff: 2026-11-27 to 2026-12-11. Ordered by Governor of New York. Event: https://flagregister.com/event/andrea-stewart-cousins-2026 Official proclamation: https://www.governor.ny.gov/news/governor-hochul-new-york-state-senate-and-family-state-senate-majority-leader-andrea-stewart
+URL:https://flagregister.com/event/andrea-stewart-cousins-2026
 END:VEVENT
 END:VCALENDAR

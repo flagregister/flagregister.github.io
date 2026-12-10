@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MN · Law enforcement Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Craig Bell — Governor of Minnesota
-DESCRIPTION:Governor Walz Orders Flags at Half-Staff to Honor Elko New Market Police Chief Craig Bell. Governor of Minnesota — MN\, United States. Half-staff window: 2026-12-04 to 2026-12-09. Category: Law enforcement. Notes: RESOLVED open-ended order: the order took effect immediately on December 4\, 2026\, and stated no end date. End resolved from the matching obituary: Gill Brothers Funeral and Cremation Services' obituary page for Craig Alan Bell (opened this run) lists a funeral service on Wednesday\, December 9\, 2026\, at 12:00 p.m. at Mount Olivet Lutheran Church\, Minneapolis (visitation Dec. 8 at Gill Brothers and Dec. 9 at the church). The obituary was published/reported within the 14-day window after the December 4\, 2026 proclamation (KFGO reported the Gill Brothers funeral details on December 7\, 2026\; window runs through December 18\, 2026). December 9\, 2026 is therefore the verified end\, through sunset that day. Original proclamation sourceUrl retained. Event: https://flagregister.com/event/mn-2026-craig-bell.html Official source: https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
-URL:https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
+DESCRIPTION:Governor Walz Orders Flags at Half-Staff to Honor Elko New Market Police Chief Craig Bell. Half-staff: 2026-12-04 to 2026-12-09. Ordered by Governor of Minnesota. Event: https://flagregister.com/event/craig-bell-2026 Official proclamation: https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
+URL:https://flagregister.com/event/craig-bell-2026
 END:VEVENT
 END:VCALENDAR

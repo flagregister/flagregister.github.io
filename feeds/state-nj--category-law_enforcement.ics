@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NJ · Law enforcement Half-Staff Events
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
-DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026. Borough of Fair Haven\, New Jersey — NJ\, United States. Half-staff window: 2026-12-05 to 2026-12-16. Applies to Fair Haven\, New Jersey. Category: Law enforcement. Notes: RESOLVED open-ended order: Borough notice posted Dec. 5\, 2026\, 2:36 p.m. said Fair Haven flags would remain at half-staff until Officer Sands is laid to rest. His funeral was subsequently set for Wednesday\, December 16\, 2026 (visitation 10 a.m.-2 p.m. and funeral Mass 2 p.m. at St. Mary of the Pines\, Stafford\, per Wood Funeral Home obituary reported by Asbury Park Press and NorthJersey.com on Dec. 7\, 2026)\, so Dec. 16\, 2026 is the verified laid-to-rest end date\, through sunset that day. Event: https://flagregister.com/event/watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05.html Official source: https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
-URL:https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
+DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026. Half-staff: 2026-12-05 to 2026-12-16. Ordered by Borough of Fair Haven\, New Jersey. Event: https://flagregister.com/event/evan-sands-2026-2026-12-05 Official proclamation: https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands
+URL:https://flagregister.com/event/evan-sands-2026-2026-12-05
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.com
-DTSTAMP:20261210T160916Z
+DTSTAMP:20261210T161339Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Governor of New Jersey
-DESCRIPTION:Governor Sherrill Announces Flags Will Fly at Half-Staff in Honor of Officer Evan Sands. Governor of New Jersey — NJ\, United States. Half-staff window: 2026-12-16 to 2026-12-16. Category: Law enforcement. Notes: Update/correction to the previously news-sourced record for the same announcement: Governor Sherrill's official nj.gov announcement dated Dec. 7\, 2026 confirms she will sign an Executive Order directing flags to be flown at half-staff in honor of Officer Evan Sands on December 16\, the day of his funeral. Official page opened and read this run. Event: https://flagregister.com/event/watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16.html Official source: https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
-URL:https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
+DESCRIPTION:Governor Sherrill Announces Flags Will Fly at Half-Staff in Honor of Officer Evan Sands. Half-staff: 2026-12-16 to 2026-12-16. Ordered by Governor of New Jersey. Event: https://flagregister.com/event/evan-sands-2026-2026-12-16 Official proclamation: https://www.nj.gov/governor/news/2026/approved/20261207e.shtml
+URL:https://flagregister.com/event/evan-sands-2026-2026-12-16
 END:VEVENT
 END:VCALENDAR
