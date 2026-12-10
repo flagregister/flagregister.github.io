@@ -118,8 +118,17 @@
       } else {
         f.scope = "intl";
         f.place = "";
-        f.country = COUNTRY_NAMES[loc.country] || "";
-        f.territory = "";
+        /* A territory belongs to its country. Keep the saved
+           territory when this write is for the country it belongs
+           to — the register's savePrefs stores its territory pick
+           in the filters immediately before calling setLocation,
+           and clearing the territory unconditionally here wiped
+           that pick before any surface (including the register
+           itself, on reload) could read it back. A write for a
+           DIFFERENT country clears it. */
+        var cname = COUNTRY_NAMES[loc.country] || "";
+        f.territory = (f.country === cname) ? (f.territory || "") : "";
+        f.country = cname;
       }
       if (f.category === undefined) f.category = "";
       if (f.nat === undefined) f.nat = true;

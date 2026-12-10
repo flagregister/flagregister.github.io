@@ -41,28 +41,68 @@
   <div class="wrap">
     <h1>Put Flag Register on your site</h1>
     <p>The Flag Register status widget is a small, self-contained card that shows whether flags are at half-staff right now for the United States or one of its states or territories — or for Canada, Australia, the United Kingdom, or New Zealand and their provinces, states, and territories — and, when they are, for whom and through what date, with a link to the record. It is built for the people who fly flags and the people who answer for them: <strong>municipalities, schools, veterans' posts, and newsrooms</strong>. It updates with the register, four times a day, and asks nothing of your page — no script, no account, no fee.</p>
+    <h2>Choose a place</h2>
+    <div class="controls">
+      <div class="control">
+        <label>Scope</label>
+        <div class="scope-switch" role="group" aria-label="Scope">
+          <button type="button" data-wscope="us" aria-pressed="true">United States</button>
+          <button type="button" data-wscope="intl" aria-pressed="false">International</button>
+        </div>
+      </div>
+      <div class="control">
+        <label for="w-place" id="w-place-label">State / Territory</label>
+        <select id="w-place"></select>
+      </div>
+      <div class="control" id="w-terr-wrap" hidden>
+        <label for="w-territory">Territory</label>
+        <select id="w-territory"></select>
+      </div>
+    </div>
+    <p class="note">The place you choose here is remembered as your place across Flag Register — the register, the calendar, and the flag code pages open on it too.</p>
     <h2>Preview</h2>
     <div class="widget-previews">
       <div><h3 id="w-pv-country-label">United States — national</h3><iframe id="w-pv-country-frame" src="widget/us.html" width="360" height="190" style="border:0;max-width:100%" title="Flag status — United States" loading="lazy"></iframe></div>
       <div id="w-pv-sub" hidden><h3 id="w-pv-sub-label"></h3><iframe id="w-pv-sub-frame" width="360" height="190" style="border:0;max-width:100%" title="Flag status" loading="lazy"></iframe></div>
     </div>
     <h2>Get the code</h2>
-    <p><label for="w-place">Place:</label>
-    <select id="w-place"><optgroup label="United States"><option value="us" selected>United States</option><option value="ak">Alaska</option><option value="al">Alabama</option><option value="ar">Arkansas</option><option value="az">Arizona</option><option value="ca">California</option><option value="co">Colorado</option><option value="ct">Connecticut</option><option value="de">Delaware</option><option value="fl">Florida</option><option value="ga">Georgia</option><option value="hi">Hawaii</option><option value="ia">Iowa</option><option value="id">Idaho</option><option value="il">Illinois</option><option value="in">Indiana</option><option value="ks">Kansas</option><option value="ky">Kentucky</option><option value="la">Louisiana</option><option value="ma">Massachusetts</option><option value="md">Maryland</option><option value="me">Maine</option><option value="mi">Michigan</option><option value="mn">Minnesota</option><option value="mo">Missouri</option><option value="ms">Mississippi</option><option value="mt">Montana</option><option value="nc">North Carolina</option><option value="nd">North Dakota</option><option value="ne">Nebraska</option><option value="nh">New Hampshire</option><option value="nj">New Jersey</option><option value="nm">New Mexico</option><option value="nv">Nevada</option><option value="ny">New York</option><option value="oh">Ohio</option><option value="ok">Oklahoma</option><option value="or">Oregon</option><option value="pa">Pennsylvania</option><option value="pr">Puerto Rico</option><option value="ri">Rhode Island</option><option value="sc">South Carolina</option><option value="sd">South Dakota</option><option value="tn">Tennessee</option><option value="tx">Texas</option><option value="ut">Utah</option><option value="va">Virginia</option><option value="vt">Vermont</option><option value="wa">Washington</option><option value="wi">Wisconsin</option><option value="wv">West Virginia</option><option value="wy">Wyoming</option></optgroup><optgroup label="Canada"><option value="canada">Canada</option><option value="canada-british-columbia">British Columbia</option><option value="canada-manitoba">Manitoba</option><option value="canada-new-brunswick">New Brunswick</option><option value="canada-newfoundland-and-labrador">Newfoundland and Labrador</option><option value="canada-northwest-territories">Northwest Territories</option><option value="canada-nova-scotia">Nova Scotia</option><option value="canada-ontario">Ontario</option><option value="canada-prince-edward-island">Prince Edward Island</option><option value="canada-quebec">Quebec</option><option value="canada-saskatchewan">Saskatchewan</option><option value="canada-yukon">Yukon</option></optgroup><optgroup label="Australia"><option value="australia">Australia</option><option value="australia-australian-capital-territory">Australian Capital Territory</option><option value="australia-new-south-wales">New South Wales</option><option value="australia-northern-territory">Northern Territory</option><option value="australia-queensland">Queensland</option><option value="australia-south-australia">South Australia</option><option value="australia-tasmania">Tasmania</option><option value="australia-victoria">Victoria</option><option value="australia-western-australia">Western Australia</option></optgroup><optgroup label="United Kingdom"><option value="united-kingdom">United Kingdom</option><option value="united-kingdom-northern-ireland">Northern Ireland</option><option value="united-kingdom-scotland">Scotland</option></optgroup><optgroup label="New Zealand"><option value="new-zealand">New Zealand</option><option value="new-zealand-tararua">Tararua</option></optgroup></select></p>
     <p>Copy this snippet into your page where the card should appear:</p>
     <p><textarea id="w-snippet" rows="3" readonly style="width:100%" aria-label="Widget embed code — copy this snippet into your page"></textarea></p>
     <p><button type="button" id="w-copy" class="mini-btn">Copy snippet</button> <span id="w-copied" role="status"></span></p>
     <p class="note">The card is responsive: it fills the width you give it up to its natural size. Suggested size is 340–420 px wide and about 180–220 px tall; if a long order list runs taller, allow the frame more height or let it scroll — the card itself never loads scripts or external files.</p>
     <script>
     (function () {
-      var sel = document.getElementById("w-place"), ta = document.getElementById("w-snippet");
-      /* Preview resolution (Bill, 2026-12-10): PLACE_INFO is the
-         picker's own place table, baked in by the generator — for
-         every widget code, its country, its country's national
-         widget code, and whether the place is a subdivision. The
-         previews show the resolved place's country widget plus
-         the subdivision widget itself when the place is one. */
+      var placeSel = document.getElementById("w-place"),
+          placeLabel = document.getElementById("w-place-label"),
+          terrWrap = document.getElementById("w-terr-wrap"),
+          terrSel = document.getElementById("w-territory"),
+          ta = document.getElementById("w-snippet");
+      /* PLACE_INFO and WIDGET_PLACES are the generator's own place
+         tables, baked in: every widget code with its country, its
+         country's national widget code, and whether the place is a
+         subdivision — so the selector, the previews, and the
+         snippet can never disagree about which places exist. */
       var PLACE_INFO = {"us": {"country": "us", "national": "us", "countryName": "United States", "name": "United States", "sub": false}, "ak": {"country": "us", "national": "us", "countryName": "United States", "name": "Alaska", "sub": true}, "al": {"country": "us", "national": "us", "countryName": "United States", "name": "Alabama", "sub": true}, "ar": {"country": "us", "national": "us", "countryName": "United States", "name": "Arkansas", "sub": true}, "az": {"country": "us", "national": "us", "countryName": "United States", "name": "Arizona", "sub": true}, "ca": {"country": "us", "national": "us", "countryName": "United States", "name": "California", "sub": true}, "co": {"country": "us", "national": "us", "countryName": "United States", "name": "Colorado", "sub": true}, "ct": {"country": "us", "national": "us", "countryName": "United States", "name": "Connecticut", "sub": true}, "de": {"country": "us", "national": "us", "countryName": "United States", "name": "Delaware", "sub": true}, "fl": {"country": "us", "national": "us", "countryName": "United States", "name": "Florida", "sub": true}, "ga": {"country": "us", "national": "us", "countryName": "United States", "name": "Georgia", "sub": true}, "hi": {"country": "us", "national": "us", "countryName": "United States", "name": "Hawaii", "sub": true}, "ia": {"country": "us", "national": "us", "countryName": "United States", "name": "Iowa", "sub": true}, "id": {"country": "us", "national": "us", "countryName": "United States", "name": "Idaho", "sub": true}, "il": {"country": "us", "national": "us", "countryName": "United States", "name": "Illinois", "sub": true}, "in": {"country": "us", "national": "us", "countryName": "United States", "name": "Indiana", "sub": true}, "ks": {"country": "us", "national": "us", "countryName": "United States", "name": "Kansas", "sub": true}, "ky": {"country": "us", "national": "us", "countryName": "United States", "name": "Kentucky", "sub": true}, "la": {"country": "us", "national": "us", "countryName": "United States", "name": "Louisiana", "sub": true}, "ma": {"country": "us", "national": "us", "countryName": "United States", "name": "Massachusetts", "sub": true}, "md": {"country": "us", "national": "us", "countryName": "United States", "name": "Maryland", "sub": true}, "me": {"country": "us", "national": "us", "countryName": "United States", "name": "Maine", "sub": true}, "mi": {"country": "us", "national": "us", "countryName": "United States", "name": "Michigan", "sub": true}, "mn": {"country": "us", "national": "us", "countryName": "United States", "name": "Minnesota", "sub": true}, "mo": {"country": "us", "national": "us", "countryName": "United States", "name": "Missouri", "sub": true}, "ms": {"country": "us", "national": "us", "countryName": "United States", "name": "Mississippi", "sub": true}, "mt": {"country": "us", "national": "us", "countryName": "United States", "name": "Montana", "sub": true}, "nc": {"country": "us", "national": "us", "countryName": "United States", "name": "North Carolina", "sub": true}, "nd": {"country": "us", "national": "us", "countryName": "United States", "name": "North Dakota", "sub": true}, "ne": {"country": "us", "national": "us", "countryName": "United States", "name": "Nebraska", "sub": true}, "nh": {"country": "us", "national": "us", "countryName": "United States", "name": "New Hampshire", "sub": true}, "nj": {"country": "us", "national": "us", "countryName": "United States", "name": "New Jersey", "sub": true}, "nm": {"country": "us", "national": "us", "countryName": "United States", "name": "New Mexico", "sub": true}, "nv": {"country": "us", "national": "us", "countryName": "United States", "name": "Nevada", "sub": true}, "ny": {"country": "us", "national": "us", "countryName": "United States", "name": "New York", "sub": true}, "oh": {"country": "us", "national": "us", "countryName": "United States", "name": "Ohio", "sub": true}, "ok": {"country": "us", "national": "us", "countryName": "United States", "name": "Oklahoma", "sub": true}, "or": {"country": "us", "national": "us", "countryName": "United States", "name": "Oregon", "sub": true}, "pa": {"country": "us", "national": "us", "countryName": "United States", "name": "Pennsylvania", "sub": true}, "pr": {"country": "us", "national": "us", "countryName": "United States", "name": "Puerto Rico", "sub": true}, "ri": {"country": "us", "national": "us", "countryName": "United States", "name": "Rhode Island", "sub": true}, "sc": {"country": "us", "national": "us", "countryName": "United States", "name": "South Carolina", "sub": true}, "sd": {"country": "us", "national": "us", "countryName": "United States", "name": "South Dakota", "sub": true}, "tn": {"country": "us", "national": "us", "countryName": "United States", "name": "Tennessee", "sub": true}, "tx": {"country": "us", "national": "us", "countryName": "United States", "name": "Texas", "sub": true}, "ut": {"country": "us", "national": "us", "countryName": "United States", "name": "Utah", "sub": true}, "va": {"country": "us", "national": "us", "countryName": "United States", "name": "Virginia", "sub": true}, "vt": {"country": "us", "national": "us", "countryName": "United States", "name": "Vermont", "sub": true}, "wa": {"country": "us", "national": "us", "countryName": "United States", "name": "Washington", "sub": true}, "wi": {"country": "us", "national": "us", "countryName": "United States", "name": "Wisconsin", "sub": true}, "wv": {"country": "us", "national": "us", "countryName": "United States", "name": "West Virginia", "sub": true}, "wy": {"country": "us", "national": "us", "countryName": "United States", "name": "Wyoming", "sub": true}, "canada": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Canada", "sub": false}, "canada-british-columbia": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "British Columbia", "sub": true}, "canada-manitoba": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Manitoba", "sub": true}, "canada-new-brunswick": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "New Brunswick", "sub": true}, "canada-newfoundland-and-labrador": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Newfoundland and Labrador", "sub": true}, "canada-northwest-territories": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Northwest Territories", "sub": true}, "canada-nova-scotia": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Nova Scotia", "sub": true}, "canada-ontario": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Ontario", "sub": true}, "canada-prince-edward-island": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Prince Edward Island", "sub": true}, "canada-quebec": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Quebec", "sub": true}, "canada-saskatchewan": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Saskatchewan", "sub": true}, "canada-yukon": {"country": "ca", "national": "canada", "countryName": "Canada", "name": "Yukon", "sub": true}, "australia": {"country": "au", "national": "australia", "countryName": "Australia", "name": "Australia", "sub": false}, "australia-australian-capital-territory": {"country": "au", "national": "australia", "countryName": "Australia", "name": "Australian Capital Territory", "sub": true}, "australia-new-south-wales": {"country": "au", "national": "australia", "countryName": "Australia", "name": "New South Wales", "sub": true}, "australia-northern-territory": {"country": "au", "national": "australia", "countryName": "Australia", "name": "Northern Territory", "sub": true}, "australia-queensland": {"country": "au", "national": "australia", "countryName": "Australia", "name": "Queensland", "sub": true}, "australia-south-australia": {"country": "au", "national": "australia", "countryName": "Australia", "name": "South Australia", "sub": true}, "australia-tasmania": {"country": "au", "national": "australia", "countryName": "Australia", "name": "Tasmania", "sub": true}, "australia-victoria": {"country": "au", "national": "australia", "countryName": "Australia", "name": "Victoria", "sub": true}, "australia-western-australia": {"country": "au", "national": "australia", "countryName": "Australia", "name": "Western Australia", "sub": true}, "united-kingdom": {"country": "gb", "national": "united-kingdom", "countryName": "United Kingdom", "name": "United Kingdom", "sub": false}, "united-kingdom-northern-ireland": {"country": "gb", "national": "united-kingdom", "countryName": "United Kingdom", "name": "Northern Ireland", "sub": true}, "united-kingdom-scotland": {"country": "gb", "national": "united-kingdom", "countryName": "United Kingdom", "name": "Scotland", "sub": true}, "new-zealand": {"country": "nz", "national": "new-zealand", "countryName": "New Zealand", "name": "New Zealand", "sub": false}, "new-zealand-tararua": {"country": "nz", "national": "new-zealand", "countryName": "New Zealand", "name": "Tararua", "sub": true}};
+      var WIDGET_PLACES = [{"country": "us", "countryName": "United States", "national": "us", "places": [{"code": "us", "name": "United States"}, {"code": "ak", "name": "Alaska"}, {"code": "al", "name": "Alabama"}, {"code": "ar", "name": "Arkansas"}, {"code": "az", "name": "Arizona"}, {"code": "ca", "name": "California"}, {"code": "co", "name": "Colorado"}, {"code": "ct", "name": "Connecticut"}, {"code": "de", "name": "Delaware"}, {"code": "fl", "name": "Florida"}, {"code": "ga", "name": "Georgia"}, {"code": "hi", "name": "Hawaii"}, {"code": "ia", "name": "Iowa"}, {"code": "id", "name": "Idaho"}, {"code": "il", "name": "Illinois"}, {"code": "in", "name": "Indiana"}, {"code": "ks", "name": "Kansas"}, {"code": "ky", "name": "Kentucky"}, {"code": "la", "name": "Louisiana"}, {"code": "ma", "name": "Massachusetts"}, {"code": "md", "name": "Maryland"}, {"code": "me", "name": "Maine"}, {"code": "mi", "name": "Michigan"}, {"code": "mn", "name": "Minnesota"}, {"code": "mo", "name": "Missouri"}, {"code": "ms", "name": "Mississippi"}, {"code": "mt", "name": "Montana"}, {"code": "nc", "name": "North Carolina"}, {"code": "nd", "name": "North Dakota"}, {"code": "ne", "name": "Nebraska"}, {"code": "nh", "name": "New Hampshire"}, {"code": "nj", "name": "New Jersey"}, {"code": "nm", "name": "New Mexico"}, {"code": "nv", "name": "Nevada"}, {"code": "ny", "name": "New York"}, {"code": "oh", "name": "Ohio"}, {"code": "ok", "name": "Oklahoma"}, {"code": "or", "name": "Oregon"}, {"code": "pa", "name": "Pennsylvania"}, {"code": "pr", "name": "Puerto Rico"}, {"code": "ri", "name": "Rhode Island"}, {"code": "sc", "name": "South Carolina"}, {"code": "sd", "name": "South Dakota"}, {"code": "tn", "name": "Tennessee"}, {"code": "tx", "name": "Texas"}, {"code": "ut", "name": "Utah"}, {"code": "va", "name": "Virginia"}, {"code": "vt", "name": "Vermont"}, {"code": "wa", "name": "Washington"}, {"code": "wi", "name": "Wisconsin"}, {"code": "wv", "name": "West Virginia"}, {"code": "wy", "name": "Wyoming"}]}, {"country": "ca", "countryName": "Canada", "national": "canada", "places": [{"code": "canada", "name": "Canada"}, {"code": "canada-british-columbia", "name": "British Columbia"}, {"code": "canada-manitoba", "name": "Manitoba"}, {"code": "canada-new-brunswick", "name": "New Brunswick"}, {"code": "canada-newfoundland-and-labrador", "name": "Newfoundland and Labrador"}, {"code": "canada-northwest-territories", "name": "Northwest Territories"}, {"code": "canada-nova-scotia", "name": "Nova Scotia"}, {"code": "canada-ontario", "name": "Ontario"}, {"code": "canada-prince-edward-island", "name": "Prince Edward Island"}, {"code": "canada-quebec", "name": "Quebec"}, {"code": "canada-saskatchewan", "name": "Saskatchewan"}, {"code": "canada-yukon", "name": "Yukon"}]}, {"country": "au", "countryName": "Australia", "national": "australia", "places": [{"code": "australia", "name": "Australia"}, {"code": "australia-australian-capital-territory", "name": "Australian Capital Territory"}, {"code": "australia-new-south-wales", "name": "New South Wales"}, {"code": "australia-northern-territory", "name": "Northern Territory"}, {"code": "australia-queensland", "name": "Queensland"}, {"code": "australia-south-australia", "name": "South Australia"}, {"code": "australia-tasmania", "name": "Tasmania"}, {"code": "australia-victoria", "name": "Victoria"}, {"code": "australia-western-australia", "name": "Western Australia"}]}, {"country": "gb", "countryName": "United Kingdom", "national": "united-kingdom", "places": [{"code": "united-kingdom", "name": "United Kingdom"}, {"code": "united-kingdom-northern-ireland", "name": "Northern Ireland"}, {"code": "united-kingdom-scotland", "name": "Scotland"}]}, {"country": "nz", "countryName": "New Zealand", "national": "new-zealand", "places": [{"code": "new-zealand", "name": "New Zealand"}, {"code": "new-zealand-tararua", "name": "Tararua"}]}];
+      var GROUPS = {};
+      WIDGET_PLACES.forEach(function (g) { GROUPS[g.country] = g; });
+      var INTL = WIDGET_PLACES.filter(function (g) { return g.country !== "us"; });
+      /* Picker state: the scope plus each scope's remembered
+         place, so flipping the Scope switch and coming back
+         restores what was chosen there — the register keeps its
+         U.S. place across scope switches the same way. */
+      var view = { scope: "us", usCode: "us", intlCountry: "ca", intlCode: "canada" };
+      var touched = false, urlPlace = "";
+      try {
+        var qp = new URLSearchParams(window.location.search || "").get("place");
+        if (qp && PLACE_INFO[qp]) urlPlace = qp;
+      } catch (e) { urlPlace = ""; }
+
+      /* ---- previews (unchanged model): the resolved place's
+         country widget, plus the subdivision's own widget when
+         the place is one. The baked first paint is the U.S.
+         national widget alone, so a preview can never show the
+         wrong place before the shared state resolves. ---- */
       var pvCountryFrame = document.getElementById("w-pv-country-frame"),
           pvCountryLabel = document.getElementById("w-pv-country-label"),
           pvSub = document.getElementById("w-pv-sub"),
@@ -87,11 +127,74 @@
           pvSubFrame.removeAttribute("src");
         }
       }
-      function update() {
-        var code = sel.value, name = sel.options[sel.selectedIndex].text;
-        ta.value = '<iframe src="https://flagregister.com/widget/' + code + '.html" width="360" height="200" style="border:0;max-width:100%" title="Flag status — ' + name + '" loading="lazy"></iframe>';
+
+      /* ---- the selector, filled and cascaded exactly as the
+         register fills its own ---- */
+      function currentCode() {
+        return view.scope === "intl" ? view.intlCode : view.usCode;
       }
-      var touched = false;
+      function fillTerritory() {
+        var g = GROUPS[view.intlCountry];
+        terrSel.innerHTML = "";
+        var nat = document.createElement("option");
+        nat.value = g.national;
+        nat.textContent = g.countryName + " — national";
+        terrSel.appendChild(nat);
+        g.places.slice(1).forEach(function (p) {
+          var o = document.createElement("option");
+          o.value = p.code;
+          o.textContent = p.name;
+          terrSel.appendChild(o);
+        });
+        if (!PLACE_INFO[view.intlCode] || PLACE_INFO[view.intlCode].country !== view.intlCountry) {
+          view.intlCode = g.national;
+        }
+        terrSel.value = view.intlCode;
+      }
+      function fillPlace() {
+        Array.prototype.forEach.call(document.querySelectorAll("[data-wscope]"), function (b) {
+          b.setAttribute("aria-pressed", b.getAttribute("data-wscope") === view.scope ? "true" : "false");
+        });
+        placeSel.innerHTML = "";
+        if (view.scope === "intl") {
+          placeLabel.textContent = "Country";
+          INTL.forEach(function (g) {
+            var o = document.createElement("option");
+            o.value = g.country;
+            o.textContent = g.countryName;
+            placeSel.appendChild(o);
+          });
+          placeSel.value = view.intlCountry;
+          terrWrap.hidden = false;
+          fillTerritory();
+        } else {
+          placeLabel.textContent = "State / Territory";
+          GROUPS["us"].places.forEach(function (p) {
+            var o = document.createElement("option");
+            o.value = p.code;
+            o.textContent = p.name;
+            placeSel.appendChild(o);
+          });
+          placeSel.value = view.usCode;
+          terrWrap.hidden = true;
+        }
+      }
+      function apply() {
+        var code = currentCode(), info = PLACE_INFO[code] || PLACE_INFO["us"];
+        ta.value = '<iframe src="https://flagregister.com/widget/' + code + '.html" width="360" height="200" style="border:0;max-width:100%" title="Flag status — ' + info.name + '" loading="lazy"></iframe>';
+        showPreviews(code);
+      }
+      function setFromCode(code) {
+        var info = PLACE_INFO[code];
+        if (!info) return false;
+        if (info.country === "us") { view.scope = "us"; view.usCode = code; }
+        else { view.scope = "intl"; view.intlCountry = info.country; view.intlCode = code; }
+        fillPlace();
+        apply();
+        return true;
+      }
+
+      /* ---- shared state: writes ---- */
       var SLUG_TO_CODE = { canada: "ca", australia: "au",
         "united-kingdom": "gb", "new-zealand": "nz" };
       function locationOf(code) {
@@ -103,68 +206,128 @@
         }
         return { country: "us", usState: code.toUpperCase() };
       }
+      function writeShared(code) {
+        if (!window.FRPrefs) return;
+        var info = PLACE_INFO[code];
+        if (!info) return;
+        var loc = locationOf(code);
+        loc.source = "manual";
+        window.FRPrefs.setLocation(loc, { keepWidget: true });
+        /* setLocation syncs the shared location, but it cannot
+           know the widget's exact territory: write the register's
+           filter vocabulary explicitly, so the register opens on
+           this exact place, territory included. The visitor's
+           category and national-events choices are not this
+           page's to change — they carry over untouched. */
+        var p = window.FRPrefs.get() || {};
+        var f = p.filters || {};
+        if (info.country === "us") {
+          f.scope = "us";
+          f.place = info.sub ? code.toUpperCase() : "";
+          f.country = "";
+          f.territory = "";
+        } else {
+          f.scope = "intl";
+          f.place = "";
+          f.country = info.countryName;
+          f.territory = info.sub ? info.name : "";
+        }
+        if (f.category === undefined) f.category = "";
+        if (f.nat === undefined) f.nat = true;
+        window.FRPrefs.set({ widget: code, filters: f });
+      }
+      function manual() {
+        touched = true;
+        apply();
+        writeShared(currentCode());
+      }
+      Array.prototype.forEach.call(document.querySelectorAll("[data-wscope]"), function (b) {
+        b.addEventListener("click", function () {
+          var s = b.getAttribute("data-wscope");
+          if (view.scope === s) return;
+          view.scope = s;
+          fillPlace();
+          manual();
+        });
+      });
+      placeSel.addEventListener("change", function () {
+        if (view.scope === "intl") {
+          view.intlCountry = placeSel.value;
+          view.intlCode = GROUPS[view.intlCountry].national;
+          fillPlace();
+        } else {
+          view.usCode = placeSel.value;
+        }
+        manual();
+      });
+      terrSel.addEventListener("change", function () {
+        view.intlCode = terrSel.value;
+        manual();
+      });
+
+      /* ---- shared state: the opening selection, resolved as
+         the register resolves its opening view ---- */
       function codeOf(loc) {
         if (!loc || !loc.country) return "";
         if (loc.country === "us") return loc.usState ? loc.usState.toLowerCase() : "us";
         return { ca: "canada", au: "australia", gb: "united-kingdom",
                   nz: "new-zealand" }[loc.country] || "";
       }
-      function choose(code) {
-        for (var i = 0; i < sel.options.length; i++) {
-          if (sel.options[i].value === code) { sel.value = code; update(); return true; }
+      function codeForTerritory(countryCode, terrName) {
+        var g = GROUPS[countryCode];
+        if (!g) return "";
+        for (var i = 1; i < g.places.length; i++) {
+          if (g.places[i].name === terrName) return g.places[i].code;
         }
-        return false;
+        return "";
       }
-      sel.addEventListener("change", function () {
-        touched = true;
-        update();
-        showPreviews(sel.value);
-        if (window.FRPrefs) {
-          /* A widget pick is a manual location change like any
-             other (amended Change 4): it writes the shared cookie
-             location, and records the exact widget place too. */
-          var loc = locationOf(sel.value);
-          loc.source = "manual";
-          window.FRPrefs.setLocation(loc, { keepWidget: true });
-          window.FRPrefs.set({ widget: sel.value });
-        }
-      });
-      /* The visitor's context place, resolved exactly as the
-         picker preselects: the saved widget place (kept in sync
-         with the shared location by setLocation) wins, then the
-         cookie location, then the timezone-inferred country's
-         national widget. A saved widget place that belongs to a
-         different country than the cookie's is stale — the
-         cookie's country governs. */
-      function contextCode() {
+      function sharedCode() {
         var p = (window.FRPrefs && window.FRPrefs.get()) || {};
-        var pick = p.widget || codeOf(p) || "";
-        if (pick && p.country && PLACE_INFO[pick] &&
-            PLACE_INFO[pick].country !== p.country) {
-          pick = codeOf(p);
+        var f = p.filters || {};
+        if (p.country && window.FRGeo && window.FRGeo.widgetNational[p.country]) {
+          if (p.country === "us") {
+            if (p.usState && PLACE_INFO[p.usState.toLowerCase()]) return p.usState.toLowerCase();
+            if (p.widget && PLACE_INFO[p.widget] && PLACE_INFO[p.widget].country === "us") return p.widget;
+            return "us";
+          }
+          if (f.scope === "intl" && f.territory && window.FRGeo.nameToCode[f.country] === p.country) {
+            var t = codeForTerritory(p.country, f.territory);
+            if (t) return t;
+          }
+          if (p.widget && PLACE_INFO[p.widget] && PLACE_INFO[p.widget].country === p.country) return p.widget;
+          return window.FRGeo.widgetNational[p.country];
         }
-        if (!pick && window.FRGeo) {
-          pick = codeOf({ country: window.FRGeo.countryFromTimezone(), usState: null });
+        if (p.widget && PLACE_INFO[p.widget]) return p.widget;
+        if (f.scope === "intl" && f.country && window.FRGeo) {
+          var cc = window.FRGeo.nameToCode[f.country];
+          if (cc) {
+            if (f.territory) { var t2 = codeForTerritory(cc, f.territory); if (t2) return t2; }
+            return window.FRGeo.widgetNational[cc] || "";
+          }
         }
-        return pick;
+        if (f.place) {
+          var lc = String(f.place).toLowerCase();
+          if (PLACE_INFO[lc]) return lc;
+        }
+        if (window.FRGeo) return window.FRGeo.widgetNational[window.FRGeo.countryFromTimezone()] || "us";
+        return "us";
       }
-      /* Preselect for convenience only: picker AND previews both
-         follow the resolved context. The generated widgets
-         themselves are fixed to their places. prefs.js loads
-         after this script, so the preference read waits for
-         DOMContentLoaded; the bootstrap's fr-location event
-         re-resolves when a first visit's locate lands (the cookie
-         is already written by then, so contextCode sees it). */
+      /* Baked default first (U.S. scope, national place), matching
+         the baked previews; the shared-state read waits for
+         DOMContentLoaded because prefs.js loads after this script.
+         A URL choice governs and is never overwritten by the
+         bootstrap; a manual pick stops the following entirely. */
+      fillPlace();
+      apply();
       document.addEventListener("DOMContentLoaded", function () {
-        var pick = contextCode();
-        if (pick && choose(pick)) showPreviews(pick);
+        if (urlPlace) { setFromCode(urlPlace); return; }
+        if (!setFromCode(sharedCode())) setFromCode("us");
       });
       window.addEventListener("fr-location", function (e) {
-        if (touched) return;
-        var code = contextCode() || codeOf(e.detail);
-        if (code && choose(code)) showPreviews(code);
+        if (touched || urlPlace) return;
+        var code = sharedCode() || codeOf(e.detail);
+        if (code && !setFromCode(code)) setFromCode("us");
       });
-      update();
       document.getElementById("w-copy").addEventListener("click", function () {
         ta.select();
         var done = function () { document.getElementById("w-copied").textContent = "Copied."; };
@@ -181,6 +344,6 @@
     <p>Flag Register — every lowering, on the record. Register current as of December 10, 2026. <a href="index.html">The Register</a> · <a href="about.html">About</a></p>
   </div>
 </footer>
-<script src="assets/prefs.js?v=b61e8b514c"></script>
+<script src="assets/prefs.js?v=79bb05ebfc"></script>
 </body>
 </html>
