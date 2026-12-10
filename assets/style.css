@@ -6,13 +6,14 @@
   --red: #BF4A4F;
   /* Text red (accessibility pass, 2026-12-10): brand red #BF4A4F
      measures 4.40:1 on Warm Cream — just under WCAG AA for normal
-     text — and 4.09:1 on the calendar's half-row tint. #B24348 is
-     the minimal darkening that clears 4.5:1 on cream (5.00), the
-     tint (4.65), and the card (5.44); it is used only where red is
-     small text on a light ground or a filled ground under cream
-     text. Brand red itself is unchanged for borders, rules, and
-     large text. */
-  --red-text: #B24348;
+     text — and 4.09:1 on the calendar's half-row tint. #AE4045
+     clears 4.5:1 on cream (5.23), the cream-dark tint (4.71), and
+     the card (5.69); it is used only where red is small text on a
+     light ground or a filled ground under cream text. (First set
+     to #B24348, which axe measured at 4.49:1 on the tint through
+     the certainty pill — one step darker, same evening.) Brand
+     red itself is unchanged for borders, rules, and large text. */
+  --red-text: #AE4045;
   --ink: #232038;
   --muted: #5C5872;
   --line: #D8CFAF;
@@ -230,6 +231,28 @@ section.block > h2 .count { color: var(--red); }
 }
 .site-footer .feeds a { margin-right: 16px; }
 .site-footer p { max-width: 78ch; }
+/* Social links — one quiet list, rendered from the generator's
+   SOCIAL_LINKS partial into every footer (and the About page's
+   follow-along line). Navy on cream clears AA; the hover fill and
+   the red focus outline keep state visible without relying on the
+   icon alone. */
+.social-links {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  margin: 0 0 12px;
+}
+.social-links ul {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  list-style: none; margin: 0; padding: 0;
+}
+.social-link {
+  display: inline-flex; align-items: center; gap: 7px;
+  min-height: 40px; padding: 6px 11px;
+  border: 1.5px solid var(--navy); border-radius: 3px;
+  color: var(--navy); font-weight: 600; text-decoration: none;
+}
+.social-link svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+.social-link:hover { background: var(--navy); color: var(--cream); }
+.social-link:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 
 @media (max-width: 640px) {
   .site-header .wrap { flex-wrap: wrap; }
@@ -273,7 +296,7 @@ a.mini-btn.link-btn { text-decoration: none; display: inline-block; }
   font-size: 12px; letter-spacing: .04em; text-transform: uppercase;
   padding: 1px 8px; border-radius: 20px; border: 1px solid var(--muted); color: var(--muted);
 }
-.pill.certainty { border-color: var(--red); color: var(--red); }
+.pill.certainty { border-color: var(--red); color: var(--red-text); }
 .pill.level { border-color: var(--navy); color: var(--navy); }
 .card-actions { margin-top: 9px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .cal-menu { font-size: 13.5px; }
