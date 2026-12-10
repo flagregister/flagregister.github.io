@@ -10,7 +10,10 @@
   --card: #FFFDF4;
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
 body {
   margin: 0;
   background: var(--cream);
@@ -58,6 +61,10 @@ main .wrap { padding-top: 8px; padding-bottom: 40px; }
 .stat .num { font-family: Georgia, serif; font-size: 30px; color: var(--navy); display: block; }
 .stat .lbl { font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .stat.red { border-top-color: var(--red); }
+a.stat { text-decoration: none; color: inherit; }
+a.stat:hover { background: var(--cream); border-color: var(--navy); }
+a.stat:hover .num { color: var(--red); }
+a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 .generated-note { color: var(--muted); font-size: 13.5px; margin: 6px 0 0; }
 
 /* Controls */
@@ -80,7 +87,7 @@ main .wrap { padding-top: 8px; padding-bottom: 40px; }
 }
 
 /* Sections */
-section.block { margin-top: 34px; }
+section.block { margin-top: 34px; scroll-margin-top: 16px; }
 section.block > h2 {
   font-size: 24px; margin: 0 0 4px; padding-bottom: 6px;
   border-bottom: 3px solid var(--navy);
