@@ -55,6 +55,10 @@ a:hover { color: var(--red-text); }
 .site-header nav { margin-left: auto; flex: none; }
 .site-header nav a { color: var(--cream); margin-left: 18px; font-size: 15px; text-decoration: none; border-bottom: 2px solid transparent; }
 .site-header nav a:hover { border-bottom-color: var(--red); color: var(--cream); }
+/* The section being viewed (baked aria-current="page"): a heavier
+   red underline plus bold weight — visible against the navy by
+   shape and weight, not by color alone. */
+.site-header nav a[aria-current="page"] { border-bottom: 3px solid var(--red); font-weight: 700; }
 
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 main .wrap { padding-top: 8px; padding-bottom: 40px; }
@@ -310,6 +314,7 @@ dl.record dd { margin: 0; font-size: 15px; }
 
 /* Widget landing */
 .widget-previews { display: flex; flex-wrap: wrap; gap: 22px; }
+.widget-previews > [hidden] { display: none; }
 .widget-previews h3 { margin: 0 0 6px; font-size: 16px; }
 #w-snippet { font: 13px ui-monospace, Menlo, monospace; padding: 8px; border: 1px solid var(--muted); background: var(--card); }
 #w-place { font: inherit; font-size: 14.5px; padding: 6px 9px; border: 1px solid var(--muted); background: var(--card); }
