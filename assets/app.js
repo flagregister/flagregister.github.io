@@ -632,11 +632,18 @@
      default on the calendar, flag-code, and widget surfaces —
      userTouched is what distinguishes a manual change from the
      initial restore render, so a restored or bootstrap-applied
-     view is never re-marked "manual". */
+     view is never re-marked "manual". A view the URL dictated
+     (shared link or deep link) is not the visitor's own context:
+     merely viewing it never rewrites the cookie — persisting
+     resumes with the visitor's first manual change. (The
+     hadFilterParams / deepId flags are assigned in the init
+     block below, before the first render, so reading them here
+     is safe.) */
   var userTouched = false;
   var lastSavedPrefs = "";
   function savePrefs() {
     if (!window.FRPrefs) return;
+    if ((hadFilterParams || deepId) && !userTouched) return;
     var filters = { scope: state.scope, place: sel.usPlace || "",
       country: state.country, territory: state.territory,
       category: state.category, nat: state.includeNational };
@@ -969,18 +976,49 @@
     if (target && target.scope === "intl") { state.scope = "intl"; state.country = target.country; }
     else if (target) { state.scope = "us"; }
   }
-  /* Cookie restore (Change 4): only when the URL said nothing —
-     no filter parameters and no deep link. URL beats cookie beats
-     first-visit inference. */
+  /* Cookie restore (Change 4; precedence fixed by Bill,
+     2026-12-10): only when the URL said nothing — no filter
+     parameters and no deep link. The SHARED LOCATION governs the
+     geographic view: it is the one location every surface
+     writes (the calendar and flag-code country switchers, the
+     widget picker, this page's own manual picks, and the
+     first-visit bootstrap), so it — not the saved filters —
+     decides where the register opens. Restoring geography from
+     the saved filters was the bug Bill hit: pick Australia on
+     the calendar, and the register still opened on its own
+     stale saved scope/place. The saved filters contribute only
+     the non-geographic fields (category, the national-inclusion
+     toggle) plus a territory, and the territory only when it
+     belongs to the governing country. Geographic filter values
+     that disagree with the shared location are stale — ignored
+     here, and overwritten by savePrefs on the first render so
+     they stop disagreeing. Only a cookie carrying no shared
+     location at all (written before the location fields
+     existed) falls back to the saved filters' geography, so it
+     still restores its last view. */
   if (!hadFilterParams && !deepId && window.FRPrefs) {
-    var saved = (window.FRPrefs.get() || {}).filters;
-    if (saved) {
+    var prefs = window.FRPrefs.get() || {};
+    var saved = prefs.filters || {};
+    if (saved.category) state.category = saved.category;
+    if (saved.nat === false) state.includeNational = false;
+    var locName = (prefs.country && window.FRGeo)
+      ? window.FRGeo.countryNames[prefs.country] : null;
+    if (locName && prefs.country === "us") {
+      state.scope = "us";
+      sel.usPlace = prefs.usState || "";
+      state.country = "";
+      state.territory = "";
+    } else if (locName) {
+      state.scope = "intl";
+      state.country = locName;
+      sel.usPlace = "";
+      state.territory = (saved.scope === "intl" && saved.country === locName)
+        ? (saved.territory || "") : "";
+    } else {
       if (saved.scope === "intl") state.scope = "intl";
       if (saved.place) sel.usPlace = saved.place;
       if (saved.country) state.country = saved.country;
       if (saved.territory) state.territory = saved.territory;
-      if (saved.category) state.category = saved.category;
-      if (saved.nat === false) state.includeNational = false;
     }
   }
   if (state.category || state.q) {
