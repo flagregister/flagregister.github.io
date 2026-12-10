@@ -433,7 +433,11 @@
        Illinois) vanish from the list. The State dropdown (Simple tab)
        lists U.S. jurisdictions; the Country dropdown (Advanced tab)
        lists every country in the record, the United States included;
-       the Authority dropdown follows the Advanced tab's scope. */
+       the Authority dropdown follows the Advanced tab's scope and
+       cascades on its country: with a country selected it lists only
+       that country's authorities, and a selected authority that is
+       not among the choices resets to "All authorities". (The cascade
+       is one-directional — the country list never narrows.) */
     var F = DATA.filters || {};
     var placeSel = document.getElementById("f-place");
     placeSel.innerHTML = '<option value="">All states</option>' +
@@ -442,9 +446,16 @@
     countrySel.innerHTML = '<option value="">All countries</option>' +
       (F.intl ? F.intl.places : []).map(function (p) { return '<option' + (adv.country === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
     var idx = F[adv.scope] || { authorities: [] };
+    var authList = idx.authorities;
+    if (adv.scope === "intl" && adv.country && idx.authoritiesByPlace) {
+      authList = idx.authoritiesByPlace[adv.country] || [];
+    }
+    if (adv.authority && authList.indexOf(adv.authority) === -1) {
+      adv.authority = "";
+    }
     var authSel = document.getElementById("f-authority");
     authSel.innerHTML = '<option value="">All authorities</option>' +
-      idx.authorities.map(function (a) { return '<option' + (adv.authority === a ? " selected" : "") + ' value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
+      authList.map(function (a) { return '<option' + (adv.authority === a ? " selected" : "") + ' value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
   }
 
   /* Subscribe area: links point at the generated feed slice matching
@@ -611,7 +622,13 @@
     });
   });
   document.getElementById("f-place").addEventListener("change", function (e) { simple.place = e.target.value; render(); });
-  document.getElementById("f-country").addEventListener("change", function (e) { adv.country = e.target.value; render(); });
+  document.getElementById("f-country").addEventListener("change", function (e) {
+    /* The Authority dropdown cascades on the country, so its options
+       are rebuilt (and a now-invalid authority selection reset)
+       before the render. */
+    adv.country = e.target.value;
+    fillFilters(); render();
+  });
   document.getElementById("f-nat").addEventListener("change", function (e) { simple.includeNational = e.target.checked; render(); });
   document.getElementById("f-authority").addEventListener("change", function (e) { adv.authority = e.target.value; render(); });
   document.getElementById("f-category").addEventListener("change", function (e) { simple.category = e.target.value; render(); });
