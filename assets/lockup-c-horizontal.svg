@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
+  <rect width="800" height="240" fill="#FAF3DE"/>
+    <g transform="translate(8,20) scale(0.8333)"><rect x="26" y="38" width="188" height="164" fill="none" stroke="#19155D" stroke-width="15"/>
+    <line x1="56" y1="38" x2="56" y2="202" stroke="#19155D" stroke-width="12"/>
+    <line x1="68" y1="84" x2="202" y2="84" stroke="#19155D" stroke-width="12"/>
+    <line x1="68" y1="126" x2="124" y2="126" stroke="#19155D" stroke-width="12"/>
+    <line x1="68" y1="168" x2="124" y2="168" stroke="#19155D" stroke-width="12"/>
+    <line x1="156" y1="168" x2="202" y2="168" stroke="#19155D" stroke-width="12"/>
+    <line x1="140" y1="66" x2="140" y2="192" stroke="#19155D" stroke-width="12"/>
+    <circle cx="140" cy="59" r="8" fill="#19155D"/>
+    <polygon points="140,106 206,121 206,166 140,154" fill="#BF4A4F"/></g>
+<text x="228" y="118" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="47" letter-spacing="6" fill="#19155D">FLAG REGISTER</text>
+<line x1="232" y1="140" x2="742" y2="140" stroke="#BF4A4F" stroke-width="3"/>
+<text x="230" y="172" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="18" letter-spacing="4.2" fill="#19155D">EVERY LOWERING, ON THE RECORD.</text>
+</svg>

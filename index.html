@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flag Register — Every lowering, on the record</title>
+<meta name="description" content="Flag Register is the record of U.S. and international half-staff / half-mast flag events: presidential proclamations, governors' orders, and official flag notices, verified from official sources first.">
+<link rel="icon" type="image/svg+xml" href="assets/mark-c.svg">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Flag Register — All events" href="feeds/all.xml">
+<link rel="alternate" type="application/rss+xml" title="Flag Register — Nationwide" href="feeds/nationwide.xml">
+<link rel="alternate" type="application/rss+xml" title="Flag Register — Illinois" href="feeds/illinois.xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <img class="mark" src="assets/mark-c-reversed.svg" alt="Flag Register mark — a register page with a flag at half-staff">
+    <div>
+      <p class="wordmark">Flag Register</p>
+      <p class="tagline">Every lowering, on the record.</p>
+    </div>
+    <nav>
+      <a href="index.html">The Register</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="stats" id="stats">
+      <div class="stat red"><span class="num" id="stat-current">–</span><span class="lbl">At half-staff now</span></div>
+      <div class="stat"><span class="num" id="stat-upcoming">–</span><span class="lbl">Upcoming · 30 days</span></div>
+      <div class="stat"><span class="num" id="stat-recent">–</span><span class="lbl">Recent · 30 days</span></div>
+      <div class="stat"><span class="num" id="stat-authorities">–</span><span class="lbl">Authorities on record</span></div>
+    </div>
+    <p class="generated-note">Register current as of December 09, 2026. Duplicate announcements of one lowering are consolidated under the highest-level authority; every entry links to its official source.</p>
+
+    <div class="controls">
+      <div class="control">
+        <label>Scope</label>
+        <div class="scope-switch" role="group" aria-label="Scope">
+          <button type="button" data-scope="us" aria-pressed="true">United States</button>
+          <button type="button" data-scope="intl" aria-pressed="false">International</button>
+          <button type="button" data-scope="all" aria-pressed="false">All</button>
+        </div>
+      </div>
+      <div class="control">
+        <label id="f-place-label" for="f-place">State / jurisdiction</label>
+        <select id="f-place"></select>
+      </div>
+      <div class="control">
+        <label for="f-authority">Authority</label>
+        <select id="f-authority"></select>
+      </div>
+      <div class="control">
+        <label for="f-category">Category</label>
+        <select id="f-category">
+          <option value="">All categories</option>
+          <option value="public_official">Public official</option>
+          <option value="remembrance_day">Remembrance day</option>
+          <option value="law_enforcement">Law enforcement</option>
+          <option value="firefighters">Firefighters</option>
+          <option value="service_member">Service member</option>
+          <option value="cultural_figure">Cultural figure</option>
+          <option value="mass_casualty_event">Mass-casualty event</option>
+          <option value="state_employee">State employee</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="f-q">Search</label>
+        <input id="f-q" type="search" placeholder="Name or authority">
+      </div>
+    </div>
+
+    <section class="block" aria-labelledby="h-current">
+      <h2 id="h-current">Current <span class="count" id="list-current-count"></span></h2>
+      <p class="section-note">Flags at half-staff today, or inside an announced window that includes today.</p>
+      <div id="list-current"></div>
+    </section>
+
+    <section class="block" aria-labelledby="h-upcoming">
+      <h2 id="h-upcoming">Upcoming <span class="count" id="list-upcoming-count"></span></h2>
+      <p class="section-note">Announced lowerings beginning in the next 30 days.</p>
+      <div id="list-upcoming"></div>
+    </section>
+
+    <section class="block" aria-labelledby="h-recent">
+      <h2 id="h-recent">Recent <span class="count" id="list-recent-count"></span></h2>
+      <p class="section-note">Lowerings that ended in the past 30 days, most recent first.</p>
+      <div id="list-recent"></div>
+    </section>
+
+    <section class="block" aria-labelledby="h-pastyear">
+      <h2 id="h-pastyear">Past Year</h2>
+      <p class="section-note">Every authority on the record since 2025-12-09. Tallies credit each authority's own announcements, including its echoes of higher-level orders; opening a row lists the consolidated events credited to that authority. International entries are grouped by country, then by level — national, state / provincial, local — classified by the issuing authority.</p>
+      <div id="pastyear-us"></div>
+      <div id="pastyear-intl"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="feeds">
+      <strong>Feeds:</strong>
+      <a href="feeds/all.xml">RSS — all events</a>
+      <a href="feeds/nationwide.xml">RSS — nationwide</a>
+      <a href="feeds/illinois.xml">RSS — Illinois</a>
+      <a href="feeds/all.ics">iCal — all events</a>
+    </p>
+    <p>Flag Register records half-staff (half-mast) flag orders from official sources first — presidential proclamations, governors' orders, and official flag-honor notices — with news reports second. Totals describe verified records and are a floor, not a census. An end date marked <em>assumed</em> or <em>unconfirmed</em> is the register's best record, not a verified date. <a href="about.html">About the Register</a>.</p>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+/* Flag Register — Register Navy #19155D / Warm Cream #FAF3DE / Register Red #BF4A4F */
+:root {
+  --navy: #19155D;
+  --cream: #FAF3DE;
+  --cream-dark: #F1E7CB;
+  --red: #BF4A4F;
+  --ink: #232038;
+  --muted: #5C5872;
+  --line: #D8CFAF;
+  --card: #FFFDF4;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+h1, h2, h3, .wordmark {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  color: var(--navy);
+  line-height: 1.2;
+}
+a { color: var(--navy); text-decoration-color: var(--red); text-underline-offset: 2px; }
+a:hover { color: var(--red); }
+
+/* Header */
+.site-header {
+  background: var(--navy);
+  color: var(--cream);
+  border-bottom: 6px solid var(--red);
+}
+.site-header .wrap {
+  display: flex; align-items: center; gap: 18px;
+  max-width: 1080px; margin: 0 auto; padding: 22px 20px;
+}
+.site-header img.mark { width: 64px; height: 64px; flex: none; }
+.site-header .wordmark { color: var(--cream); font-size: 34px; margin: 0; letter-spacing: .5px; }
+.site-header .tagline { margin: 2px 0 0; font-style: italic; color: var(--cream-dark); font-size: 16px; }
+.site-header nav { margin-left: auto; flex: none; }
+.site-header nav a { color: var(--cream); margin-left: 18px; font-size: 15px; text-decoration: none; border-bottom: 2px solid transparent; }
+.site-header nav a:hover { border-bottom-color: var(--red); color: var(--cream); }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+main .wrap { padding-top: 8px; padding-bottom: 40px; }
+
+/* Stats */
+.stats {
+  display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 6px;
+}
+.stat {
+  background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--navy);
+  padding: 10px 18px 8px; min-width: 128px; flex: 1;
+}
+.stat .num { font-family: Georgia, serif; font-size: 30px; color: var(--navy); display: block; }
+.stat .lbl { font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.stat.red { border-top-color: var(--red); }
+.generated-note { color: var(--muted); font-size: 13.5px; margin: 6px 0 0; }
+
+/* Controls */
+.controls {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: end;
+  margin: 20px 0 4px; padding: 14px; background: var(--cream-dark);
+  border: 1px solid var(--line);
+}
+.scope-switch { display: flex; border: 2px solid var(--navy); }
+.scope-switch button {
+  appearance: none; border: 0; background: transparent; color: var(--navy);
+  font: inherit; font-size: 14.5px; padding: 7px 14px; cursor: pointer;
+}
+.scope-switch button[aria-pressed="true"] { background: var(--navy); color: var(--cream); }
+.control { display: flex; flex-direction: column; gap: 4px; }
+.control label { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.control select, .control input {
+  font: inherit; font-size: 14.5px; padding: 7px 9px; border: 1px solid var(--muted);
+  background: var(--card); color: var(--ink); max-width: 240px;
+}
+
+/* Sections */
+section.block { margin-top: 34px; }
+section.block > h2 {
+  font-size: 24px; margin: 0 0 4px; padding-bottom: 6px;
+  border-bottom: 3px solid var(--navy);
+}
+section.block > h2 .count { color: var(--red); }
+.section-note { color: var(--muted); font-size: 14px; margin: 4px 0 14px; }
+.empty { color: var(--muted); font-style: italic; padding: 10px 0; }
+
+/* Event cards */
+.event {
+  background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--navy);
+  padding: 13px 16px; margin: 0 0 10px;
+}
+.event.current { border-left-color: var(--red); }
+.event h3 { margin: 0 0 3px; font-size: 18.5px; }
+.event .meta { font-size: 14.5px; color: var(--ink); }
+.event .meta .who { font-weight: 600; }
+.event .dates { font-size: 14.5px; margin-top: 2px; }
+.event .dates .marker { color: var(--red); font-weight: 600; }
+.event .scope-text { font-size: 13.5px; color: var(--muted); margin-top: 3px; }
+.event .chips { margin-top: 7px; display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; letter-spacing: .04em; text-transform: uppercase;
+  border: 1px solid var(--navy); color: var(--navy); padding: 1px 8px; border-radius: 20px;
+}
+.chip.level { border-color: var(--red); color: var(--red); }
+.event details { margin-top: 8px; font-size: 14px; }
+.event summary { cursor: pointer; color: var(--navy); font-size: 13.5px; }
+.event .notes { color: var(--ink); white-space: pre-wrap; margin-top: 6px; }
+.event .announce { margin-top: 6px; font-size: 13.5px; color: var(--muted); }
+.event .source { font-size: 13.5px; margin-top: 6px; }
+
+/* Past year rollups */
+.rollup { border: 1px solid var(--line); background: var(--card); margin: 0 0 8px; }
+.rollup > summary {
+  cursor: pointer; padding: 11px 16px; list-style: none;
+  display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline;
+}
+.rollup > summary::-webkit-details-marker { display: none; }
+.rollup .r-name { font-family: Georgia, serif; font-size: 17px; color: var(--navy); font-weight: bold; }
+.rollup .r-sub { color: var(--muted); font-size: 13.5px; }
+.rollup .r-nums { margin-left: auto; font-size: 13.5px; color: var(--ink); white-space: nowrap; }
+.rollup .drill { border-top: 1px solid var(--line); padding: 10px 16px 4px; }
+.country-head {
+  display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline;
+  margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--red);
+}
+.country-head h3 { margin: 0; font-size: 20px; }
+.country-head .r-nums { margin-left: auto; font-size: 13.5px; color: var(--muted); }
+.level-head { font-size: 13px; text-transform: uppercase; letter-spacing: .09em; color: var(--red); margin: 14px 0 6px; font-weight: 700; }
+
+/* About */
+.about-body p { max-width: 72ch; }
+.about-body h2 { margin-top: 30px; }
+.brand-fig { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; margin: 14px 0; }
+.brand-fig img { width: 130px; height: 130px; }
+.brand-fig img.lockup { width: auto; height: 74px; }
+
+/* Footer */
+.site-footer {
+  border-top: 3px solid var(--navy); margin-top: 46px; padding: 22px 0 34px;
+  color: var(--muted); font-size: 14px;
+}
+.site-footer .feeds a { margin-right: 16px; }
+.site-footer p { max-width: 78ch; }
+
+@media (max-width: 640px) {
+  .site-header .wrap { flex-wrap: wrap; }
+  .site-header nav { margin-left: 0; }
+  .site-header .wordmark { font-size: 27px; }
+  .stat { min-width: 44%; }
+}
