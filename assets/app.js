@@ -119,53 +119,31 @@
       : '<p class="empty">No events in this view.</p>';
   }
 
-  /* An event in the filtered view contributes its own authority plus
-     the authorities of its announcements that pass the active filters
-     (announcementPasses applies place/authority per announcement;
-     category/search already passed for the event itself). With no
-     filters active every announcement passes, which reproduces the
-     register's site-wide authority total exactly. */
-  function addEventAuthorities(set, ev) {
-    set[ev.authority] = 1;
-    (ev.announcements || []).forEach(function (a) {
-      if (announcementPasses(ev, a)) set[a.authority] = 1;
-    });
-  }
-
   /* The four stat boxes describe the current filtered view, recomputed
-     on every filter change from the same filtered event set the
-     sections and the Past Year rollups render: section counts are the
-     filtered section lengths, and Authorities on record counts every
-     authority represented in that view — the filtered sections plus
-     the (filter-aware) Past Year rollups and their drill-down events. */
+     on every filter change from the same filtered sets the sections and
+     the Past Year rollups render: the three section counts are the
+     filtered section lengths, and the Past Year box is the total of the
+     Records column across the Past Year rows for this view — computed
+     from the same shared `py` rows renderPastYear renders, so the box
+     and the section can never disagree. */
   function renderStats(py) {
     var counts = { current: 0, upcoming: 0, recent: 0 };
-    var authorities = {};
     ["current", "upcoming", "recent"].forEach(function (s) {
       DATA.sections[s].forEach(function (e) {
-        if (matches(e)) { counts[s]++; addEventAuthorities(authorities, e); }
+        if (matches(e)) counts[s]++;
       });
     });
+    var pastYear = 0;
     if (py.us) {
-      py.us.forEach(function (r) {
-        authorities[r.authority] = 1;
-        r.events.forEach(function (e) { addEventAuthorities(authorities, e); });
-      });
+      py.us.forEach(function (r) { pastYear += r.records || 0; });
     }
     if (py.intl) {
-      py.intl.forEach(function (c) {
-        c.levels.forEach(function (l) {
-          l.authorities.forEach(function (a) {
-            authorities[a.authority] = 1;
-            a.events.forEach(function (e) { addEventAuthorities(authorities, e); });
-          });
-        });
-      });
+      py.intl.forEach(function (c) { pastYear += c.count || 0; });
     }
     document.getElementById("stat-current").textContent = counts.current;
     document.getElementById("stat-upcoming").textContent = counts.upcoming;
     document.getElementById("stat-recent").textContent = counts.recent;
-    document.getElementById("stat-authorities").textContent = Object.keys(authorities).length;
+    document.getElementById("stat-past-year").textContent = pastYear;
   }
 
   function drillEvents(events) {
