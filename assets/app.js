@@ -444,22 +444,22 @@
   function catLabel(k) { return DATA.meta.categories[k] || k; }
   function comboFeed(key, label) {
     var c = (DATA.feeds.combos || {})[key];
-    return c ? { rss: c.rss, ics: c.ics, label: label } : null;
+    return c ? { rss: c.rss, ics: c.ics, calname: c.calname, label: label } : null;
   }
   function stateFeed(code, includeNational) {
     var s = DATA.feeds.states && DATA.feeds.states[code];
     if (!s) return null;
     return includeNational
-      ? { rss: s.rss, ics: s.ics, label: placeName(code) + (code === "US" ? "" : " (incl. national)") }
-      : { rss: s.rssOnly, ics: s.icsOnly, label: placeName(code) + " (state orders only)" };
+      ? { rss: s.rss, ics: s.ics, calname: s.calname, label: placeName(code) + (code === "US" ? "" : " (incl. national)") }
+      : { rss: s.rssOnly, ics: s.icsOnly, calname: s.calnameOnly, label: placeName(code) + " (state orders only)" };
   }
   function categoryFeed(key) {
     var c = DATA.feeds.categories && DATA.feeds.categories[key];
-    return c ? { rss: c.rss, ics: c.ics, label: catLabel(key) } : null;
+    return c ? { rss: c.rss, ics: c.ics, calname: c.calname, label: catLabel(key) } : null;
   }
   function countryFeed(name) {
     var c = DATA.feeds.countries && DATA.feeds.countries[name];
-    return c ? { rss: c.rss, ics: c.ics, label: name } : null;
+    return c ? { rss: c.rss, ics: c.ics, calname: c.calname, label: name } : null;
   }
   function currentFeed() {
     var F = DATA.feeds;
@@ -467,7 +467,7 @@
     if (state.scope === "intl") {
       if (state.country === "United States" && state.territory) {
         var usf = stateFeed(state.territory, true);
-        if (usf) return { rss: usf.rss, ics: usf.ics, label: "United States · " + placeName(state.territory) };
+        if (usf) return { rss: usf.rss, ics: usf.ics, calname: usf.calname, label: "United States · " + placeName(state.territory) };
       }
       if (state.country && state.territory) {
         var tf = comboFeed("T|" + state.country + "|" + state.territory + "|",
@@ -482,7 +482,7 @@
         var cf = categoryFeed(state.category);
         if (cf) return cf;
       }
-      return F.international ? { rss: F.international.rss, ics: F.international.ics, label: "International (incl. United States)" } : null;
+      return F.international ? { rss: F.international.rss, ics: F.international.ics, calname: F.international.calname, label: "International (incl. United States)" } : null;
     }
     var vtag = state.includeNational ? "on" : "only";
     if (state.place && state.category) {
@@ -499,7 +499,7 @@
       var gf = categoryFeed(state.category);
       if (gf) return gf;
     }
-    return F.us ? { rss: F.us.rss, ics: F.us.ics, label: "United States" } : null;
+    return F.us ? { rss: F.us.rss, ics: F.us.ics, calname: F.us.calname, label: "United States" } : null;
   }
 
   function renderSubscribe() {
@@ -509,7 +509,20 @@
     document.getElementById("sub-rss-url").textContent = "https://" + SITE_HOST + "/" + f.rss;
     document.getElementById("sub-ics-url").textContent = "https://" + SITE_HOST + "/" + f.ics;
     document.getElementById("sub-rss-link").setAttribute("href", f.rss);
-    document.getElementById("sub-cal").setAttribute("href", "webcal://" + SITE_HOST + "/" + f.ics);
+    var webcal = "webcal://" + SITE_HOST + "/" + f.ics;
+    document.getElementById("sub-cal").setAttribute("href", webcal);
+    /* Outlook has no desktop-app subscribe scheme — Outlook for Mac
+       errors "unknown host in url" on webcal:// links — so the
+       Outlook buttons use Microsoft's addfromweb route on Outlook on
+       the web, with the webcal form of the current feed and the
+       feed's own X-WR-CALNAME as the calendar name; the subscription
+       then syncs to the Outlook app. */
+    var calName = f.calname || ("Flag Register — " + f.label);
+    var outlookQuery = "?url=" + encodeURIComponent(webcal) + "&name=" + encodeURIComponent(calName);
+    document.getElementById("sub-outlook-personal").setAttribute(
+      "href", "https://outlook.live.com/calendar/0/addfromweb/" + outlookQuery);
+    document.getElementById("sub-outlook-work").setAttribute(
+      "href", "https://outlook.office.com/calendar/0/addfromweb/" + outlookQuery);
   }
 
   /* Filter controls. Dropdown contents come from the generator's

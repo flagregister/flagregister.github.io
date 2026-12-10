@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — VT Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22@flagregister.com
-DTSTAMP:20261210T164553Z
+DTSTAMP:20261210T201301Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Thom Lauzon — Governor of Vermont
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/thom-lauzon-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T164553Z
+DTSTAMP:20261210T201301Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
