@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Australia · New South Wales Half-Staff Events
 BEGIN:VEVENT
 UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145411Z
 DTSTART:20261111T103000
 DTEND:20261111T110200
 SUMMARY:Remembrance Day — Commonwealth Flag Officer
@@ -15,11 +15,11 @@ URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/austr
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145411Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Bondi Beach Attack – Commemoration — Commonwealth Flag Officer
-DESCRIPTION:victims of the antisemitic terrorist attack at Bondi Beach\, one year on. Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Half-staff window: 2026-12-14 to 2026-12-14. Category: Mass-casualty event. Notes: Notice signed Commonwealth Flag Officer\, 8 December 2026\, Department of the Prime Minister and Cabinet. States 14 December 2026 marks one year since the antisemitic terrorist attack at Bondi Beach\; flag to fly at half-mast all day Monday 14 December 2026\, Australia-wide and at Australian overseas posts. Australians also invited to observe a minute of silence at 6:42pm AEDT. Distinct from the January 22\, 2026 National Day of Mourning for the same attack already in the collection. Collected in the international collection\; shown only under International or All scope. Event: https://flagregister.com/?event=intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14 Official source: https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
+DESCRIPTION:Bondi Beach Attack – Commemoration. Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network) — Australia. Half-staff window: 2026-12-14 to 2026-12-14. Category: Mass-casualty event. Notes: Notice signed Commonwealth Flag Officer\, 8 December 2026\, Department of the Prime Minister and Cabinet. States 14 December 2026 marks one year since the antisemitic terrorist attack at Bondi Beach\; flag to fly at half-mast all day Monday 14 December 2026\, Australia-wide and at Australian overseas posts. Australians also invited to observe a minute of silence at 6:42pm AEDT. Distinct from the January 22\, 2026 National Day of Mourning for the same attack already in the collection. Collected in the international collection\; shown only under International or All scope. Event: https://flagregister.com/?event=intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14 Official source: https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
 URL:https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
 END:VEVENT
 END:VCALENDAR

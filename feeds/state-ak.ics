@@ -6,20 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — AK Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
-DESCRIPTION:85th anniversary of the December 7\, 1941 attack. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Ken Lancaster — Governor of Alaska
-DESCRIPTION:former Alaska State Representative. Governor of Alaska — AK\, United States. Half-staff window: 2026-12-08 to 2026-12-08. Category: Public official. Notes: Governor Jonathan Kreiss-Tomkins ordered United States and Alaska flags flown at half-staff on Tuesday\, December 8\, 2026\, in honor of former Alaska State Representative Ken Lancaster\, who passed away September 2\, 2026\, at age 83. Lancaster served in the Alaska House of Representatives 2001-2003 and was previously mayor of Soldotna. Event: https://flagregister.com/?event=watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08 Official source: https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
+DESCRIPTION:Governor Kreiss-Tomkins Orders Flags of to Half-Staff In Honor of Former Representative Ken Lancaster. Governor of Alaska — AK\, United States. Half-staff window: 2026-12-08 to 2026-12-08. Category: Public official. Notes: Governor Jonathan Kreiss-Tomkins ordered United States and Alaska flags flown at half-staff on Tuesday\, December 8\, 2026\, in honor of former Alaska State Representative Ken Lancaster\, who passed away September 2\, 2026\, at age 83. Lancaster served in the Alaska House of Representatives 2001-2003 and was previously mayor of Soldotna. Event: https://flagregister.com/?event=watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08 Official source: https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
 URL:https://gov.alaska.gov/governor-kreiss-tomkins-orders-flags-of-to-half-staff-in-honor-of-former-representative-ken-lancaster/
 END:VEVENT
 END:VCALENDAR

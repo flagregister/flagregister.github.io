@@ -6,29 +6,29 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CO Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Nick Graham — Governor of Colorado
-DESCRIPTION:Lakewood Police Agent. Governor of Colorado — CO\, United States. Half-staff window: 2026-11-12 to 2026-11-12. Category: Law enforcement. Notes: Killed in the line of duty\; half-staff on day of his memorial (Coloradoan lists Nov 12\; official release says memorial day\, until sunset). Event: https://flagregister.com/?event=watch-lakewood-police-agent-nick-graham-governor-2026-11-12 Official source: http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
+DESCRIPTION:Governor Polis Orders Flags to Half-Staff In Honor of Lakewood Police Agent Nick Graham. Governor of Colorado — CO\, United States. Half-staff window: 2026-11-12 to 2026-11-12. Category: Law enforcement. Notes: Killed in the line of duty\; half-staff on day of his memorial (Coloradoan lists Nov 12\; official release says memorial day\, until sunset). Event: https://flagregister.com/?event=watch-lakewood-police-agent-nick-graham-governor-2026-11-12 Official source: http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
 URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Melissa Hart — Governor of Colorado
-DESCRIPTION:Former Colorado Supreme Court Justice. Governor of Colorado — CO\, United States. Half-staff window: 2026-11-20 to 2026-11-20. Category: Public official. Notes: Died Oct 1\; day of her memorial at Denver Art Museum. Event: https://flagregister.com/?event=watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20 Official source: http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
+DESCRIPTION:Governor Polis Orders Flags to Half-Staff in Honor of Former Supreme Court Justice Melissa Hart. Governor of Colorado — CO\, United States. Half-staff window: 2026-11-20 to 2026-11-20. Category: Public official. Notes: Died Oct 1\; day of her memorial at Denver Art Museum. Event: https://flagregister.com/?event=watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20 Official source: http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
 URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-former-supreme-court-justice-melissa-hart
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
-DESCRIPTION:85th anniversary of the December 7\, 1941 attack. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 END:VEVENT
 END:VCALENDAR

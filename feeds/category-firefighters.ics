@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Firefighters Half-Staff Events
 BEGIN:VEVENT
 UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261117
 SUMMARY:Joseph Wyatt Gates — Governor of Idaho
-DESCRIPTION:Raft River Firefighter\; died in the line of duty in Cassia County. Governor of Idaho — ID\, United States. Half-staff window: 2026-11-05 to 2026-11-16. Category: Firefighters. Notes: Lowered immediately November 5\, 2026\, until the day following his memorial service\; per the Governor's update\, flags returned to full staff at sunrise Tuesday\, November 17\, 2026. Event: https://flagregister.com/?event=watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05 Official source: https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
+DESCRIPTION:UPDATE: Flags will return to full staff at sunrise on Tuesday\, November 17\, the day following Joseph Gates' memorial service. Governor of Idaho — ID\, United States. Half-staff window: 2026-11-05 to 2026-11-16. Category: Firefighters. Notes: Lowered immediately November 5\, 2026\, until the day following his memorial service\; per the Governor's update\, flags returned to full staff at sunrise Tuesday\, November 17\, 2026. Event: https://flagregister.com/?event=watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05 Official source: https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
 URL:https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-ilias-valatsos-and-giorgos-zympidis-firefighters-of-the-10th-fire-station-athens-killed-on-14-november-2026-in-the-zefyr@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ilias Valatsos and Giorgos Zympidis — Hellenic Fire Service
@@ -24,7 +24,7 @@ URL:https://www.appistos.gr/en/zefyri-pyrkagia-pyrosvestes-ekab-14-noemvriou-202
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-francesco-capaldi-jr-south-kingstown-fire-captain-iaff-local-3365-died-after-a-medical-event-on-duty-governor-2026-11-30@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Francesco Capaldi Jr. — Governor of Rhode Island

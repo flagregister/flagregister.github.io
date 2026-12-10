@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Remembrance day Half-Staff Events
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Remembrance Day — Canadian Heritage
@@ -15,7 +15,7 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART:20261111T103000
 DTEND:20261111T110200
 SUMMARY:Remembrance Day — Commonwealth Flag Officer
@@ -24,7 +24,7 @@ URL:https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/austr
 END:VEVENT
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Naval Air Station Pensacola Remembrance Day — Governor of Florida
@@ -33,7 +33,7 @@ URL:https://flgov.com/eog/node/7060
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Canadian Heritage
@@ -42,11 +42,11 @@ URL:https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
-DESCRIPTION:85th anniversary of the December 7\, 1941 attack. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+DESCRIPTION:NATIONAL PEARL HARBOR REMEMBRANCE DAY\, 2026. President of the United States — United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Remembrance day. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026\, sunrise to sunset. Annual observance (Public Law 103-308\; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5\, 2026. Event: https://flagregister.com/?event=us-2026-pearl-harbor Official source: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 END:VEVENT
 END:VCALENDAR

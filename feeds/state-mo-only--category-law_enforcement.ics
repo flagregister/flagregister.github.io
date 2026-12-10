@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MO · Law enforcement Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145411Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Joshua Phillip Kerr — Governor of Missouri
-DESCRIPTION:Raytown Police Corporal\; killed November 24\, 2026\, during a SWAT operation. Governor of Missouri — MO\, United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Law enforcement. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026 — the day of Cpl. Kerr's funeral. Note the narrower\, facility-specific scope (not a blanket statewide order). Event: https://flagregister.com/?event=mo-2026-joshua-kerr Official source: https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
+DESCRIPTION:Governor Kehoe Orders Flags to Fly at Half-Staff in Honor of Raytown Police Corporal Joshua Phillip Kerr. Governor of Missouri — MO\, United States. Half-staff window: 2026-12-07 to 2026-12-07. Category: Law enforcement. Notes: IN EFFECT TODAY\, Monday\, December 7\, 2026 — the day of Cpl. Kerr's funeral. Note the narrower\, facility-specific scope (not a blanket statewide order). Event: https://flagregister.com/?event=mo-2026-joshua-kerr Official source: https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
 URL:https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145411Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri

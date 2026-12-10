@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Cultural figure Half-Staff Events
 BEGIN:VEVENT
 UID:ca-2026-dolores-huerta@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Dolores Huerta — Governor of California
-DESCRIPTION:civil rights leader (order for her laying to rest). Governor of California — CA\, United States. Half-staff window: 2026-11-16 to 2026-11-16. Category: Cultural figure. Notes: An earlier California order on Huerta's passing (October 28\, 2026) also exists\; this record is the November 16 laying-to-rest order verified in the backfill research. Event: https://flagregister.com/?event=ca-2026-dolores-huerta Official source: https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/
+DESCRIPTION:Governor Newsom\, Acting Governor Limón lower flags as Dolores Huerta is laid to rest. Governor of California — CA\, United States. Half-staff window: 2026-11-16 to 2026-11-16. Category: Cultural figure. Notes: An earlier California order on Huerta's passing (October 28\, 2026) also exists\; this record is the November 16 laying-to-rest order verified in the backfill research. Event: https://flagregister.com/?event=ca-2026-dolores-huerta Official source: https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/
 URL:https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-mar-a-delfina-guzm-n-correa-chilean-actress-doyenne-of-chilean-theatre-film-and-television-died-aged-98-2026-11-24@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261126
 SUMMARY:María Delfina Guzmán Correa — President of the Republic of Chile
@@ -24,7 +24,7 @@ URL:https://clicknews.cl/se-fue-la-grande-la-matriarca-la-decana-la-despedida-de
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico

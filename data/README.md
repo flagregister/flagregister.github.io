@@ -26,7 +26,7 @@ Every event object carries these fields, in this order:
 | --- | --- |
 | `id` | The record's stable identifier. It never changes across refreshes, so it is safe to key on. |
 | `title` | The event's succinct name — the honoree or observance, e.g. "Sarah Beckstrom". |
-| `subtitle` | The descriptive remainder of the event's name, e.g. "Specialist; West Virginia Army National Guard". (When the Register's records carry the issuing proclamation's own title, that title appears here instead.) |
+| `subtitle` | The issuing proclamation's own title, where the Register carries one (captured from the official source page or backfilled from it), e.g. "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026". Otherwise the descriptive remainder of the event's name, e.g. "Specialist; West Virginia Army National Guard". |
 | `authority` | The issuing authority credited with the event — the institution's name, e.g. "Governor of Illinois". For a consolidated event this is the highest-level authority that announced it. |
 | `jurisdiction` | *(U.S. only)* The jurisdiction the event is filed under: a state or territory code (e.g. `IL`, `PR`), or `US` for nationwide (presidential) events. A local issuer's event is filed under its state. |
 | `country` | *(International only)* The country the event belongs to. |

@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CO · Law enforcement Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.github.io
-DTSTAMP:20261210T142910Z
+DTSTAMP:20261210T145410Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Nick Graham — Governor of Colorado
-DESCRIPTION:Lakewood Police Agent. Governor of Colorado — CO\, United States. Half-staff window: 2026-11-12 to 2026-11-12. Category: Law enforcement. Notes: Killed in the line of duty\; half-staff on day of his memorial (Coloradoan lists Nov 12\; official release says memorial day\, until sunset). Event: https://flagregister.com/?event=watch-lakewood-police-agent-nick-graham-governor-2026-11-12 Official source: http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
+DESCRIPTION:Governor Polis Orders Flags to Half-Staff In Honor of Lakewood Police Agent Nick Graham. Governor of Colorado — CO\, United States. Half-staff window: 2026-11-12 to 2026-11-12. Category: Law enforcement. Notes: Killed in the line of duty\; half-staff on day of his memorial (Coloradoan lists Nov 12\; official release says memorial day\, until sunset). Event: https://flagregister.com/?event=watch-lakewood-police-agent-nick-graham-governor-2026-11-12 Official source: http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
 URL:http://governorsoffice.colorado.gov/governor/news/governor-polis-orders-flags-half-staff-honor-lakewood-police-agent-nick-graham
 END:VEVENT
 END:VCALENDAR
