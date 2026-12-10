@@ -6,7 +6,7 @@
 <title>About — Flag Register</title>
 <meta name="description" content="What Flag Register is, how the record is built, and the mark behind it.">
 <link rel="icon" type="image/svg+xml" href="assets/mark-c.svg">
-<link rel="stylesheet" href="assets/style.css?v=63fc91db84">
+<link rel="stylesheet" href="assets/style.css?v=305cf7c4bf">
 </head>
 <body>
 <header class="site-header">
@@ -62,6 +62,12 @@
     <h2>Feeds</h2>
     <p>Subscribe to the register: <a href="feeds/us.xml">RSS — United States</a> · <a href="feeds/international.xml">RSS — International (incl. U.S.)</a> · <a href="feeds/nationwide.xml">RSS — nationwide (presidential)</a> · <a href="feeds/international.ics">Calendar — International (incl. U.S.)</a>. On the register page, the Subscribe area above the listings always points at a feed matching the filters in the tab you have active — by state, territory, category, or country.</p>
 
+    <h2 id="cookies">Cookies &amp; privacy</h2>
+    <p>Flag Register uses <strong>one cookie</strong>, named <code>fr_prefs</code>, and it is a preference cookie only. It remembers your place and filters so the site opens the way you left it: the register's last-used filters (scope, place, territory, category, and the include-national setting), the country you last chose on the Flag Calendar and Flag Code pages, the widget picker's place, and your resolved home state or country if you set one with “Use my location” or by picking a place. It stores only those place and filter values — never your location coordinates, and nothing else.</p>
+    <p>The cookie is set by this site alone, lasts <strong>180 days</strong>, and is never sent to any third party. There are no analytics cookies, no advertising cookies, and no tracking of any kind — nothing to consent to, which is why the notice on first visit is a disclosure, not a consent wall.</p>
+    <p>To remove it, clear cookies for this site in your browser settings — or use this button, which deletes the cookie and reloads the page:</p>
+    <p><button type="button" class="mini-btn" id="fr-clear-prefs">Clear my saved place &amp; filters</button></p>
+
     <h2>Open data</h2>
     <p>The register's records are public data. The full datasets are published with this site, on the same refresh cycle, in a clean documented schema: <a href="data/us-events.json">U.S. events (JSON)</a> · <a href="data/international-events.json">International events (JSON)</a> · <a href="data/README.md">schema and field guide</a>. The data is dedicated to the public domain under CC0 — take it and use it for any purpose.</p>
 
@@ -74,5 +80,6 @@
     <p>Flag Register — every lowering, on the record. Register current as of December 10, 2026.</p>
   </div>
 </footer>
+<script src="assets/prefs.js?v=6607aafd00"></script>
 </body>
 </html>

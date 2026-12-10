@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Flag Register — Australia · Australian Capital Territory · Public official Half-Staff Events
+X-WR-CALNAME:Flag Register — Australia · Australian Capital Territory · Public official Half-mast Events
 BEGIN:VEVENT
 UID:intl-the-honourable-dr-sharman-stone-am-former-federal-member-for-murray-1996-2016-and-former-minister-for-workforce-particip@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Sharman Stone — Commonwealth Flag Officer
-DESCRIPTION:To All Flag Marshals: For action in Victoria and the Australian Capital Territory only. Half-staff: 2026-12-10 to 2026-12-10. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/sharman-stone-2026 Official proclamation: http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED
+DESCRIPTION:To All Flag Marshals: For action in Victoria and the Australian Capital Territory only. Half-mast: 2026-12-10 to 2026-12-10. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/sharman-stone-2026 Official proclamation: http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED
 URL:https://flagregister.com/event/sharman-stone-2026
 END:VEVENT
 END:VCALENDAR

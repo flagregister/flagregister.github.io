@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — WV Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-statewide@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261114
 SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/john-d-jay-rockefeller-iv-2026-2026-11-06
 END:VEVENT
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-funeral@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART:20261123T110000
 DTEND:20261123T235959
 SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/john-d-jay-rockefeller-iv-2026-2026-11-23
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261128
 SUMMARY:Sarah Beckstrom and Andrew Wolfe — Governor of West Virginia
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/sarah-beckstrom-and-andrew-wolfe-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

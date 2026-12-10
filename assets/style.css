@@ -307,6 +307,38 @@ dl.record dd { margin: 0; font-size: 15px; }
 
 .sources li { margin: 4px 0; }
 
+/* ---- Changes 1–4 (2026-12-10): country switcher, occurrence pill,
+   cookie notice ---- */
+.country-switch {
+  display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 6px;
+}
+.country-switch .cs-btn {
+  appearance: none; font: inherit; font-size: 14.5px; font-weight: 600;
+  padding: 7px 14px; cursor: pointer; text-decoration: none;
+  background: var(--card); color: var(--navy);
+  border: 2px solid var(--navy); border-radius: 3px;
+}
+.country-switch .cs-btn:hover { background: var(--cream-dark); color: var(--navy); }
+.country-switch .cs-btn[aria-pressed="true"] { background: var(--navy); color: var(--cream); }
+.country-section { margin-top: 26px; }
+.country-section > h2 {
+  font-size: 24px; margin: 0 0 8px; padding-bottom: 6px;
+  border-bottom: 3px solid var(--navy);
+}
+.country-section h3 { margin-top: 22px; }
+.pill.observance { border-color: var(--navy); color: var(--cream); background: var(--navy); }
+.cookie-notice {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center;
+  justify-content: center; padding: 10px 16px;
+  background: var(--navy); color: var(--cream);
+  border-top: 4px solid var(--red);
+  font-size: 14px; box-shadow: 0 -2px 10px rgba(25, 21, 93, .25);
+}
+.cookie-notice p { margin: 0; max-width: 82ch; }
+.cookie-notice a { color: var(--cream); text-decoration-color: var(--red); }
+.cookie-notice .mini-btn { background: var(--cream); border-color: var(--cream); }
+
 @media (max-width: 640px) {
   dl.record { grid-template-columns: 1fr; }
   .filter-row .btns { margin-left: 0; }

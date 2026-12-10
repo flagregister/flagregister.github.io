@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — International Half-Staff Events
 BEGIN:VEVENT
 UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261117
 SUMMARY:Joseph Wyatt Gates — Governor of Idaho
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/joseph-wyatt-gates-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Thomas Denton — Governor of California
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/thomas-denton-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-statewide@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261114
 SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
@@ -33,25 +33,25 @@ URL:https://flagregister.com/event/john-d-jay-rockefeller-iv-2026-2026-11-06
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Remembrance Day — Canadian Heritage
-DESCRIPTION:Half-staff: 2026-11-11 to 2026-11-11. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+DESCRIPTION:Half-mast: 2026-11-11 to 2026-11-11. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
 URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART:20261111T103000
 DTEND:20261111T110200
 SUMMARY:Remembrance Day — Commonwealth Flag Officer
-DESCRIPTION:commemoration of Australians who died or suffered in wars\, conflicts and peace operations. Half-staff: 2026-11-11 to 2026-11-11. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11-b8c18a Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-11
+DESCRIPTION:commemoration of Australians who died or suffered in wars\, conflicts and peace operations. Half-mast: 2026-11-11 to 2026-11-11. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11-b8c18a Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-11
 URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11-b8c18a
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Nick Graham — Governor of Colorado
@@ -60,7 +60,7 @@ URL:https://flagregister.com/event/nick-graham-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-dennis-c-mccoy-former-state-delegate-district-44-1975-1986-funeral-service-day-governor-2026-11-12@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Dennis C. McCoy — Governor of Maryland
@@ -69,7 +69,7 @@ URL:https://flagregister.com/event/dennis-c-mccoy-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-senator-raymond-sarcletti-governor-2026-11-13@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Raymond Sarcletti — Governor of Wyoming
@@ -78,7 +78,7 @@ URL:https://flagregister.com/event/raymond-sarcletti-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-assembly-majority-leader-ron-canestrari-governor-2026-11-14@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ron Canestrari — Governor of New York
@@ -87,7 +87,7 @@ URL:https://flagregister.com/event/ron-canestrari-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-u-s-congressman-dr-george-william-whitehurst-governor-2026-11-14@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:George William Whitehurst — Governor of Virginia
@@ -96,7 +96,7 @@ URL:https://flagregister.com/event/george-william-whitehurst-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-hubert-aiwanger-funeral-ceremonies-trauerfeierlichkeiten-in-munich-for-the-late-bavarian-deputy-minister-president-2026-@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Hubert Aiwanger — Bavarian State Government
@@ -105,7 +105,7 @@ URL:https://flagregister.com/event/hubert-aiwanger-2026-2026-11-14
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-ilias-valatsos-and-giorgos-zympidis-firefighters-of-the-10th-fire-station-athens-killed-on-14-november-2026-in-the-zefyr@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ilias Valatsos and Giorgos Zympidis — Hellenic Fire Service
@@ -114,7 +114,7 @@ URL:https://flagregister.com/event/ilias-valatsos-and-giorgos-zympidis-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Devin James — Governor of North Carolina
@@ -123,7 +123,7 @@ URL:https://flagregister.com/event/devin-james-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-dolores-huerta@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Dolores Huerta — Governor of California
@@ -132,7 +132,7 @@ URL:https://flagregister.com/event/dolores-huerta-2026-2026-11-16
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:John Reilly — Governor of Michigan
@@ -141,7 +141,7 @@ URL:https://flagregister.com/event/john-reilly-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Melissa Hart — Governor of Colorado
@@ -150,7 +150,7 @@ URL:https://flagregister.com/event/melissa-hart-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-state-representative-michael-robert-mike-bayham-governor-2026-11-20@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Michael Robert "Mike" Bayham — Governor of Louisiana
@@ -159,7 +159,7 @@ URL:https://flagregister.com/event/michael-robert-mike-bayham-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-thom-lauzon-mayor-of-barre-city-governor-2026-11-22@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Thom Lauzon — Governor of Vermont
@@ -168,7 +168,7 @@ URL:https://flagregister.com/event/thom-lauzon-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-phumzile-mlambo-ngcuka-former-deputy-president-and-former-un-women-executive-director-2026-11-22@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261129
 SUMMARY:Phumzile Mlambo-Ngcuka — President of South Africa
@@ -177,7 +177,7 @@ URL:https://flagregister.com/event/phumzile-mlambo-ngcuka-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-wally-e-horn-governor-2026-11-23@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Wally E. Horn — Governor of Iowa
@@ -186,7 +186,7 @@ URL:https://flagregister.com/event/wally-e-horn-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:David Hollister — Governor of Michigan
@@ -195,7 +195,7 @@ URL:https://flagregister.com/event/david-hollister-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:wv-2026-rockefeller-funeral@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART:20261123T110000
 DTEND:20261123T235959
 SUMMARY:John D. “Jay” Rockefeller IV — Governor of West Virginia
@@ -204,7 +204,7 @@ URL:https://flagregister.com/event/john-d-jay-rockefeller-iv-2026-2026-11-23
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-senator-frank-prevedel-governor-2026-11-24@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Frank Prevedel — Governor of Wyoming
@@ -213,7 +213,7 @@ URL:https://flagregister.com/event/frank-prevedel-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-mar-a-delfina-guzm-n-correa-chilean-actress-doyenne-of-chilean-theatre-film-and-television-died-aged-98-2026-11-24@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261126
 SUMMARY:María Delfina Guzmán Correa — President of the Republic of Chile
@@ -222,7 +222,7 @@ URL:https://flagregister.com/event/mar-a-delfina-guzm-n-correa-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261128
 SUMMARY:Delio Gómez Ochoa — President of the Dominican Republic
@@ -231,7 +231,7 @@ URL:https://flagregister.com/event/delio-g-mez-ochoa-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261128
 SUMMARY:Sarah Beckstrom and Andrew Wolfe — Governor of West Virginia
@@ -240,7 +240,7 @@ URL:https://flagregister.com/event/sarah-beckstrom-and-andrew-wolfe-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-andrea-stewart-cousins-former-new-york-state-senate-majority-leader-and-president-pro-tempore-governor-2026-11-27@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261212
 SUMMARY:Andrea Stewart-Cousins — Governor of New York
@@ -249,7 +249,7 @@ URL:https://flagregister.com/event/andrea-stewart-cousins-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-francesco-capaldi-jr-south-kingstown-fire-captain-iaff-local-3365-died-after-a-medical-event-on-duty-governor-2026-11-30@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Francesco Capaldi Jr. — Governor of Rhode Island
@@ -258,16 +258,16 @@ URL:https://flagregister.com/event/francesco-capaldi-jr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-mrs-patricia-pat-miller-ao-central-australian-leader-and-former-deputy-of-the-administrator-of-the-nt-state-funeral-2026@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Patricia 'Pat' Miller — Commonwealth Flag Officer
-DESCRIPTION:Central Australian leader and former Deputy of the Administrator of the NT\, State Funeral. Half-staff: 2026-11-30 to 2026-11-30. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/patricia-pat-miller-2026 Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-30
+DESCRIPTION:Central Australian leader and former Deputy of the Administrator of the NT\, State Funeral. Half-mast: 2026-11-30 to 2026-11-30. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/patricia-pat-miller-2026 Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-30
 URL:https://flagregister.com/event/patricia-pat-miller-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:wi-2026-kenneth-gift@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Kenneth Mace Gift — Governor of Wisconsin
@@ -276,7 +276,7 @@ URL:https://flagregister.com/event/kenneth-mace-gift-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Craig Bell — Governor of Minnesota
@@ -285,7 +285,7 @@ URL:https://flagregister.com/event/craig-bell-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-paul-macdonald-longtime-rhode-island-labor-union-leader-lowered-on-the-day-he-was-laid-to-rest-governor-2026-12-04@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Paul MacDonald — Governor of Rhode Island
@@ -294,7 +294,7 @@ URL:https://flagregister.com/event/paul-macdonald-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-victims-of-the-trappes-and-la-verri-re-racist-terrorist-attack-of-23-october-2026-pengo-bossio-wangi-aged-26-killed-and-@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Victims of the Trappes and La Verrière racist terrorist attack of 23 October — Ville de Saint-Brevin-les-Pins
@@ -303,7 +303,7 @@ URL:https://flagregister.com/event/victims-of-the-trappes-and-la-verri-re-racist
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
@@ -312,7 +312,7 @@ URL:https://flagregister.com/event/evan-sands-2026-2026-12-05
 END:VEVENT
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Naval Air Station Pensacola Remembrance Day — Governor of Florida
@@ -321,16 +321,16 @@ URL:https://flagregister.com/event/naval-air-station-pensacola-remembrance-day-2
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Canadian Heritage
-DESCRIPTION:Half-staff: 2026-12-06 to 2026-12-06. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2026 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+DESCRIPTION:Half-mast: 2026-12-06 to 2026-12-06. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2026 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
 URL:https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -339,7 +339,7 @@ URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:William A. Gervais Jr. — Governor of Massachusetts
@@ -348,7 +348,7 @@ URL:https://flagregister.com/event/william-a-gervais-jr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Joshua Phillip Kerr — Governor of Missouri
@@ -357,7 +357,7 @@ URL:https://flagregister.com/event/joshua-phillip-kerr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico
@@ -366,7 +366,7 @@ URL:https://flagregister.com/event/alfredo-el-salsero-escalera-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-ken-lancaster-former-alaska-state-representative-governor-2026-12-08@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Ken Lancaster — Governor of Alaska
@@ -375,7 +375,7 @@ URL:https://flagregister.com/event/ken-lancaster-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Mike Bowers — Governor of Georgia
@@ -384,7 +384,7 @@ URL:https://flagregister.com/event/mike-bowers-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Steve Olson — Governor of Iowa
@@ -393,7 +393,7 @@ URL:https://flagregister.com/event/steve-olson-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Glenn Anderson — Governor of Michigan
@@ -402,7 +402,7 @@ URL:https://flagregister.com/event/glenn-anderson-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Shawn Corbeil — Mayor of Biddeford\, Maine
@@ -411,34 +411,34 @@ URL:https://flagregister.com/event/shawn-corbeil-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261215
 SUMMARY:L. Yves Fortier — Canadian Heritage
-DESCRIPTION:former federal cabinet minister\, died December 6\, 2026. Half-staff: 2026-12-09 to 2026-12-14. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/l-yves-fortier-2026 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+DESCRIPTION:former federal cabinet minister\, died December 6\, 2026. Half-mast: 2026-12-09 to 2026-12-14. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/l-yves-fortier-2026 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
 URL:https://flagregister.com/event/l-yves-fortier-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-the-honourable-dr-sharman-stone-am-former-federal-member-for-murray-1996-2016-and-former-minister-for-workforce-particip@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Sharman Stone — Commonwealth Flag Officer
-DESCRIPTION:To All Flag Marshals: For action in Victoria and the Australian Capital Territory only. Half-staff: 2026-12-10 to 2026-12-10. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/sharman-stone-2026 Official proclamation: http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED
+DESCRIPTION:To All Flag Marshals: For action in Victoria and the Australian Capital Territory only. Half-mast: 2026-12-10 to 2026-12-10. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/sharman-stone-2026 Official proclamation: http://createsend.com/t/r-BDB7D81ED74B08892540EF23F30FEDED
 URL:https://flagregister.com/event/sharman-stone-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Bondi Beach Attack – Commemoration — Commonwealth Flag Officer
-DESCRIPTION:Bondi Beach Attack – Commemoration. Half-staff: 2026-12-14 to 2026-12-14. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/bondi-beach-attack-commemoration-2026 Official proclamation: https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
+DESCRIPTION:Bondi Beach Attack – Commemoration. Half-mast: 2026-12-14 to 2026-12-14. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/bondi-beach-attack-commemoration-2026 Official proclamation: https://createsend.com/t/r-BDC577ACE368D8802540EF23F30FEDED
 URL:https://flagregister.com/event/bondi-beach-attack-commemoration-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri
@@ -447,7 +447,7 @@ URL:https://flagregister.com/event/joshua-kerr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Governor of New Jersey

@@ -33,7 +33,7 @@ Every event object carries these fields, in this order:
 | `territory` | *(International only)* The event's primary sub-country territory — a province, state, region, or constituent country named in the record (e.g. "Ontario") — or `null` when the order is country-wide. |
 | `territories` | *(International only)* Every territory the record names; filter matching credits all of them. `territory` is the first. |
 | `level` | The issuer's level: `national`, `state_provincial`, or `local`, classified by who issued the order. |
-| `category` | What the lowering marks: `service_member`, `law_enforcement`, `firefighters`, `public_official`, `state_employee`, `cultural_figure`, `remembrance_day`, `mass_casualty_event`, `other`. |
+| `category` | What the lowering marks: `service_member`, `law_enforcement`, `firefighters`, `public_official`, `state_employee`, `cultural_figure`, `remembrance_day`, `mass_casualty_event`, `observance` (a standing recurring observance, entered from its rule — see the record's `authority`), `other`. |
 | `startDate` | The first day of the lowering, ISO 8601 (`YYYY-MM-DD`); `null` when the record states no start date. |
 | `startTime` | The start time as stated in the record — a clock time (`"11:00"`) or a stated marker such as `"sunrise"` — or `null`. |
 | `endDate` | The last day of the lowering as stated in the record, or `null` when no end was stated. |
@@ -59,7 +59,7 @@ Each object in `announcements` carries:
 
 ## Uncertainty flags
 
-End dates are the least certain part of any half-staff record, so the
+End dates are the least certain part of any record in the Register, so the
 Register marks what it does not know instead of guessing silently:
 
 - `endAssumed` — the order stated no end date. The Register lists the

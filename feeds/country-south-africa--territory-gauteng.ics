@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Flag Register — South Africa · Gauteng Half-Staff Events
+X-WR-CALNAME:Flag Register — South Africa · Gauteng Half-staff Events
 BEGIN:VEVENT
 UID:intl-phumzile-mlambo-ngcuka-former-deputy-president-and-former-un-women-executive-director-2026-11-22@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261129
 SUMMARY:Phumzile Mlambo-Ngcuka — President of South Africa

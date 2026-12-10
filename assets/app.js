@@ -69,7 +69,7 @@
     if (ev.place === state.place) return true;
     if ((ev.announcements || []).some(function (a) { return a.jurisdiction === state.place; })) return true;
     if (state.includeNational && state.place !== "US" && isUSPlace(state.place) &&
-        ev.kind === "president") return true;
+        (ev.kind === "president" || ev.kind === "observance")) return true;
     return false;
   }
   function eventHaystack(ev) {
@@ -119,6 +119,7 @@
     return "Verified";
   }
   function levelOf(ev) {
+    if (ev.basisClass) return ev.basisClass;
     if (ev.scope === "intl") return "International";
     return { president: "Presidential", governor: "State / Governor",
       territorial_governor: "State / Governor", mayor: "Local",
@@ -135,7 +136,8 @@
     }
     var chips = '<span class="chip">' + esc(DATA.meta.categories[ev.category] || ev.category) + "</span>" +
       '<span class="pill certainty">' + esc(certaintyOf(ev)) + "</span>" +
-      '<span class="pill level">' + esc(levelOf(ev)) + "</span>";
+      '<span class="pill level">' + esc(levelOf(ev)) + "</span>" +
+      (ev.kind === "observance" ? '<span class="pill observance">Annual observance</span>' : "");
     var applies = ev.appliesTo ? '<div class="applies">Applies to ' + esc(ev.appliesTo) + "</div>" : "";
     var also = "";
     if (ev.announcements && ev.announcements.length > 1) {
@@ -152,7 +154,7 @@
       via.forEach(function (a) { if (viaNames.indexOf(a.authority) === -1) viaNames.push(a.authority); });
       viaLine = '<div class="announce match-note">Also announced by ' + viaNames.map(esc).join("; ") + "</div>";
     } else if (state.place && state.place !== "US" && state.includeNational && isUSPlace(state.place) &&
-               ev.scope === "us" && ev.kind === "president" && ev.place !== state.place) {
+               ev.scope === "us" && (ev.kind === "president" || ev.kind === "observance") && ev.place !== state.place) {
       viaLine = '<div class="announce match-note">National order — applies nationwide, including ' + esc(placeName(state.place)) + "</div>";
     }
     var notes = ev.notes ? '<details><summary>Details &amp; notes</summary><div class="notes">' + esc(ev.notes) + "</div></details>" : "";
@@ -179,10 +181,22 @@
     return state.place ? placeName(state.place) : "the United States";
   }
 
+  /* Terminology (Bill, 2026-12-10): the covered Commonwealth
+     countries officially say "half-mast"; everything else defaults
+     to "half-staff", the Flag Code's term. Mirrors the generator's
+     term_for(). */
+  var HALF_MAST_COUNTRIES = ["Canada", "Australia", "United Kingdom", "New Zealand"];
+  function termFor(country) {
+    return HALF_MAST_COUNTRIES.indexOf(country || "") !== -1 ? "half-mast" : "half-staff";
+  }
+  function viewTerm() {
+    return state.scope === "intl" && state.country ? termFor(state.country) : "half-staff";
+  }
+
   function emptyCard(section) {
     var today = DATA.meta.generated;
     var msg = section === "current"
-      ? "No active half-staff orders for " + esc(viewPlaceName()) + " as of " + esc(today) + "."
+      ? "No active " + viewTerm() + " orders for " + esc(viewPlaceName()) + " as of " + esc(today) + "."
       : "No announced lowerings starting in the next 30 days for " + esc(viewPlaceName()) + " as of " + esc(today) + ".";
     return '<div class="empty-card"><p>' + msg + '</p><p>' +
       '<a class="mini-btn link-btn" href="#recent">Jump to Recent</a> ' +
@@ -254,6 +268,9 @@
     var byPlace = {};
     Object.keys(byId).forEach(function (id) {
       var ev = byId[id];
+      /* Occurrence records are not announcements: they are never
+         counted in a filtered tally and never fabricate one. */
+      if (ev.kind === "observance") return;
       var anns = (ev.announcements && ev.announcements.length) ? ev.announcements : [{
         authority: ev.authority, jurisdiction: ev.place,
         start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end
@@ -313,6 +330,7 @@
     }
     Object.keys(byId).forEach(function (id) {
       var ev = byId[id];
+      if (ev.kind === "observance") return;
       if (!intlEventPasses(ev)) return;
       if (ev.scope === "us") {
         var anns = (ev.announcements && ev.announcements.length) ? ev.announcements : [{
@@ -371,7 +389,7 @@
     var open = openPlace !== null && (r.place || "") === openPlace;
     return '<details class="rollup"' + (open ? " open" : "") + '><summary>' +
       '<span class="r-name">' + esc(placeRowLabel(r.place)) + "</span>" +
-      '<span class="r-nums">' + r.records + (r.records === 1 ? " announcement" : " announcements") + " · " + r.days + " days at half-staff</span>" +
+      '<span class="r-nums">' + r.records + (r.records === 1 ? " announcement" : " announcements") + " · " + r.days + " days at " + termFor("United States") + "</span>" +
       "</summary>" + '<div class="drill">' + drillEvents(r.events) + "</div></details>";
   }
 
@@ -380,11 +398,11 @@
       var open = openKey !== null && openKey === (c.country + "|" + (t.territory || ""));
       return '<details class="rollup"' + (open ? " open" : "") + '><summary>' +
         '<span class="r-name">' + esc(t.label || t.territory || "Nationwide") + "</span>" +
-        '<span class="r-nums">' + t.count + (t.count === 1 ? " event" : " events") + " · " + t.days + " days at half-staff</span>" +
+        '<span class="r-nums">' + t.count + (t.count === 1 ? " event" : " events") + " · " + t.days + " days at " + termFor(c.country) + "</span>" +
         "</summary>" + '<div class="drill">' + drillEvents(t.events) + "</div></details>";
     }).join("");
     return '<div class="country-head"><h3>' + esc(c.country) + '</h3>' +
-      '<span class="r-nums">' + c.count + (c.count === 1 ? " event" : " events") + " · " + c.days + " days at half-staff</span></div>" + groups;
+      '<span class="r-nums">' + c.count + (c.count === 1 ? " event" : " events") + " · " + c.days + " days at " + termFor(c.country) + "</span></div>" + groups;
   }
 
   var NO_MATCH_NOTE = '<p class="empty">No Past Year records match the current filters.</p>';
@@ -600,13 +618,36 @@
     var meta = document.querySelector('meta[name="description"]');
     if (meta) {
       meta.setAttribute("content", isDefault
-        ? "Flag Register is the record of U.S. and international half-staff / half-mast flag events: presidential proclamations, governors' orders, and official flag notices, verified from official sources first."
-        : "Half-staff / half-mast flag orders for " + view + " — current, upcoming, recent, and the past year, verified from official sources. Flag Register: every lowering, on the record.");
+        ? "Flag Register is the record of U.S. and international half-staff (half-mast) flag orders: presidential proclamations, governors' orders, and official flag notices, verified from official sources first."
+        : (viewTerm() === "half-mast" ? "Half-mast" : "Half-staff") + " flag orders for " + view + " — current, upcoming, recent, and the past year, verified from official sources. Flag Register: every lowering, on the record.");
     }
+  }
+
+  /* Preference cookie (Change 4): the last-used filters are saved
+     on every render — manual changes therefore update the cookie
+     immediately — and restored on load only when the URL carries
+     no filter parameters (a shared link always wins). Only place
+     and filter values are stored; the search text is not. The home
+     place is the resolved place from "Use my location" or a manual
+     pick: state/country/territory codes only, never coordinates. */
+  var lastSavedPrefs = "";
+  function savePrefs() {
+    if (!window.FRPrefs) return;
+    var filters = { scope: state.scope, place: sel.usPlace || "",
+      country: state.country, territory: state.territory,
+      category: state.category, nat: state.includeNational };
+    var home = state.scope === "us"
+      ? { state: sel.usPlace || "", country: "", territory: "" }
+      : { state: "", country: state.country, territory: state.territory };
+    var key = JSON.stringify([filters, home]);
+    if (key === lastSavedPrefs) return;
+    lastSavedPrefs = key;
+    window.FRPrefs.set({ filters: filters, home: home });
   }
 
   function render(first) {
     state.place = state.scope === "us" ? sel.usPlace : "";
+    savePrefs();
     var py = pastYearRows();
     renderSection("list-current", DATA.sections.current, "current");
     renderSection("list-upcoming", DATA.sections.upcoming, "upcoming");
@@ -706,7 +747,7 @@
       ? (ev.place && ev.place !== "US" ? placeName(ev.place) + ", United States" : "United States (nationwide)")
       : (ev.country + (ev.territory ? " — " + ev.territory : ""));
     if (ev.appliesTo) place = ev.appliesTo + " (" + place + ")";
-    var lines = ["FLAG AT HALF-STAFF — " + (ev.title || ev.name)];
+    var lines = ["FLAG AT " + (termFor(ev.country) === "half-mast" ? "HALF-MAST" : "HALF-STAFF") + " — " + (ev.title || ev.name)];
     if (ev.subtitle) lines.push(ev.subtitle);
     lines.push("Ordered by: " + ev.authority + (ev.authorityName ? " — " + ev.authorityName : ""));
     lines.push("Applies to: " + place);
@@ -729,7 +770,7 @@
   function calMenuHTML(ev) {
     var start = ev.start || ev.startRecorded;
     var end = ev.effEnd || ev.end || start;
-    var title = encodeURIComponent("Flag at half-staff — " + (ev.title || ev.name));
+    var title = encodeURIComponent("Flag at " + termFor(ev.country) + " — " + (ev.title || ev.name));
     var details = encodeURIComponent(noticeText(ev));
     var g = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + title +
       "&dates=" + ymd(start) + "/" + nextDay(end) + "&details=" + details;
@@ -747,7 +788,7 @@
     return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Flag Register//Event//EN",
       "BEGIN:VEVENT", "UID:" + ev.id + "@flagregister.com", "DTSTAMP:" + stamp,
       "DTSTART;VALUE=DATE:" + ymd(start), "DTEND;VALUE=DATE:" + nextDay(end),
-      "SUMMARY:" + escI("Flag at half-staff — " + (ev.title || ev.name)),
+      "SUMMARY:" + escI("Flag at " + termFor(ev.country) + " — " + (ev.title || ev.name)),
       "DESCRIPTION:" + escI(noticeText(ev)),
       "URL:https://flagregister.com/event/" + ev.slug,
       "END:VEVENT", "END:VCALENDAR"].join("\r\n") + "\r\n";
@@ -845,8 +886,12 @@
      event pages link back with it; event pages are canonical now,
      the deep link remains as a fallback). */
   var deepId = "";
+  var hadFilterParams = false;
   try {
     var params = new URLSearchParams(window.location.search || "");
+    ["scope", "state", "country", "territory", "category", "q", "nat"].forEach(function (k) {
+      if (params.get(k) !== null) hadFilterParams = true;
+    });
     if (params.get("scope") === "intl") state.scope = "intl";
     if (params.get("state")) sel.usPlace = params.get("state");
     if (params.get("country")) state.country = params.get("country");
@@ -863,6 +908,20 @@
     var target = findEvent(deepId);
     if (target && target.scope === "intl") { state.scope = "intl"; state.country = target.country; }
     else if (target) { state.scope = "us"; }
+  }
+  /* Cookie restore (Change 4): only when the URL said nothing —
+     no filter parameters and no deep link. URL beats cookie beats
+     first-visit inference. */
+  if (!hadFilterParams && !deepId && window.FRPrefs) {
+    var saved = (window.FRPrefs.get() || {}).filters;
+    if (saved) {
+      if (saved.scope === "intl") state.scope = "intl";
+      if (saved.place) sel.usPlace = saved.place;
+      if (saved.country) state.country = saved.country;
+      if (saved.territory) state.territory = saved.territory;
+      if (saved.category) state.category = saved.category;
+      if (saved.nat === false) state.includeNational = false;
+    }
   }
   if (state.category || state.q) {
     document.getElementById("more-drawer").hidden = false;

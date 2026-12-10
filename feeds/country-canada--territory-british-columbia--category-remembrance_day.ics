@@ -3,23 +3,23 @@ VERSION:2.0
 PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Flag Register — Canada · British Columbia · Remembrance day Half-Staff Events
+X-WR-CALNAME:Flag Register — Canada · British Columbia · Remembrance day Half-mast Events
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Remembrance Day — Canadian Heritage
-DESCRIPTION:Half-staff: 2026-11-11 to 2026-11-11. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+DESCRIPTION:Half-mast: 2026-11-11 to 2026-11-11. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
 URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.com
-DTSTAMP:20261210T161339Z
+DTSTAMP:20261210T163548Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Canadian Heritage
-DESCRIPTION:Half-staff: 2026-12-06 to 2026-12-06. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2026 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
+DESCRIPTION:Half-mast: 2026-12-06 to 2026-12-06. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2026 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
 URL:https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2026
 END:VEVENT
 END:VCALENDAR
