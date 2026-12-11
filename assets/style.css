@@ -248,11 +248,18 @@ section.block > h2 .count { color: var(--red); }
 }
 .site-footer .feeds a { margin-right: 16px; }
 .site-footer p { max-width: 78ch; }
-/* Social links — one quiet list, rendered from the generator's
-   SOCIAL_LINKS partial into every footer (and the About page's
-   follow-along line). Navy on cream clears AA; the hover fill and
-   the red focus outline keep state visible without relying on the
-   icon alone. */
+/* Social links — one list, rendered from the generator's
+   SOCIAL_LINKS partial in two forms. The labeled buttons below
+   (.social-links) appear only in the About page's follow-along
+   section. Every footer instead carries the icon-only row
+   (.footer-social): Bill (2026-12-11) asked for the footer
+   buttons to become "much simpler — a row of simple icons," so
+   the footer shows just the brand glyphs — no visible label, no
+   border or box — while each link keeps its full accessible name
+   via aria-label. Navy on cream clears AA; the hover fill and
+   the red focus outline keep state visible on the buttons, and
+   the footer icons get a color shift plus the same red focus
+   ring. */
 .social-links {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
   margin: 0 0 12px;
@@ -271,6 +278,24 @@ section.block > h2 .count { color: var(--red); }
 .social-link svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 .social-link:hover { background: var(--navy); color: var(--cream); }
 .social-link:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+/* Footer social icons — a simple, quiet row of glyphs (Bill,
+   2026-12-11). The glyph is ~20px; the invisible padding keeps
+   each link's hit area at 40px square for touch. */
+.footer-social { margin: 0 0 10px; }
+.footer-social ul {
+  display: flex; flex-wrap: wrap; gap: 2px 6px;
+  list-style: none; margin: 0; padding: 0;
+}
+.footer-social-link {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; padding: 10px;
+  color: var(--navy); text-decoration: none; border-radius: 3px;
+}
+.footer-social-link svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.footer-social-link:hover { color: var(--red-text); }
+.footer-social-link:focus-visible {
+  outline: 3px solid var(--red); outline-offset: 2px; color: var(--red-text);
+}
 
 @media (max-width: 640px) {
   .site-header .wrap { flex-wrap: wrap; }
