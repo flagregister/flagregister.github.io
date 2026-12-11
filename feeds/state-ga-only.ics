@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — GA Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-mike-bowers-former-georgia-attorney-general-1981-1997-died-december-4-2026-governor-2026-12-08@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Mike Bowers — Governor of Georgia

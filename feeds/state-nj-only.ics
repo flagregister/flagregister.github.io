@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NJ Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
@@ -14,17 +14,17 @@ DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty Decemb
 URL:https://flagregister.com/event/evan-sands-2026-2026-12-05
 END:VEVENT
 BEGIN:VEVENT
-UID:watch-evan-sands-barnegat-township-police-officer-killed-in-the-line-of-duty-december-2-2026-local-2026-12-10@flagregister.com
-DTSTAMP:20261211T020159Z
+UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-10@flagregister.com
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261217
-SUMMARY:Evan Sands — Borough of New Providence\, New Jersey
-DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026. Half-staff: 2026-12-10 to 2026-12-16. Ordered by Borough of New Providence\, New Jersey. Event: https://flagregister.com/event/evan-sands-2026-2026-12-10 Official proclamation: http://www.newprov.us/m/newsflash/Home/Detail/1100
+SUMMARY:Evan Sands — Sussex County Board of County Commissioners\, New Jersey
+DESCRIPTION:Barnegat Township Police Officer\; killed in the line of duty December 2\, 2026. Half-staff: 2026-12-10 to 2026-12-16. Ordered by Sussex County Board of County Commissioners\, New Jersey. Event: https://flagregister.com/event/evan-sands-2026-2026-12-10 Official proclamation: https://www.sussex.nj.us/m/newsflash
 URL:https://flagregister.com/event/evan-sands-2026-2026-12-10
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Governor of New Jersey

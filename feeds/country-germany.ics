@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Germany Half-mast Events
 BEGIN:VEVENT
 UID:intl-hubert-aiwanger-funeral-ceremonies-trauerfeierlichkeiten-in-munich-for-the-late-bavarian-deputy-minister-president-2026-@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Hubert Aiwanger — Bavarian State Government
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/hubert-aiwanger-2026-2026-11-14
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-de-volkstrauertag-2026-11-15@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Volkstrauertag (National Day of Mourning) — Standing rule
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-de-victims-of-national-socialism-2027-01-27@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Day of Remembrance for the Victims of National Socialism — Standing rule
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/day-of-remembrance-for-the-victims-of-nationa
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-de-victims-of-terrorist-violence-2027-03-11@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:National Day of Remembrance for the Victims of Terrorist Violence — Standing rule
@@ -42,7 +42,7 @@ URL:https://flagregister.com/event/national-day-of-remembrance-for-the-victims-o
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-de-volkstrauertag-2027-11-14@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
 SUMMARY:Volkstrauertag (National Day of Mourning) — Standing rule

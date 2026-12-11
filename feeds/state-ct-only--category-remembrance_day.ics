@@ -6,11 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CT · Remembrance day Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261211T020159Z
+DTSTAMP:20261211T174129Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
 DESCRIPTION:National Pearl Harbor Remembrance Day\, 2026. Half-staff: 2026-12-07 to 2026-12-07. Ordered by President of the United States. Event: https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026 Official proclamation: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-victims-of-the-sandy-hook-elementary-school-tragedy-the-twenty-children-and-six-adults-killed-in-newtown-anniversary-obs@flagregister.com
+DTSTAMP:20261211T174129Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Victims of the Sandy Hook Elementary School tragedy — Governor of Connecticut
+DESCRIPTION:the twenty children and six adults killed in Newtown (anniversary observance). Half-staff: 2026-12-14 to 2026-12-14. Ordered by Governor of Connecticut. Event: https://flagregister.com/event/victims-of-the-sandy-hook-elementary-school-tragedy-2026 Official proclamation: https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-the-anniversary-of-the-tragedy-in-sandy-hook
+URL:https://flagregister.com/event/victims-of-the-sandy-hook-elementary-school-tragedy-2026
 END:VEVENT
 END:VCALENDAR

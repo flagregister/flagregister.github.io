@@ -121,24 +121,53 @@
     ]
   },
   {
-    "id": "watch-evan-sands-barnegat-township-police-officer-killed-in-the-line-of-duty-december-2-2026-local-2026-12-10",
+    "id": "watch-victims-of-the-sandy-hook-elementary-school-tragedy-the-twenty-children-and-six-adults-killed-in-newtown-anniversary-obs",
+    "title": "Victims of the Sandy Hook Elementary School tragedy",
+    "subtitle": "the twenty children and six adults killed in Newtown (anniversary observance)",
+    "authority": "Governor of Connecticut",
+    "jurisdiction": "CT",
+    "level": "state_provincial",
+    "category": "remembrance_day",
+    "startDate": "2026-12-14",
+    "startTime": "sunrise",
+    "endDate": "2026-12-14",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-12-14",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Victims of the Sandy Hook Elementary School tragedy — the twenty children and six adults killed in Newtown (anniversary observance)",
+    "notes": "Governor Lamont directed U.S. and state flags lowered from sunrise to sunset on Monday, December 14, 2026, in remembrance of the 20 children and 6 adults killed 14 years ago in the tragedy at Sandy Hook Elementary School in Newtown. Release dated 12/11/2026 on the governor's press-release listing.",
+    "sourceUrl": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-the-anniversary-of-the-tragedy-in-sandy-hook",
+    "announcements": [
+      {
+        "authority": "Governor of Connecticut",
+        "jurisdiction": "CT",
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "sourceUrl": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-the-anniversary-of-the-tragedy-in-sandy-hook"
+      }
+    ]
+  },
+  {
+    "id": "watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-10",
     "title": "Evan Sands",
     "subtitle": "Barnegat Township Police Officer; killed in the line of duty December 2, 2026",
-    "authority": "Borough of New Providence, New Jersey",
+    "authority": "Sussex County Board of County Commissioners, New Jersey",
     "jurisdiction": "NJ",
     "level": "local",
     "category": "law_enforcement",
     "startDate": "2026-12-10",
     "startTime": null,
     "endDate": "2026-12-16",
-    "endTime": null,
+    "endTime": "sunset",
     "effectiveEndDate": "2026-12-16",
     "endAssumed": false,
     "endUnconfirmed": false,
     "endOpenEnded": false,
-    "honoree": "Evan Sands — Barnegat Township Police Officer; killed in the line of duty December 2, 2026",
-    "notes": "Borough News posted December 10, 2026: Flags will be flown at half-staff in honor of Officer Evan Sands from December 10 through December 16, the day of his funeral. New Providence stands with his loved ones and the Barnegat Police Department. Governor Sherrill has separately ordered flags at half-staff statewide on December 16, the day of the funeral.",
-    "sourceUrl": "http://www.newprov.us/m/newsflash/Home/Detail/1100",
+    "honoree": "Barnegat Township Police Officer Evan Sands — killed in the line of duty December 2, 2026",
+    "notes": "County News Flash (posted December 10, 2026, opened this run): the Board issued an official proclamation on December 9, 2026 proclaiming the American and Sussex County flags be lowered to half-staff beginning December 10, 2026, remaining lowered through the day Officer Sands is laid to rest. Sands' funeral and laying to rest are Wednesday, December 16, 2026 (Governor Sherrill's December 7 announcement and the funeral arrangements already on record), so December 16, 2026 through sunset is the verified end.",
+    "sourceUrl": "https://www.sussex.nj.us/m/newsflash",
     "announcements": [
       {
         "authority": "Borough of New Providence, New Jersey",
@@ -146,6 +175,13 @@
         "startDate": "2026-12-10",
         "endDate": "2026-12-16",
         "sourceUrl": "http://www.newprov.us/m/newsflash/Home/Detail/1100"
+      },
+      {
+        "authority": "Sussex County Board of County Commissioners, New Jersey",
+        "jurisdiction": "NJ",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-16",
+        "sourceUrl": "https://www.sussex.nj.us/m/newsflash"
       }
     ]
   },
@@ -3036,21 +3072,21 @@
     "category": "firefighters",
     "startDate": "2026-09-21",
     "startTime": "immediately",
-    "endDate": "2026-09-21",
-    "endTime": "through day of service (funeral later reported Sep 25)",
-    "effectiveEndDate": "2026-10-12",
+    "endDate": "2026-09-25",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-09-25",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "Yutan Volunteer Firefighter/EMT Wendell D. Pascarelli",
-    "notes": "Delegated, city-scope order — not statewide. Died of line-of-duty-related cancer.",
+    "notes": "Delegated, city-scope order — not statewide. Died of line-of-duty-related cancer. End resolved from matching obituary: the family obituary ('Wendall Pascarelli,' Legacy.com / Omaha World-Herald, published September 23, 2026 — within the 14-day window after the September 21, 2026 proclamation) lists the funeral service at 10:30 a.m. on Friday, September 25, 2026, at St. John's Evangelical Lutheran Church, Yutan, so the order's 'through day of service' end is verified as sunset on 2026-09-25. Obituary: https://www.legacy.com/us/obituaries/omaha/name/wendall-pascarelli-obituary?id=62588205",
     "sourceUrl": "https://governor.nebraska.gov/gov-pillen-orders-flags-flown-half-staff-honor-yutan-firefighter",
     "announcements": [
       {
         "authority": "Governor of Nebraska",
         "jurisdiction": "NE",
         "startDate": "2026-09-21",
-        "endDate": "2026-10-12",
+        "endDate": "2026-09-25",
         "sourceUrl": "https://governor.nebraska.gov/gov-pillen-orders-flags-flown-half-staff-honor-yutan-firefighter"
       }
     ]
@@ -4567,21 +4603,21 @@
     "category": "public_official",
     "startDate": "2026-08-12",
     "startTime": null,
-    "endDate": "2026-08-12",
-    "endTime": "sunset on date of interment (not yet determined)",
-    "effectiveEndDate": "2026-09-02",
+    "endDate": "2026-08-16",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-08-16",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "Nancy Wyman — former Lt. Governor of Connecticut (2011–2019)",
-    "notes": "Effective immediately on her death on August 12, 2026.",
+    "notes": "Effective immediately on her death on August 12, 2026. End resolved this run: Governor Lamont's August 16, 2026 announcement (Office of the Governor press releases, portal.ct.gov) directed flags in Connecticut to return to full-staff at sunset on the evening of Sunday, August 16, 2026 — the authority's closing notice for this order. Obituary check: the matching obituary published on Legacy.com by Ladd-Turkington & Carmon Funeral Home on August 13, 2026 (inside the 14-day window; opened this run) listed calling hours on August 16 and a private burial with no interment date, so the verified end rests on the governor's closing notice.",
     "sourceUrl": "https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-directs-flags-to-half-staff-in-honor-of-former-lt-governor-nancy-wyman",
     "announcements": [
       {
         "authority": "Governor of Connecticut",
         "jurisdiction": "CT",
         "startDate": "2026-08-12",
-        "endDate": "2026-09-02",
+        "endDate": "2026-08-16",
         "sourceUrl": "https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-directs-flags-to-half-staff-in-honor-of-former-lt-governor-nancy-wyman"
       }
     ]
@@ -5802,21 +5838,21 @@
     "category": "law_enforcement",
     "startDate": "2026-07-06",
     "startTime": null,
-    "endDate": "2026-07-06",
-    "endTime": null,
-    "effectiveEndDate": "2026-07-12",
+    "endDate": "2026-07-10",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-07-10",
     "endAssumed": false,
-    "endUnconfirmed": true,
-    "endOpenEnded": true,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
     "honoree": "Rittman Police Department Sergeant Scott Ries",
-    "notes": "Flags to remain lowered until sunset on the day of Sgt. Ries' funeral; no end date stated in the order.",
+    "notes": "The order stated flags remain lowered until sunset on the day of Sgt. Ries' funeral. End resolved this run: the funeral was held at 1 p.m. Friday, July 10, 2026, at Northside Christian Church, Wadsworth, with burial following at Rittman Cemetery (The Repository/CantonRep, July 7, 2026, opened this run, reporting the Auble-Gillman Funeral Home obituary arrangements — inside the 14-day obituary window). Verified end: July 10, 2026, at sunset.",
     "sourceUrl": "https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/07/06/file_attachments/3705389/Scott%20Ries%20-%20Flag%20Lowering%20-%20July%206.pdf",
     "announcements": [
       {
         "authority": "Governor of Ohio",
         "jurisdiction": "OH",
         "startDate": "2026-07-06",
-        "endDate": "2026-07-12",
+        "endDate": "2026-07-10",
         "sourceUrl": "https://content.govdelivery.com/attachments/OHIOGOVERNOR/2026/07/06/file_attachments/3705389/Scott%20Ries%20-%20Flag%20Lowering%20-%20July%206.pdf"
       }
     ]
@@ -7946,21 +7982,21 @@
     "category": "public_official",
     "startDate": "2026-04-23",
     "startTime": null,
-    "endDate": "2026-04-23",
-    "endTime": "sunset on day of interment",
-    "effectiveEndDate": "2026-05-14",
+    "endDate": "2026-05-02",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-05-02",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "U.S. Congressman David Scott",
-    "notes": "Executive Order 04.23.26.01; flags from Apr 23 through date of interment; Scott died Apr 22, age 80.",
+    "notes": "Executive Order 04.23.26.01; flags from Apr 23 through date of interment; Scott died Apr 22, age 80. End resolved this run: Scott's funeral was held Saturday, May 2, 2026, at Elizabeth Baptist Church in Atlanta (USA Today, April 29, 2026, opened this run), following his May 1 lying in state at the Georgia Capitol. Obituary check: the Willie A. Watkins Funeral Home obituary, published April 29, 2026 (inside the 14-day window; opened this run), lists no separate interment date and states he would be laid to rest in Atlanta; the verified end is the May 2 funeral date, through sunset.",
     "sourceUrl": "https://gov.georgia.gov/executive-action/executive-orders/2026",
     "announcements": [
       {
         "authority": "Governor of Georgia",
         "jurisdiction": "GA",
         "startDate": "2026-04-23",
-        "endDate": "2026-05-14",
+        "endDate": "2026-05-02",
         "sourceUrl": "https://gov.georgia.gov/executive-action/executive-orders/2026"
       }
     ]
@@ -9359,21 +9395,21 @@
     "category": "service_member",
     "startDate": "2026-03-05",
     "startTime": "immediately",
-    "endDate": "2026-03-05",
-    "endTime": "sunset on final day of interment",
-    "effectiveEndDate": "2026-03-26",
+    "endDate": "2026-03-21",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-03-21",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "Maj. Jeffery O'Brien and Sgt. Declan Coady — Army Reserve",
-    "notes": "103rd Sustainment Command, Des Moines; killed in action Mar 1, 2026, Port Shuaiba, Kuwait. Interment dates not in release.",
+    "notes": "103rd Sustainment Command, Des Moines; killed in action Mar 1, 2026, Port Shuaiba, Kuwait. End resolved this run: both soldiers' funeral services were held Saturday, March 21, 2026 (O'Brien at Valley Church, West Des Moines; Coady at The Bridge, Johnston) with burial at the Iowa Veterans Cemetery that day (KCAU/WHO reporting, opened this run; Des Moines Register, March 18, 2026, likewise reported interment at the Iowa Veterans Cemetery in Adel). March 21 was the final day of interment, so the order ended at sunset that day.",
     "sourceUrl": "https://governor.iowa.gov/press-release/2026-03-05/gov-reynolds-orders-flags-flown-half-staff-honor-and-remembrance-two-iowa-soldiers-killed-kuwait",
     "announcements": [
       {
         "authority": "Governor of Iowa",
         "jurisdiction": "IA",
         "startDate": "2026-03-05",
-        "endDate": "2026-03-26",
+        "endDate": "2026-03-21",
         "sourceUrl": "https://governor.iowa.gov/press-release/2026-03-05/gov-reynolds-orders-flags-flown-half-staff-honor-and-remembrance-two-iowa-soldiers-killed-kuwait"
       }
     ]
@@ -9388,21 +9424,21 @@
     "category": "service_member",
     "startDate": "2026-03-04",
     "startTime": "immediately",
-    "endDate": "2026-03-04",
-    "endTime": "sunset on day of interment",
-    "effectiveEndDate": "2026-03-25",
+    "endDate": "2026-03-28",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-03-28",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "Sergeant First Class Noah Tietjens of Bellevue",
-    "notes": "Interment date not stated in release excerpt.",
+    "notes": "End resolved this run: Nebraska Legislative Resolution 505 (109th Legislature, official nebraskalegislature.gov PDF, opened this run) states Master Sergeant Noah Lee Tietjens was laid to rest on Saturday, March 28, 2026 — the day of interment this order ran through, ending at sunset that day. Funeral services were March 28 at Bellevue Christian Center with burial at Forest Lawn Cemetery, Omaha (contemporaneous local reporting).",
     "sourceUrl": "https://governor.nebraska.gov/gov-pillen-orders-flags-half-staff-honoring-sgt-tietjens-bellevue",
     "announcements": [
       {
         "authority": "Governor of Nebraska",
         "jurisdiction": "NE",
         "startDate": "2026-03-04",
-        "endDate": "2026-03-25",
+        "endDate": "2026-03-28",
         "sourceUrl": "https://governor.nebraska.gov/gov-pillen-orders-flags-half-staff-honoring-sgt-tietjens-bellevue"
       }
     ]
