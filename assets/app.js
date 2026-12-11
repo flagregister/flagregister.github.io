@@ -576,7 +576,7 @@
      string, so a shared link reproduces the view; the title and
      meta description follow the view. replaceState keeps the
      address current without piling up history entries. */
-  var BASE_TITLE = "Flag Register — Every lowering, on the record";
+  var BASE_TITLE = "Flag Register — The official record of every flag lowering — and why";
   function syncUrl(first) {
     var p = new URLSearchParams();
     if (state.scope !== "us") p.set("scope", state.scope);
@@ -597,7 +597,7 @@
     if (meta) {
       meta.setAttribute("content", isDefault
         ? "Flag Register is the record of U.S. and international half-staff (half-mast) flag orders: presidential proclamations, governors' orders, and official flag notices, verified from official sources first."
-        : (viewTerm() === "half-mast" ? "Half-mast" : "Half-staff") + " flag orders for " + view + " — current, upcoming, recent, and the past year, verified from official sources. Flag Register: every lowering, on the record.");
+        : (viewTerm() === "half-mast" ? "Half-mast" : "Half-staff") + " flag orders for " + view + " — current, upcoming, recent, and the past year, verified from official sources. Flag Register: The official record of every flag lowering — and why.");
     }
   }
 

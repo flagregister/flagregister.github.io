@@ -1,6 +1,6 @@
 # Flag Register — flagregister.com
 
-The public register of half-staff / half-mast flag events. Every lowering, on the record.
+The public register of half-staff / half-mast flag events. The official record of every flag lowering — and why.
 
 This site is **generated** — do not edit the HTML, `assets/data.js`, or `feeds/`
 by hand. The generator lives in the Flag Register project workspace at
