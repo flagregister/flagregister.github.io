@@ -501,6 +501,27 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   .event summary { padding: 10px 0; }
   .site-footer .feeds a { display: inline-block; padding: 7px 2px; }
   .cal-menu a { padding: 10px 4px; }
+
+  /* Concise event cards (Bill, 2026-12-10): on a phone, a listing
+     card shows only the fields that identify the event and where
+     it applies — the title (the link to the event's own page), the
+     proclamation subtitle, the authority and place line, the date
+     window, the Applies-to note, the scope line, the certainty
+     pill (and the Annual observance badge), the place-match note,
+     Details & notes, and the card actions. Secondary fields are
+     display:none inside this query only: the category chip, the
+     level pill (the authority line above it already names the
+     issuer), the full "Also announced by" list, and the source
+     line. Nothing essential is lost to any reader: every hidden
+     field stands in full on the event's own page, one tap away on
+     the card's title — the category as a record row, the
+     announcements under "Announcements on record", the source
+     link with them. Same markup, same pages; desktop rendering is
+     untouched because the rules live entirely in this block. */
+  .event .chips .chip { display: none; }
+  .event .pill.level { display: none; }
+  .event .announce:not(.match-note) { display: none; }
+  .event .source { display: none; }
 }
 
 /* Narrowest phones: the calendar table's longest single words
