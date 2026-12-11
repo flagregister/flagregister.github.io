@@ -415,3 +415,63 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   dl.record { grid-template-columns: 1fr; }
   .filter-row .btns { margin-left: 0; }
 }
+
+/* ---- Mobile pass (2026-12-10): phone-width treatment, all inside
+   this query so desktop rendering is untouched. From the audit at
+   360/390/430px: (1) the header nav never wrapped — as a flex item
+   it sized to its ~448px of content and ran off the right edge, so
+   "Widget" was half off-screen and "About" fully off-screen at
+   360px, and its links stood ~20px tall; (2) form controls sat at
+   14.5px, and iOS Safari auto-zooms on focus below 16px; (3) the
+   calendar tables held a 492px minimum width and scrolled the page
+   sideways; (4) the cookie notice stood 135px tall. ---- */
+@media (max-width: 640px) {
+  /* Header: a slightly smaller brand row, then the nav as a
+     full-width row of five equal tappable cells beneath it. The
+     current section keeps its red underline + bold, now spanning
+     its cell so it reads at a glance. */
+  .site-header .wrap { padding: 14px 16px 10px; gap: 8px 14px; }
+  .site-header img.mark { width: 52px; height: 52px; }
+  .brand-link { gap: 12px; }
+  .site-header .tagline { font-size: 14px; }
+  .site-header nav { flex: 1 1 100%; width: 100%; display: flex; gap: 2px; }
+  .site-header nav a {
+    flex: 1 1 0; margin-left: 0;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; min-height: 44px; padding: 5px 2px;
+    font-size: 14px; line-height: 1.15;
+  }
+  /* Filter rows: the scope switch goes full-width with its two
+     halves sharing it; place/territory/category/search controls
+     share rows instead of shrinking to content width. */
+  .scope-switch { flex: 1 1 100%; }
+  .scope-switch button { flex: 1; }
+  .control:not(.nat-toggle) { flex: 1 1 130px; }
+  .control select, .control input { max-width: 100%; }
+  /* 16px control text: below it, iOS Safari zooms on focus. */
+  .control select, .control input, #w-place, #w-snippet { font-size: 16px; }
+  /* Calendar tables: tighten, and let the flag-position label wrap,
+     so the four columns fit a phone with no sideways scroll. */
+  .calendar-table { font-size: 13px; }
+  .calendar-table th, .calendar-table td { padding: 6px; }
+  .calendar-table .pos { white-space: normal; }
+  /* Cookie notice: tighter, and clear of the iPhone home bar. */
+  .cookie-notice {
+    font-size: 13.5px; gap: 6px 12px; justify-content: flex-start;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+  }
+  /* Secondary tappables up to size: card summaries and the footer's
+     feed links stood ~16–20px tall. */
+  .event summary { padding: 10px 0; }
+  .site-footer .feeds a { display: inline-block; padding: 7px 2px; }
+  .cal-menu a { padding: 10px 4px; }
+}
+
+/* Narrowest phones: the calendar table's longest single words
+   (Remembrance, proclamation) set a floor just above 320px of
+   content width — one step tighter, and cells may break a word
+   rather than push the page sideways. */
+@media (max-width: 400px) {
+  .calendar-table { font-size: 12.5px; }
+  .calendar-table th, .calendar-table td { padding: 5px; overflow-wrap: anywhere; }
+}
