@@ -158,8 +158,12 @@
     } else {
       place = ev.scope === "us" ? esc(placeName(ev.place)) : esc(ev.country);
     }
+    var cert = certaintyOf(ev);
     var chips = '<span class="chip">' + esc(DATA.meta.categories[ev.category] || ev.category) + "</span>" +
-      '<span class="pill certainty">' + esc(certaintyOf(ev)) + "</span>" +
+      /* Certainty badge display rule (Bill, 2026-12-10): shown only
+         when the end date is not Verified, so the exceptions stand
+         out. Mirrors the generator's py_card rule. */
+      (cert !== "Verified" ? '<span class="pill certainty">' + esc(cert) + "</span>" : "") +
       '<span class="pill level">' + esc(levelOf(ev)) + "</span>" +
       (ev.kind === "observance" ? '<span class="pill observance">Annual observance</span>' : "");
     var applies = ev.appliesTo ? '<div class="applies">Applies to ' + esc(ev.appliesTo) + "</div>" : "";
