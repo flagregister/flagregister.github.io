@@ -19,13 +19,25 @@
  * The homepage HTML is pre-rendered at build time with the default
  * U.S. view's Current and Recent cards; this script re-renders
  * identically on load and takes over from there.
+ *
+ * The filter panel itself — markup and control logic — is the
+ * shared FRPlace component (templates/filter-panel.html +
+ * assets/placefilter.js) that the widget page also runs; this
+ * script supplies the register's places, its initial state
+ * (URL / deep-link / cookie resolution below), and the rendering
+ * (lists, rollups, subscribe feeds) each state change selects.
  */
 (function () {
   "use strict";
   var DATA = window.FLAG_REGISTER_DATA;
-  var state = { scope: "us", place: "", country: "", territory: "",
+  /* The filter state — adopted and driven by the shared
+     FRPlace dialog component (assets/placefilter.js), which
+     owns the filter panel's controls; this script owns the
+     rendering the state selects. state.place is the derived
+     U.S. place for the active scope, synced in render(). */
+  var state = { scope: "us", place: "", usPlace: "", country: "", territory: "",
     category: "", q: "", includeNational: true };
-  var sel = { usPlace: "" }; // the U.S. place selection, kept across scope switches
+  var F = null; // the FRPlace.createFilter instance, built in the init block
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   function fmtDate(iso) {
@@ -525,93 +537,9 @@
       "href", "https://outlook.office.com/calendar/0/addfromweb/" + outlookQuery);
   }
 
-  /* Filter controls. Dropdown contents come from the generator's
-     filter index, built from ALL events — never from the 30-day
-     section windows. One Place selector serves both scopes: states
-     and territories (codes) under United States; countries under
-     International, with the cascading Territory selector under the
-     country (disabled when the country has no subdivisions in the
-     record). */
-  function fillFilters() {
-    var F = DATA.filters || {};
-    var placeSel = document.getElementById("f-place");
-    document.getElementById("f-place-label").textContent =
-      state.scope === "intl" ? "Country / Territory" : "State / Territory";
-    if (state.scope === "intl") {
-      var countries = (F.intl ? F.intl.places : []);
-      if (state.country && countries.indexOf(state.country) === -1) state.country = "";
-      placeSel.innerHTML = '<option value="">All countries</option>' +
-        countries.map(function (p) { return '<option' + (state.country === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
-      placeSel.value = state.country;
-    } else {
-      var places = (F.us ? F.us.places : []);
-      /* The U.S. selection lives in sel.usPlace and is only copied
-         into state.place by render(); read it here directly so the
-         rebuilt dropdown always shows the live selection. (This is
-         what "Use my location" missed: it set sel.usPlace and
-         called fillFilters() before render() had synced
-         state.place, so the rebuilt options marked the stale
-         value and the dropdown stayed on "All states".) A
-         jurisdiction with no records yet — reachable via location
-         or a shared link — is appended so it can still be shown
-         selected instead of leaving the control stale. */
-      var cur = sel.usPlace || "";
-      if (cur && places.indexOf(cur) === -1) places = places.concat([cur]);
-      placeSel.innerHTML = '<option value="">All states</option>' +
-        places.map(function (p) { return '<option' + (cur === p ? " selected" : "") + ' value="' + esc(p) + '">' + esc(p) + "</option>"; }).join("");
-      placeSel.value = cur;
-    }
-    var terrWrap = document.getElementById("terr-wrap");
-    var terrSel = document.getElementById("f-territory");
-    if (state.scope === "intl") {
-      terrWrap.hidden = false;
-      var terrs = (state.country && F.intl && F.intl.territoriesByCountry &&
-        F.intl.territoriesByCountry[state.country]) || [];
-      if (state.territory && terrs.indexOf(state.territory) === -1) state.territory = "";
-      terrSel.disabled = !terrs.length;
-      terrSel.innerHTML = '<option value="">' +
-        (terrs.length ? "All territories" : (state.country ? "No territories in the record" : "Select a country first")) +
-        "</option>" +
-        terrs.map(function (t) { return '<option' + (state.territory === t ? " selected" : "") + ' value="' + esc(t) + '">' + esc(t) + "</option>"; }).join("");
-    } else {
-      terrWrap.hidden = true;
-      /* The territory cascade belongs to International only.
-         Empty the select while the scope is U.S. so the hidden
-         control can never hold a stale territory from the other
-         scope (it is rebuilt from state if the scope switches
-         back). */
-      terrSel.innerHTML = "";
-      terrSel.value = "";
-    }
-    document.getElementById("btn-locate").style.display = state.scope === "us" ? "" : "none";
-    document.querySelectorAll(".scope-switch button").forEach(function (b) {
-      b.setAttribute("aria-pressed", b.getAttribute("data-scope") === state.scope ? "true" : "false");
-    });
-    document.getElementById("f-category").value = state.category;
-    document.getElementById("f-q").value = state.q;
-    document.getElementById("f-nat").checked = state.includeNational;
-  }
-
   function anyFilterActive() {
     return state.scope !== "us" || !!state.place || !!state.country || !!state.territory ||
       !!state.category || !!state.q || !state.includeNational;
-  }
-
-  function renderChrome() {
-    var bits = [state.scope === "intl" ? "International (United States included)" : "United States"];
-    if (state.scope === "intl" && state.country) bits.push(esc(state.country));
-    if (state.scope === "intl" && state.territory) bits.push(esc(state.territory));
-    if (state.scope === "us" && state.place) {
-      bits.push(state.place === "US" ? "nationwide"
-        : esc(placeName(state.place)) + (state.includeNational ? " (including national events)" : " (state orders only)"));
-    }
-    if (state.category) bits.push(esc(DATA.meta.categories[state.category] || state.category));
-    if (state.q) bits.push('search &ldquo;' + esc(state.q) + "&rdquo;");
-    document.getElementById("view-summary").innerHTML =
-      "<strong>Now showing:</strong> " + bits.join(" · ") + ".";
-    document.getElementById("btn-reset").hidden = !anyFilterActive();
-    var natWrap = document.getElementById("nat-wrap");
-    natWrap.hidden = !(state.scope === "us" && state.place && state.place !== "US" && isUSPlace(state.place));
   }
 
   /* URL sync (Phase 2 §4): the filter state lives in the query
@@ -650,31 +578,30 @@
      search text is not. MANUAL changes also write the shared
      location (FRPrefs.setLocation) so a pick here becomes the
      default on the calendar, flag-code, and widget surfaces —
-     userTouched is what distinguishes a manual change from the
-     initial restore render, so a restored or bootstrap-applied
-     view is never re-marked "manual". A view the URL dictated
+     the component's touched flag is what distinguishes a manual
+     change from the initial restore render, so a restored or
+     bootstrap-applied view is never re-marked "manual". A view the URL dictated
      (shared link or deep link) is not the visitor's own context:
      merely viewing it never rewrites the cookie — persisting
      resumes with the visitor's first manual change. (The
      hadFilterParams / deepId flags are assigned in the init
      block below, before the first render, so reading them here
      is safe.) */
-  var userTouched = false;
   var lastSavedPrefs = "";
   function savePrefs() {
     if (!window.FRPrefs) return;
-    if ((hadFilterParams || deepId) && !userTouched) return;
-    var filters = { scope: state.scope, place: sel.usPlace || "",
+    if ((hadFilterParams || deepId) && !F.isTouched()) return;
+    var filters = { scope: state.scope, place: state.usPlace || "",
       country: state.country, territory: state.territory,
       category: state.category, nat: state.includeNational };
     var key = JSON.stringify(filters);
     if (key === lastSavedPrefs) return;
     lastSavedPrefs = key;
     window.FRPrefs.set({ filters: filters });
-    if (!userTouched || !window.FRGeo) return;
+    if (!F.isTouched() || !window.FRGeo) return;
     if (state.scope === "us") {
       window.FRPrefs.setLocation({ country: "us",
-        usState: sel.usPlace || null, source: "manual" });
+        usState: state.usPlace || null, source: "manual" });
     } else if (state.country && window.FRGeo.nameToCode[state.country]) {
       window.FRPrefs.setLocation({
         country: window.FRGeo.nameToCode[state.country],
@@ -683,7 +610,7 @@
   }
 
   function render(first) {
-    state.place = state.scope === "us" ? sel.usPlace : "";
+    state.place = state.scope === "us" ? state.usPlace : "";
     savePrefs();
     var py = pastYearRows();
     renderSection("list-current", DATA.sections.current, "current");
@@ -691,120 +618,7 @@
     renderSection("list-recent", DATA.sections.recent, "recent");
     renderPastYear(py);
     renderSubscribe();
-    renderChrome();
     syncUrl(first);
-  }
-
-  function resetFilters() {
-    userTouched = true;
-    state.scope = "us"; sel.usPlace = ""; state.place = "";
-    state.country = ""; state.territory = ""; state.category = "";
-    state.q = ""; state.includeNational = true;
-    fillFilters(); render();
-  }
-
-  /* The ONE transition for a resolved location — "Use my
-     location" and the shared bootstrap's fr-location event both
-     land here, so a location-driven change can never diverge
-     from a manual scope/place change: every scope-dependent
-     field moves together (scope, the U.S. place, the
-     international country, AND the territory) before the
-     controls are rebuilt and the view renders, so the controls,
-     the rendered list, and — via savePrefs — the saved filters
-     always agree. A resolved location carries no territory
-     (geolocation resolves a country, and for the U.S. a state;
-     nothing finer), so the territory resets to the resolved
-     country's national view, and the other scope's fields are
-     cleared. (This is where Bill's 2026-12-10 bug lived: the
-     geo path set scope + place but left state.country and
-     state.territory holding the previous International pick, so
-     the territory control kept a selection the view had left.)
-     Returns false when the location names no covered country. */
-  function applyLocationView(loc) {
-    if (!loc || !loc.country) return false;
-    if (loc.country === "us") {
-      state.scope = "us";
-      sel.usPlace = loc.usState || "";
-      state.country = "";
-      state.territory = "";
-    } else if (window.FRGeo && window.FRGeo.countryNames[loc.country]) {
-      state.scope = "intl";
-      state.country = window.FRGeo.countryNames[loc.country];
-      state.territory = "";
-    } else {
-      return false;
-    }
-    fillFilters();
-    render();
-    return true;
-  }
-
-  /* "Use my location": browser geolocation matched approximately
-     against state bounding boxes, client-side. It only sets the
-     Place filter; a denial, an unavailable fix, or a point outside
-     the U.S. produces a small inline note and never blocks the
-     page. */
-  var STATE_BBOX = {
-    AL: [30.2, 35.0, -88.5, -84.9], AK: [51.2, 71.4, -179.9, -129.9], AZ: [31.3, 37.0, -114.8, -109.0],
-    AR: [33.0, 36.5, -94.6, -89.6], CA: [32.5, 42.0, -124.4, -114.1], CO: [36.9, 41.0, -109.1, -102.0],
-    CT: [40.9, 42.1, -73.7, -71.8], DE: [38.4, 39.9, -75.8, -75.0], DC: [38.8, 39.0, -77.1, -76.9],
-    FL: [24.4, 31.0, -87.6, -79.8], GA: [30.4, 35.0, -85.6, -80.8], HI: [18.9, 22.2, -161.0, -154.8],
-    ID: [42.0, 49.0, -117.2, -111.0], IL: [36.9, 42.5, -91.5, -87.5], IN: [37.8, 41.8, -88.1, -84.8],
-    IA: [40.4, 43.5, -96.6, -91.1], KS: [37.0, 40.0, -102.1, -94.6], KY: [36.5, 39.2, -89.5, -82.0],
-    LA: [28.9, 33.0, -94.1, -88.9], ME: [43.1, 47.5, -71.1, -66.9], MD: [37.9, 39.7, -79.5, -75.0],
-    MA: [41.2, 42.9, -73.5, -69.9], MI: [41.7, 48.3, -90.4, -82.4], MN: [43.5, 49.4, -97.2, -89.5],
-    MS: [30.2, 35.0, -91.7, -88.1], MO: [35.9, 40.6, -95.8, -89.1], MT: [44.4, 49.0, -116.1, -104.0],
-    NE: [39.9, 43.0, -104.1, -95.3], NV: [35.0, 42.0, -120.0, -114.0], NH: [42.7, 45.3, -72.6, -70.6],
-    NJ: [38.9, 41.4, -75.6, -73.9], NM: [31.3, 37.0, -109.1, -103.0], NY: [40.5, 45.0, -79.8, -71.9],
-    NC: [33.8, 36.6, -84.3, -75.4], ND: [45.9, 49.0, -104.1, -96.6], OH: [38.4, 41.9, -84.8, -80.5],
-    OK: [33.6, 37.0, -103.0, -94.4], OR: [42.0, 46.3, -124.2, -116.5], PA: [39.7, 42.3, -80.5, -74.7],
-    RI: [41.3, 42.0, -71.9, -71.1], SC: [32.0, 35.2, -83.4, -78.5], SD: [42.5, 45.9, -104.1, -96.4],
-    TN: [34.9, 36.7, -90.3, -81.6], TX: [25.8, 36.5, -106.6, -93.5], UT: [37.0, 42.0, -114.1, -109.0],
-    VT: [42.7, 45.0, -73.4, -71.5], VA: [36.5, 39.5, -83.7, -75.2], WA: [45.5, 49.0, -124.7, -116.9],
-    WV: [37.2, 40.6, -82.6, -77.7], WI: [42.5, 47.1, -92.9, -86.8], WY: [40.9, 45.0, -111.1, -104.0],
-    AS: [-14.4, -14.2, -170.8, -169.4], GU: [13.2, 13.7, 144.6, 145.0], MP: [14.0, 20.6, 144.9, 146.1],
-    PR: [17.9, 18.5, -67.3, -65.6], VI: [17.6, 18.4, -65.1, -64.6]
-  };
-  function locate() {
-    var note = document.getElementById("locate-note");
-    function say(msg) { note.textContent = msg; note.hidden = false; }
-    if (!("geolocation" in navigator)) { say("Location is not available in this browser — pick a state from the list."); return; }
-    navigator.geolocation.getCurrentPosition(function (pos) {
-      var lat = pos.coords.latitude, lng = pos.coords.longitude;
-      /* The shared resolver (prefs.js) is canonical; the local
-         table below is the fallback if the helper failed to load. */
-      var resolved = (window.FRGeo && window.FRGeo.resolveCoordinates)
-        ? window.FRGeo.resolveCoordinates(lat, lng) : null;
-      if (!resolved) {
-        var found = "";
-        Object.keys(STATE_BBOX).forEach(function (code) {
-          var b = STATE_BBOX[code];
-          if (lat >= b[0] && lat <= b[1] && lng >= b[2] && lng <= b[3]) found = code;
-        });
-        if (found) resolved = { country: "us", usState: found };
-      }
-      if (!resolved || !applyLocationView(resolved)) {
-        say("That location is outside the United States in the record — pick a state from the list.");
-        return;
-      }
-      userTouched = true;
-      /* The shared location is written AFTER the view transition:
-         the render above already saved the reconciled filters,
-         and writing the geo location last keeps the cookie's
-         source "geo" — savePrefs' own setLocation pass would
-         otherwise re-mark it "manual" — with geography identical
-         to what the controls now show. */
-      if (window.FRPrefs) {
-        window.FRPrefs.setLocation({ country: resolved.country,
-          usState: resolved.usState || null, source: "geo" }, { attempted: true });
-      }
-      say("Showing " + (resolved.country === "us" && resolved.usState
-        ? placeName(resolved.usState)
-        : (window.FRGeo ? window.FRGeo.countryNames[resolved.country] : resolved.country)) +
-        " — set from your approximate location.");
-    }, function () {
-      say("Location was not shared — pick a state from the list.");
-    }, { timeout: 8000 });
   }
 
   /* Card actions: Copy notice and Add to calendar, wired by
@@ -886,7 +700,7 @@
     var btn = e.target.closest ? e.target.closest("[data-act]") : null;
     if (!btn) return;
     var act = btn.getAttribute("data-act");
-    if (act === "reset") { resetFilters(); return; }
+    if (act === "reset") { F.reset(); return; }
     var ev = findEvent(btn.getAttribute("data-ev") || "");
     if (!ev) return;
     if (act === "copy") {
@@ -924,40 +738,10 @@
     }
   });
 
-  /* Wiring */
-  document.querySelectorAll(".scope-switch button").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      if (state.scope !== btn.getAttribute("data-scope")) {
-        userTouched = true;
-        state.scope = btn.getAttribute("data-scope");
-        fillFilters(); render();
-      }
-    });
-  });
-  document.getElementById("f-place").addEventListener("change", function (e) {
-    userTouched = true;
-    if (state.scope === "intl") { state.country = e.target.value; state.territory = ""; }
-    else { sel.usPlace = e.target.value; }
-    fillFilters(); render();
-  });
-  document.getElementById("f-territory").addEventListener("change", function (e) { userTouched = true; state.territory = e.target.value; render(); });
-  document.getElementById("f-nat").addEventListener("change", function (e) { userTouched = true; state.includeNational = e.target.checked; render(); });
-  document.getElementById("f-category").addEventListener("change", function (e) { userTouched = true; state.category = e.target.value; render(); });
-  document.getElementById("f-q").addEventListener("input", function (e) { userTouched = true; state.q = e.target.value; render(); });
-  document.getElementById("btn-reset").addEventListener("click", resetFilters);
-  document.getElementById("btn-locate").addEventListener("click", locate);
-  document.getElementById("btn-more").addEventListener("click", function () {
-    var d = document.getElementById("more-drawer");
-    var open = d.hidden;
-    d.hidden = !open;
-    this.setAttribute("aria-expanded", open ? "true" : "false");
-  });
-  document.getElementById("btn-subscribe").addEventListener("click", function () {
-    var p = document.getElementById("sub-popover");
-    var open = p.hidden;
-    p.hidden = !open;
-    this.setAttribute("aria-expanded", open ? "true" : "false");
-  });
+  /* The filter controls are wired by the FRPlace component
+     (it owns the panel); what remains here is the Escape
+     handling for the transient layers and the Subscribe
+     popover's copy buttons. */
   /* Escape closes the transient layers — the Subscribe popover,
      the More-filters drawer, and any open Add-to-calendar menu —
      and returns focus to the control that opened the layer
@@ -1012,7 +796,7 @@
       if (params.get(k) !== null) hadFilterParams = true;
     });
     if (params.get("scope") === "intl") state.scope = "intl";
-    if (params.get("state")) sel.usPlace = params.get("state");
+    if (params.get("state")) state.usPlace = params.get("state");
     if (params.get("country")) state.country = params.get("country");
     if (params.get("territory")) state.territory = params.get("territory");
     if (params.get("category")) state.category = params.get("category");
@@ -1057,40 +841,63 @@
       ? window.FRGeo.countryNames[prefs.country] : null;
     if (locName && prefs.country === "us") {
       state.scope = "us";
-      sel.usPlace = prefs.usState || "";
+      state.usPlace = prefs.usState || "";
       state.country = "";
       state.territory = "";
     } else if (locName) {
       state.scope = "intl";
       state.country = locName;
-      sel.usPlace = "";
+      state.usPlace = "";
       state.territory = (saved.scope === "intl" && saved.country === locName)
         ? (saved.territory || "") : "";
     } else {
       if (saved.scope === "intl") state.scope = "intl";
-      if (saved.place) sel.usPlace = saved.place;
+      if (saved.place) state.usPlace = saved.place;
       if (saved.country) state.country = saved.country;
       if (saved.territory) state.territory = saved.territory;
     }
   }
-  if (state.category || state.q) {
-    document.getElementById("more-drawer").hidden = false;
-    document.getElementById("btn-more").setAttribute("aria-expanded", "true");
-  }
-  fillFilters();
+  /* Build the shared dialog component over the state resolved
+     above: it fills the controls (opening the More-filters
+     drawer first when a restored category/search calls for
+     it), wires them, and reports every change back here for
+     rendering and persistence. A "locate" change additionally
+     writes the shared location with source "geo" AFTER the
+     render — the render's own savePrefs pass would otherwise
+     re-mark it "manual" — exactly as the hand-rolled locate
+     this replaces always did. */
+  F = window.FRPlace.createFilter({
+    places: {
+      us: ((DATA.filters && DATA.filters.us && DATA.filters.us.places) || [])
+        .map(function (c) { return { code: c }; }),
+      intlCountries: (DATA.filters && DATA.filters.intl && DATA.filters.intl.places) || [],
+      territoriesByCountry: (DATA.filters && DATA.filters.intl &&
+        DATA.filters.intl.territoriesByCountry) || {}
+    },
+    features: { nat: true, more: true, subscribe: true },
+    allowAllUs: true, allowAllIntl: true, defaultUsPlace: "",
+    initial: state,
+    placeName: placeName,
+    categoryLabel: function (k) { return DATA.meta.categories[k] || k; },
+    onChange: function (st, reason, extra) {
+      render();
+      if (reason === "locate" && extra && extra.loc && window.FRPrefs) {
+        window.FRPrefs.setLocation({ country: extra.loc.country,
+          usState: extra.loc.usState || null, source: "geo" }, { attempted: true });
+      }
+    }
+  });
   render(true);
   /* Location bootstrap (amended Change 4): when the shared
      bootstrap resolves a first-visit location, apply it here —
      unless the URL spoke (parameters or a deep link) or the
      visitor has already taken the controls. */
   window.addEventListener("fr-location", function (e) {
-    if (hadFilterParams || deepId || userTouched) return;
-    /* The same single transition "Use my location" takes, so a
-       bootstrap-resolved location reconciles every control too
-       (this handler's U.S. branch used to leave the previous
-       country/territory standing in state, exactly as the geo
-       button's path did). */
-    applyLocationView((e && e.detail) || {});
+    if (hadFilterParams || deepId || F.isTouched()) return;
+    /* The component's single location transition — the same
+       one "Use my location" takes — so a bootstrap-resolved
+       location reconciles every control too. */
+    F.applyLocation((e && e.detail) || {});
   });
   if (deepId) {
     var nodes = document.querySelectorAll('[data-ev="' + deepId + '"]');

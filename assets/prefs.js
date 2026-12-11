@@ -280,70 +280,6 @@
     firstVisitLocate();
   }
 
-  /* ---- country switcher (Calendar & Flag Code pages) ----
-   * Markup convention: links with [data-country-btn="us|ca|au|gb|
-   * nz"] and sections with [data-country-section="<code>"].
-   * Resolution: ?country= param -> cookie -> timezone (provisional,
-   * until the bootstrap's geo result arrives) -> "us". A manual
-   * switch goes through setLocation (source "manual") and updates
-   * the URL (?country=, via replaceState) immediately. Without
-   * JavaScript every section simply stays visible. */
-  function initSwitcher() {
-    var btns = document.querySelectorAll("[data-country-btn]");
-    var sections = document.querySelectorAll("[data-country-section]");
-    if (!btns.length || !sections.length) return;
-    var manual = false;
-    var urlCountry = "";
-    try {
-      var q = new URLSearchParams(window.location.search || "").get("country");
-      if (q && COUNTRY_CODES.indexOf(q) !== -1) urlCountry = q;
-    } catch (e) { urlCountry = ""; }
-    var chosen = urlCountry || "";
-    if (!chosen) {
-      var saved = FRPrefs.get().country;
-      if (saved && COUNTRY_CODES.indexOf(saved) !== -1) chosen = saved;
-    }
-    if (!chosen) chosen = countryFromTimezone();
-    function apply(code, push) {
-      sections.forEach(function (s) {
-        s.hidden = s.getAttribute("data-country-section") !== code;
-      });
-      btns.forEach(function (b) {
-        /* Links, not toggle buttons: the active country is marked
-           with aria-current (aria-pressed is not allowed on links —
-           axe aria-allowed-attr, 2026-12-10). */
-        var on = b.getAttribute("data-country-btn") === code;
-        if (on) b.setAttribute("aria-current", "true");
-        else b.removeAttribute("aria-current");
-      });
-      if (push && window.history && window.history.replaceState) {
-        var p = new URLSearchParams(window.location.search || "");
-        p.set("country", code);
-        window.history.replaceState(null, "", "?" + p.toString());
-      }
-    }
-    btns.forEach(function (b) {
-      b.addEventListener("click", function (e) {
-        e.preventDefault();
-        manual = true;
-        var code = b.getAttribute("data-country-btn");
-        var cur = FRPrefs.get();
-        FRPrefs.setLocation({
-          country: code,
-          usState: code === "us" ? (cur.usState || null) : null,
-          source: "manual"
-        });
-        apply(code, true);
-      });
-    });
-    window.addEventListener("fr-location", function (e) {
-      if (manual || urlCountry) return;
-      var c = e.detail && e.detail.country;
-      if (c && COUNTRY_CODES.indexOf(c) !== -1) apply(c, false);
-    });
-    apply(chosen, false);
-  }
-
   /* ---- cookie notice ----
    * Disclosure, not a consent wall: a slim bar shown on first visit
    * (until dismissed — the dismissal is remembered in the cookie
@@ -394,7 +330,11 @@
   }
 
   function init() {
-    initSwitcher();
+    /* The country switcher that used to live here moved to
+       assets/placefilter.js (FRPlace.initCountrySwitcher) — it
+       is the same shared place-selection code the register and
+       widget dialogs run, and it still writes through
+       FRPrefs.setLocation below. */
     initNotice();
     initClearButton();
     bootstrapLocation();

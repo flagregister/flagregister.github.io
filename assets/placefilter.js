@@ -1,0 +1,532 @@
+/* Flag Register — the ONE place-selection implementation
+ * (Bill, 2026-12-10: the filter dialog is edited once and the
+ * edit lands on every page that offers place selection).
+ *
+ * This module owns place/country selection state for every
+ * surface:
+ *
+ *   - createFilter() — the full filter dialog. The register
+ *     page's filter panel and the widget page's place selector
+ *     are the SAME component: both pages render the one
+ *     generator partial (templates/filter-panel.html, via
+ *     filter_panel_html() in generate.py) and run this code.
+ *     The widget page's variant omits the "More filters" drawer
+ *     (Bill's stated exception) and the two controls that filter
+ *     the register's event list rather than choose a place —
+ *     the national-events toggle and the Subscribe popover;
+ *     every other control (Scope switch, Place select, Territory
+ *     cascade, Use my location, Reset, the locate note, and the
+ *     "Now showing" line) is the register's own, behaving the
+ *     register's way.
+ *
+ *   - initCountrySwitcher() — the Calendar and Flag Code pages'
+ *     country switcher: a country-only binding over the same
+ *     core state functions and the same persistence writer
+ *     (FRPrefs.setLocation). Its UI is unchanged — five country
+ *     links and per-country sections — and its precedence is
+ *     unchanged: URL ?country= first, then the saved cookie
+ *     location, then the timezone-inferred country.
+ *
+ * Selection state lives in ONE vocabulary everywhere:
+ *   scope     "us" | "intl"
+ *   usPlace   U.S. jurisdiction code ("IL", "US" = nationwide,
+ *             "" = all states — register only; the widget page
+ *             always names one place, its default is "US")
+ *   country   a country name ("Canada"), "" = all (register)
+ *   territory a territory name within the country, "" = the
+ *             country's national / all-territories view
+ *
+ * THE GOVERNING RECONCILIATION RULE (Bill, 2026-12-10) is
+ * implemented here and in FRPrefs.setLocation, nowhere else:
+ * U.S. scope ⇒ the territory control is hidden and emptied and
+ * no territory value rides along in the saved state; a
+ * territory belongs to its country — changing country clears
+ * it in the same transition; a resolved location carries no
+ * territory, so landing anywhere (Use my location, the shared
+ * bootstrap's fr-location event) resets the territory to the
+ * resolved country's national view and clears the other
+ * scope's fields. The register's per-scope memory is preserved:
+ * switching scope by hand keeps each scope's last selection in
+ * the page state (the cookie, via setLocation, always carries
+ * the reconciled values for the ACTIVE scope).
+ *
+ * Persistence goes through assets/prefs.js: FRPrefs.setLocation
+ * is the one writer of the shared location, and each page's own
+ * onChange handler writes its filter/widget keys from the same
+ * state object, so a selection made anywhere is the selection
+ * every other page opens on.
+ */
+(function () {
+  "use strict";
+
+  function blankState() {
+    return { scope: "us", usPlace: "", country: "", territory: "",
+      category: "", q: "", includeNational: true };
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  /* The single transition for a resolved location, shared by
+     every surface that applies one (the dialog's Use-my-location
+     button and fr-location handlers): scope, the U.S. place,
+     the international country, AND the territory move together;
+     a location carries no territory, so the territory resets
+     to the resolved country's national view and the other
+     scope's fields are cleared. Returns false when the location
+     names no covered country. (This is the transition whose
+     absence in the register's old geo path left a stale
+     territory standing — Bill's 2026-12-10 bug.) */
+  function applyLocationToState(state, loc, defaultUsPlace) {
+    if (!loc || !loc.country) return false;
+    if (loc.country === "us") {
+      state.scope = "us";
+      state.usPlace = loc.usState || defaultUsPlace;
+      state.country = "";
+      state.territory = "";
+    } else if (window.FRGeo && window.FRGeo.countryNames[loc.country]) {
+      state.scope = "intl";
+      state.country = window.FRGeo.countryNames[loc.country];
+      state.territory = "";
+    } else {
+      return false;
+    }
+    return true;
+  }
+
+  /* U.S. state bounding boxes [latMin, latMax, lngMin, lngMax] —
+     the fallback resolver for Use my location; the canonical
+     resolver is FRGeo.resolveCoordinates in assets/prefs.js,
+     which this code always prefers. */
+  var STATE_BBOX = {
+    AL: [30.2, 35.0, -88.5, -84.9], AK: [51.2, 71.4, -179.9, -129.9], AZ: [31.3, 37.0, -114.8, -109.0],
+    AR: [33.0, 36.5, -94.6, -89.6], CA: [32.5, 42.0, -124.4, -114.1], CO: [36.9, 41.0, -109.1, -102.0],
+    CT: [40.9, 42.1, -73.7, -71.8], DE: [38.4, 39.9, -75.8, -75.0], DC: [38.8, 39.0, -77.1, -76.9],
+    FL: [24.4, 31.0, -87.6, -79.8], GA: [30.4, 35.0, -85.6, -80.8], HI: [18.9, 22.2, -161.0, -154.8],
+    ID: [42.0, 49.0, -117.2, -111.0], IL: [36.9, 42.5, -91.5, -87.5], IN: [37.8, 41.8, -88.1, -84.8],
+    IA: [40.4, 43.5, -96.6, -91.1], KS: [37.0, 40.0, -102.1, -94.6], KY: [36.5, 39.2, -89.5, -82.0],
+    LA: [28.9, 33.0, -94.1, -88.9], ME: [43.1, 47.5, -71.1, -66.9], MD: [37.9, 39.7, -79.5, -75.0],
+    MA: [41.2, 42.9, -73.5, -69.9], MI: [41.7, 48.3, -90.4, -82.4], MN: [43.5, 49.4, -97.2, -89.5],
+    MS: [30.2, 35.0, -91.7, -88.1], MO: [35.9, 40.6, -95.8, -89.1], MT: [44.4, 49.0, -116.1, -104.0],
+    NE: [39.9, 43.0, -104.1, -95.3], NV: [35.0, 42.0, -120.0, -114.0], NH: [42.7, 45.3, -72.6, -70.6],
+    NJ: [38.9, 41.4, -75.6, -73.9], NM: [31.3, 37.0, -109.1, -103.0], NY: [40.5, 45.0, -79.8, -71.9],
+    NC: [33.8, 36.6, -84.3, -75.4], ND: [45.9, 49.0, -104.1, -96.6], OH: [38.4, 41.9, -84.8, -80.5],
+    OK: [33.6, 37.0, -103.0, -94.4], OR: [42.0, 46.3, -124.2, -116.5], PA: [39.7, 42.3, -80.5, -74.7],
+    RI: [41.3, 42.0, -71.9, -71.1], SC: [32.0, 35.2, -83.4, -78.5], SD: [42.5, 45.9, -104.1, -96.4],
+    TN: [34.9, 36.7, -90.3, -81.6], TX: [25.8, 36.5, -106.6, -93.5], UT: [37.0, 42.0, -114.1, -109.0],
+    VT: [42.7, 45.0, -73.4, -71.5], VA: [36.5, 39.5, -83.7, -75.2], WA: [45.5, 49.0, -124.7, -116.9],
+    WV: [37.2, 40.6, -82.6, -77.7], WI: [42.5, 47.1, -92.9, -86.8], WY: [40.9, 45.0, -111.1, -104.0],
+    AS: [-14.4, -14.2, -170.8, -169.4], GU: [13.2, 13.7, 144.6, 145.0], MP: [14.0, 20.6, 144.9, 146.1],
+    PR: [17.9, 18.5, -67.3, -65.6], VI: [17.6, 18.4, -65.1, -64.6]
+  };
+
+  /* ================= the full filter dialog =================
+   *
+   * config:
+   *   places: { us: [{code, name}], intlCountries: [names],
+   *             territoriesByCountry: { name: [names] } }
+   *   features: { nat, more, subscribe } — which of the
+   *     register's list controls this page's panel carries
+   *   allowAllUs / allowAllIntl — offer the "" all-places
+   *     option (register) or always name one place (widget)
+   *   defaultUsPlace — the U.S. place a reset / a country-level
+   *     location lands on ("" register, "US" widget)
+   *   territoryNationalLabel — optional fn(country) naming the
+   *     "" territory option (widget: "<Country> — national";
+   *     register default: "All territories" and its kin)
+   *   initial — the state object to adopt (the page resolves
+   *     URL / cookie / deep-link precedence into it first)
+   *   placeName(code), categoryLabel(key) — display lookups
+   *   onChange(state, reason, extra) — reason is "manual",
+   *     "reset", "locate" (extra.loc is the resolved location),
+   *     "location" (applyLocation), or "program" (setSelection);
+   *     the page renders and persists from it.
+   */
+  function createFilter(config) {
+    var state = config.initial || blankState();
+    if (state.scope !== "intl") state.scope = "us";
+    ["usPlace", "country", "territory", "category", "q"].forEach(function (k) {
+      if (typeof state[k] !== "string") state[k] = "";
+    });
+    if (typeof state.includeNational !== "boolean") state.includeNational = true;
+    var features = config.features || {};
+    var places = config.places || { us: [], intlCountries: [], territoriesByCountry: {} };
+    var defaultUsPlace = config.defaultUsPlace || "";
+    var touched = false;
+
+    function el(id) { return document.getElementById(id); }
+    function territoriesFor(country) {
+      return (places.territoriesByCountry || {})[country] || [];
+    }
+    function usCodes() { return places.us.map(function (p) { return p.code; }); }
+    function emit(reason, extra) {
+      if (config.onChange) config.onChange(state, reason, extra);
+    }
+
+    /* Fill the controls from the state — the register's own
+       fill, shared verbatim: one Place selector serves both
+       scopes (jurisdiction codes under United States; country
+       names under International), with the cascading Territory
+       selector under the country. Under U.S. scope the
+       territory control is hidden AND emptied, so it can never
+       hold a stale territory from the other scope; it is
+       rebuilt from the state if the scope switches back. */
+    function fill() {
+      var placeSel = el("f-place");
+      el("f-place-label").textContent =
+        state.scope === "intl" ? "Country / Territory" : "State / Territory";
+      if (state.scope === "intl") {
+        var countries = places.intlCountries.slice();
+        if (!state.country || countries.indexOf(state.country) === -1) {
+          /* The register's "" (all countries) is a real option;
+             a page that must name one place (the widget) lands
+             on its first country instead — the old widget picker
+             opened International on Canada the same way. */
+          state.country = config.allowAllIntl ? "" : (countries[0] || "");
+        }
+        placeSel.innerHTML = (config.allowAllIntl ? '<option value="">All countries</option>' : "") +
+          countries.map(function (p) {
+            return "<option" + (state.country === p ? " selected" : "") +
+              ' value="' + esc(p) + '">' + esc(p) + "</option>";
+          }).join("");
+        placeSel.value = state.country;
+      } else {
+        /* A jurisdiction with no records yet — reachable via
+           location or a shared link — is appended so it can
+           still be shown selected instead of leaving the
+           control stale. */
+        var codes = usCodes();
+        var cur = state.usPlace || "";
+        if (!config.allowAllUs && codes.indexOf(cur) === -1) {
+          cur = defaultUsPlace;
+          state.usPlace = cur;
+        }
+        if (cur && codes.indexOf(cur) === -1) codes = codes.concat([cur]);
+        placeSel.innerHTML = (config.allowAllUs ? '<option value="">All states</option>' : "") +
+          codes.map(function (p) {
+            return "<option" + (cur === p ? " selected" : "") +
+              ' value="' + esc(p) + '">' + esc(p) + "</option>";
+          }).join("");
+        placeSel.value = cur;
+      }
+      var terrWrap = el("terr-wrap");
+      var terrSel = el("f-territory");
+      if (state.scope === "intl") {
+        terrWrap.hidden = false;
+        var terrs = territoriesFor(state.country);
+        if (state.territory && terrs.indexOf(state.territory) === -1) state.territory = "";
+        if (config.territoryNationalLabel) {
+          terrSel.disabled = false;
+          terrSel.innerHTML = '<option value="">' +
+            esc(config.territoryNationalLabel(state.country)) + "</option>" +
+            terrs.map(function (t) {
+              return "<option" + (state.territory === t ? " selected" : "") +
+                ' value="' + esc(t) + '">' + esc(t) + "</option>";
+            }).join("");
+        } else {
+          terrSel.disabled = !terrs.length;
+          terrSel.innerHTML = '<option value="">' +
+            (terrs.length ? "All territories"
+              : (state.country ? "No territories in the record" : "Select a country first")) +
+            "</option>" +
+            terrs.map(function (t) {
+              return "<option" + (state.territory === t ? " selected" : "") +
+                ' value="' + esc(t) + '">' + esc(t) + "</option>";
+            }).join("");
+        }
+        terrSel.value = state.territory;
+      } else {
+        terrWrap.hidden = true;
+        terrSel.innerHTML = "";
+        terrSel.value = "";
+      }
+      el("btn-locate").style.display = state.scope === "us" ? "" : "none";
+      Array.prototype.forEach.call(document.querySelectorAll(".scope-switch button"), function (b) {
+        b.setAttribute("aria-pressed", b.getAttribute("data-scope") === state.scope ? "true" : "false");
+      });
+      if (features.more) {
+        el("f-category").value = state.category;
+        el("f-q").value = state.q;
+      }
+      if (features.nat) el("f-nat").checked = state.includeNational;
+      chrome();
+    }
+
+    function anyFilterActive() {
+      return state.scope !== "us" ||
+        !!(state.usPlace && state.usPlace !== defaultUsPlace) ||
+        !!state.country || !!state.territory ||
+        (features.more && (!!state.category || !!state.q)) ||
+        (features.nat && !state.includeNational);
+    }
+
+    /* The panel's chrome: the "Now showing" line, the Reset
+       button's visibility, and the national-events row's
+       visibility — one rendering of the state, both pages. */
+    function chrome() {
+      var bits = [state.scope === "intl" ? "International (United States included)" : "United States"];
+      if (state.scope === "intl" && state.country) bits.push(esc(state.country));
+      if (state.scope === "intl" && state.territory) bits.push(esc(state.territory));
+      if (state.scope === "us" && state.usPlace) {
+        bits.push(state.usPlace === "US" ? "nationwide"
+          : esc(config.placeName(state.usPlace)) +
+            (features.nat
+              ? (state.includeNational ? " (including national events)" : " (state orders only)")
+              : ""));
+      }
+      if (features.more && state.category) bits.push(esc(config.categoryLabel(state.category)));
+      if (features.more && state.q) bits.push('search &ldquo;' + esc(state.q) + "&rdquo;");
+      el("view-summary").innerHTML = "<strong>Now showing:</strong> " + bits.join(" · ") + ".";
+      el("btn-reset").hidden = !anyFilterActive();
+      if (features.nat) {
+        el("nat-wrap").hidden = !(state.scope === "us" && state.usPlace &&
+          state.usPlace !== "US" && usCodes().indexOf(state.usPlace) !== -1);
+      }
+    }
+
+    function reset() {
+      touched = true;
+      state.scope = "us";
+      state.usPlace = defaultUsPlace;
+      state.country = "";
+      state.territory = "";
+      state.category = "";
+      state.q = "";
+      state.includeNational = true;
+      fill();
+      emit("reset");
+    }
+
+    /* Apply a whole selection at once (a page's own resolution
+       of the shared state — the widget picker's opening pick,
+       an fr-location follow). The territory is reconciled
+       against the country in the same transition. */
+    function setSelection(sel, reason) {
+      if (!sel) return false;
+      state.scope = sel.scope === "intl" ? "intl" : "us";
+      if (typeof sel.usPlace === "string") state.usPlace = sel.usPlace;
+      if (typeof sel.country === "string") state.country = sel.country;
+      if (typeof sel.territory === "string") state.territory = sel.territory;
+      fill();
+      emit(reason || "program");
+      return true;
+    }
+
+    function applyLocation(loc) {
+      if (!applyLocationToState(state, loc, defaultUsPlace)) return false;
+      fill();
+      emit("location", { loc: loc });
+      return true;
+    }
+
+    /* "Use my location": browser geolocation matched
+       approximately against bounding boxes, client-side. It
+       only sets the Place selection; a denial, an unavailable
+       fix, or a point outside the covered record produces a
+       small inline note and never blocks the page. */
+    function locate() {
+      var note = el("locate-note");
+      function say(msg) { note.textContent = msg; note.hidden = false; }
+      if (!("geolocation" in navigator)) {
+        say("Location is not available in this browser — pick a state from the list.");
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        var lat = pos.coords.latitude, lng = pos.coords.longitude;
+        var resolved = (window.FRGeo && window.FRGeo.resolveCoordinates)
+          ? window.FRGeo.resolveCoordinates(lat, lng) : null;
+        if (!resolved) {
+          var found = "";
+          Object.keys(STATE_BBOX).forEach(function (code) {
+            var b = STATE_BBOX[code];
+            if (lat >= b[0] && lat <= b[1] && lng >= b[2] && lng <= b[3]) found = code;
+          });
+          if (found) resolved = { country: "us", usState: found };
+        }
+        if (!resolved || !applyLocationToState(state, resolved, defaultUsPlace)) {
+          say("That location is outside the United States in the record — pick a state from the list.");
+          return;
+        }
+        touched = true;
+        fill();
+        say("Showing " + (resolved.country === "us" && resolved.usState
+          ? config.placeName(resolved.usState)
+          : (window.FRGeo ? window.FRGeo.countryNames[resolved.country] : resolved.country)) +
+          " — set from your approximate location.");
+        emit("locate", { loc: resolved });
+      }, function () {
+        say("Location was not shared — pick a state from the list.");
+      }, { timeout: 8000 });
+    }
+
+    /* ---- wiring ---- */
+    Array.prototype.forEach.call(document.querySelectorAll(".scope-switch button"), function (btn) {
+      btn.addEventListener("click", function () {
+        if (state.scope !== btn.getAttribute("data-scope")) {
+          touched = true;
+          state.scope = btn.getAttribute("data-scope");
+          fill();
+          emit("manual");
+        }
+      });
+    });
+    el("f-place").addEventListener("change", function (e) {
+      touched = true;
+      if (state.scope === "intl") { state.country = e.target.value; state.territory = ""; }
+      else { state.usPlace = e.target.value; }
+      fill();
+      emit("manual");
+    });
+    el("f-territory").addEventListener("change", function (e) {
+      touched = true;
+      state.territory = e.target.value;
+      chrome();
+      emit("manual");
+    });
+    if (features.nat) {
+      el("f-nat").addEventListener("change", function (e) {
+        touched = true;
+        state.includeNational = e.target.checked;
+        chrome();
+        emit("manual");
+      });
+    }
+    if (features.more) {
+      el("f-category").addEventListener("change", function (e) {
+        touched = true;
+        state.category = e.target.value;
+        chrome();
+        emit("manual");
+      });
+      el("f-q").addEventListener("input", function (e) {
+        touched = true;
+        state.q = e.target.value;
+        chrome();
+        emit("manual");
+      });
+      el("btn-more").addEventListener("click", function () {
+        var d = el("more-drawer");
+        var open = d.hidden;
+        d.hidden = !open;
+        this.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      if (state.category || state.q) {
+        el("more-drawer").hidden = false;
+        el("btn-more").setAttribute("aria-expanded", "true");
+      }
+    }
+    if (features.subscribe) {
+      el("btn-subscribe").addEventListener("click", function () {
+        var p = el("sub-popover");
+        var open = p.hidden;
+        p.hidden = !open;
+        this.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    }
+    el("btn-reset").addEventListener("click", reset);
+    el("btn-locate").addEventListener("click", locate);
+
+    fill();
+
+    return {
+      state: state,
+      fill: fill,
+      chrome: chrome,
+      reset: reset,
+      locate: locate,
+      applyLocation: applyLocation,
+      setSelection: setSelection,
+      isTouched: function () { return touched; },
+      markTouched: function () { touched = true; }
+    };
+  }
+
+  /* ============ the country-only picker ============
+   * Calendar & Flag Code pages: the dialog's filter block
+   * simplified to one control — a labeled Country dropdown,
+   * <select data-country-select> inside the shared filter-panel
+   * markup — over sections marked [data-country-section]. The
+   * country list is read from the dropdown's own options, which
+   * the generator builds from the same country data as the
+   * sections, so a newly covered country needs no code change
+   * here. Resolution: ?country= param -> cookie -> timezone
+   * (provisional, until the bootstrap's geo result arrives) ->
+   * the first option. A manual change applies immediately and
+   * goes through the shared writer, FRPrefs.setLocation
+   * (source "manual") — which is where the territory rule is
+   * enforced for the saved state: the register's territory
+   * survives only while the saved country is unchanged — and
+   * updates the URL (?country=, via replaceState) immediately.
+   * Without JavaScript every section simply stays visible. */
+  function initCountrySwitcher() {
+    if (!window.FRPrefs || !window.FRGeo) return;
+    var sel = document.querySelector("[data-country-select]");
+    var sections = document.querySelectorAll("[data-country-section]");
+    if (!sel || !sections.length) return;
+    var COUNTRY_CODES = [];
+    for (var i = 0; i < sel.options.length; i++) {
+      COUNTRY_CODES.push(sel.options[i].value);
+    }
+    if (!COUNTRY_CODES.length) return;
+    var manual = false;
+    var urlCountry = "";
+    try {
+      var q = new URLSearchParams(window.location.search || "").get("country");
+      if (q && COUNTRY_CODES.indexOf(q) !== -1) urlCountry = q;
+    } catch (e) { urlCountry = ""; }
+    var chosen = urlCountry || "";
+    if (!chosen) {
+      var saved = window.FRPrefs.get().country;
+      if (saved && COUNTRY_CODES.indexOf(saved) !== -1) chosen = saved;
+    }
+    if (!chosen) chosen = window.FRGeo.countryFromTimezone();
+    if (COUNTRY_CODES.indexOf(chosen) === -1) chosen = COUNTRY_CODES[0];
+    function apply(code, push) {
+      sections.forEach(function (s) {
+        s.hidden = s.getAttribute("data-country-section") !== code;
+      });
+      sel.value = code;
+      if (push && window.history && window.history.replaceState) {
+        var p = new URLSearchParams(window.location.search || "");
+        p.set("country", code);
+        window.history.replaceState(null, "", "?" + p.toString());
+      }
+    }
+    sel.addEventListener("change", function () {
+      manual = true;
+      var code = sel.value;
+      var cur = window.FRPrefs.get();
+      window.FRPrefs.setLocation({
+        country: code,
+        usState: code === "us" ? (cur.usState || null) : null,
+        source: "manual"
+      });
+      apply(code, true);
+    });
+    window.addEventListener("fr-location", function (e) {
+      if (manual || urlCountry) return;
+      var c = e.detail && e.detail.country;
+      if (c && COUNTRY_CODES.indexOf(c) !== -1) apply(c, false);
+    });
+    apply(chosen, false);
+  }
+
+  window.FRPlace = {
+    createFilter: createFilter,
+    initCountrySwitcher: initCountrySwitcher,
+    applyLocationToState: applyLocationToState,
+    blankState: blankState
+  };
+
+  /* The country switcher auto-runs on the pages that carry it
+     (Calendar, Flag Code); the dialog pages create their filter
+     explicitly. */
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initCountrySwitcher);
+  } else {
+    initCountrySwitcher();
+  }
+})();

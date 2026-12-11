@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://flagregister.com/flag-code.html">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/svg+xml" href="assets/mark-c.svg">
-<link rel="stylesheet" href="assets/style.css?v=ea8293d994">
+<link rel="stylesheet" href="assets/style.css?v=992214c1b3">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -42,7 +42,20 @@
 
     <p>Every country the Register covers keeps its flag rules differently — a statute in the United States and New Zealand, published government rules in Canada and Australia, custom and guidance in the United Kingdom. Choose a country to read its rules; the United States is shown first.</p>
 
-    <nav class="country-switch" aria-label="Country"><a class="cs-btn" href="?country=us" data-country-btn="us">United States</a><a class="cs-btn" href="?country=ca" data-country-btn="ca">Canada</a><a class="cs-btn" href="?country=au" data-country-btn="au">Australia</a><a class="cs-btn" href="?country=gb" data-country-btn="gb">United Kingdom</a><a class="cs-btn" href="?country=nz" data-country-btn="nz">New Zealand</a></nav>
+    <div class="filter-panel">
+      <div class="controls filter-row">
+        <div class="control">
+          <label for="f-country-switch">Country</label>
+          <select id="f-country-switch" data-country-select>
+            <option value="us">United States</option>
+            <option value="ca">Canada</option>
+            <option value="au">Australia</option>
+            <option value="gb">United Kingdom</option>
+            <option value="nz">New Zealand</option>
+          </select>
+        </div>
+      </div>
+    </div>
 
     <section class="country-section" data-country-section="us" id="code-us">
     <h2>United States</h2>
@@ -222,6 +235,7 @@
     <p>Flag Register — every lowering, on the record. Register current as of December 10, 2026.</p>
   </div>
 </footer>
-<script src="assets/prefs.js?v=79bb05ebfc"></script>
+<script src="assets/prefs.js?v=ebe6c9a07f"></script>
+<script src="assets/placefilter.js?v=c978d91ac7"></script>
 </body>
 </html>

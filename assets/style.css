@@ -386,24 +386,13 @@ dl.record dd { margin: 0; font-size: 15px; }
 .widget-previews > [hidden] { display: none; }
 .widget-previews h3 { margin: 0 0 6px; font-size: 16px; }
 #w-snippet { font: 13px ui-monospace, Menlo, monospace; padding: 8px; border: 1px solid var(--muted); background: var(--card); }
-#w-place { font: inherit; font-size: 14.5px; padding: 6px 9px; border: 1px solid var(--muted); background: var(--card); }
 
 .sources li { margin: 4px 0; }
 
-/* ---- Changes 1–4 (2026-12-10): country switcher, occurrence pill,
-   cookie notice ---- */
-.country-switch {
-  display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 6px;
-}
-.country-switch .cs-btn {
-  appearance: none; -webkit-appearance: none; font: inherit; font-size: 14.5px; font-weight: 600;
-  line-height: 1.5; text-align: center; justify-content: center;
-  padding: 7px 14px; cursor: pointer; text-decoration: none;
-  background: var(--card); color: var(--navy);
-  border: 2px solid var(--navy); border-radius: 3px;
-}
-.country-switch .cs-btn:hover { background: var(--cream-dark); color: var(--navy); }
-.country-switch .cs-btn[aria-current="true"] { background: var(--navy); color: var(--cream); }
+/* ---- Changes 1–4 (2026-12-10): occurrence pill, cookie notice.
+   (The Calendar/Flag Code country picker is the shared filter
+   block with a Country dropdown — .filter-panel/.control rules
+   above; its old button-row styles were removed with it.) ---- */
 .country-section { margin-top: 26px; }
 .country-section > h2 {
   font-size: 24px; margin: 0 0 8px; padding-bottom: 6px;
@@ -455,9 +444,7 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
    explicit line-height treatment.) */
 .control select, .control input { min-height: 40px; }
 .scope-switch button { min-height: 40px; }
-.country-switch .cs-btn { min-height: 40px; display: inline-flex; align-items: center; }
 .tab { min-height: 40px; }
-#w-place { min-height: 40px; }
 .cal-menu a { display: inline-block; padding: 8px 4px; }
 
 @media (max-width: 640px) {
@@ -498,7 +485,7 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   .control:not(.nat-toggle) { flex: 1 1 130px; }
   .control select, .control input { max-width: 100%; }
   /* 16px control text: below it, iOS Safari zooms on focus. */
-  .control select, .control input, #w-place, #w-snippet { font-size: 16px; }
+  .control select, .control input, #w-snippet { font-size: 16px; }
   /* Calendar tables: tighten, and let the flag-position label wrap,
      so the four columns fit a phone with no sideways scroll. */
   .calendar-table { font-size: 13px; }

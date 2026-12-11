@@ -41,7 +41,20 @@
   <div class="wrap">
     <h1>The Flag Calendar</h1>
     <p>Most half-staff days cannot be known in advance — they follow deaths and disasters, and the Register's watch records them as they are ordered. But some days recur every year, set by statute, by standing rule, or by custom. This calendar lists them for each country the Register covers, with the display rule for each: which days the flag is lowered, which it flies at full staff, and the days it comes back up part-way through.</p>
-    <nav class="country-switch" aria-label="Country"><a class="cs-btn" href="?country=us" data-country-btn="us">United States</a><a class="cs-btn" href="?country=ca" data-country-btn="ca">Canada</a><a class="cs-btn" href="?country=au" data-country-btn="au">Australia</a><a class="cs-btn" href="?country=gb" data-country-btn="gb">United Kingdom</a><a class="cs-btn" href="?country=nz" data-country-btn="nz">New Zealand</a></nav>
+    <div class="filter-panel">
+      <div class="controls filter-row">
+        <div class="control">
+          <label for="f-country-switch">Country</label>
+          <select id="f-country-switch" data-country-select>
+            <option value="us">United States</option>
+            <option value="ca">Canada</option>
+            <option value="au">Australia</option>
+            <option value="gb">United Kingdom</option>
+            <option value="nz">New Zealand</option>
+          </select>
+        </div>
+      </div>
+    </div>
     <section class="country-section" data-country-section="us" id="country-us">
     <h2>United States</h2>
     <p>Only four recurring days direct half-staff for the whole day — Peace Officers Memorial Day, Patriot Day, National Pearl Harbor Remembrance Day, and the Fallen Firefighters Memorial Service day (at federal office buildings) — and Memorial Day directs it until noon. Everything else in this table is a full-staff display day unless a current presidential or governor's order says otherwise; the Register's <a href="index.html">current listings</a> always govern.</p>
@@ -80,6 +93,7 @@
     <p>Flag Register — every lowering, on the record. Register current as of December 10, 2026. <a href="index.html">The Register</a> · <a href="about.html">About</a></p>
   </div>
 </footer>
-<script src="assets/prefs.js?v=79bb05ebfc"></script>
+<script src="assets/prefs.js?v=ebe6c9a07f"></script>
+<script src="assets/placefilter.js?v=c978d91ac7"></script>
 </body>
 </html>

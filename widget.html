@@ -42,22 +42,30 @@
     <h1>Put Flag Register on your site</h1>
     <p>The Flag Register status widget is a small, self-contained card that shows whether flags are at half-staff right now for the United States or one of its states or territories — or for Canada, Australia, the United Kingdom, or New Zealand and their provinces, states, and territories — and, when they are, for whom and through what date, with a link to the record. It is built for the people who fly flags and the people who answer for them: <strong>municipalities, schools, veterans' posts, and newsrooms</strong>. It updates with the register, four times a day, and asks nothing of your page — no script, no account, no fee.</p>
     <h2>Choose a place</h2>
-    <div class="controls">
-      <div class="control">
-        <label>Scope</label>
-        <div class="scope-switch" role="group" aria-label="Scope">
-          <button type="button" data-wscope="us" aria-pressed="true">United States</button>
-          <button type="button" data-wscope="intl" aria-pressed="false">International</button>
+    <div class="filter-panel">
+      <div class="controls filter-row">
+        <div class="control">
+          <label>Scope</label>
+          <div class="scope-switch" role="group" aria-label="Scope">
+            <button type="button" data-scope="us" aria-pressed="true">United States</button>
+            <button type="button" data-scope="intl" aria-pressed="false">International</button>
+          </div>
         </div>
+        <div class="control">
+          <label for="f-place" id="f-place-label">State / Territory</label>
+          <select id="f-place"></select>
+        </div>
+        <div class="control" id="terr-wrap" hidden>
+          <label for="f-territory">Territory</label>
+          <select id="f-territory"></select>
+        </div>
+        <div class="control btns">
+          <button type="button" class="mini-btn" id="btn-locate">Use my location</button>
+                    <button type="button" class="mini-btn" id="btn-reset" hidden>Reset</button>
+                  </div>
       </div>
-      <div class="control">
-        <label for="w-place" id="w-place-label">State / Territory</label>
-        <select id="w-place"></select>
-      </div>
-      <div class="control" id="w-terr-wrap" hidden>
-        <label for="w-territory">Territory</label>
-        <select id="w-territory"></select>
-      </div>
+      <p class="locate-note" id="locate-note" hidden></p>
+      <p class="view-summary" id="view-summary"></p>
     </div>
     <p class="note">The place you choose here is remembered as your place across Flag Register — the register, the calendar, and the flag code pages open on it too.</p>
     <h2>Preview</h2>
@@ -72,11 +80,7 @@
     <p class="note">The card is responsive: it fills the width you give it up to its natural size. Suggested size is 340–420 px wide and about 180–220 px tall; if a long order list runs taller, allow the frame more height or let it scroll — the card itself never loads scripts or external files.</p>
     <script>
     (function () {
-      var placeSel = document.getElementById("w-place"),
-          placeLabel = document.getElementById("w-place-label"),
-          terrWrap = document.getElementById("w-terr-wrap"),
-          terrSel = document.getElementById("w-territory"),
-          ta = document.getElementById("w-snippet");
+      var ta = document.getElementById("w-snippet");
       /* PLACE_INFO and WIDGET_PLACES are the generator's own place
          tables, baked in: every widget code with its country, its
          country's national widget code, and whether the place is a
@@ -87,12 +91,7 @@
       var GROUPS = {};
       WIDGET_PLACES.forEach(function (g) { GROUPS[g.country] = g; });
       var INTL = WIDGET_PLACES.filter(function (g) { return g.country !== "us"; });
-      /* Picker state: the scope plus each scope's remembered
-         place, so flipping the Scope switch and coming back
-         restores what was chosen there — the register keeps its
-         U.S. place across scope switches the same way. */
-      var view = { scope: "us", usCode: "us", intlCountry: "ca", intlCode: "canada" };
-      var touched = false, urlPlace = "";
+      var urlPlace = "";
       try {
         var qp = new URLSearchParams(window.location.search || "").get("place");
         if (qp && PLACE_INFO[qp]) urlPlace = qp;
@@ -128,82 +127,43 @@
         }
       }
 
-      /* ---- the selector, filled and cascaded exactly as the
-         register fills its own ---- */
-      function currentCode() {
-        return view.scope === "intl" ? view.intlCode : view.usCode;
-      }
-      function fillTerritory() {
-        var g = GROUPS[view.intlCountry];
-        terrSel.innerHTML = "";
-        var nat = document.createElement("option");
-        nat.value = g.national;
-        nat.textContent = g.countryName + " — national";
-        terrSel.appendChild(nat);
-        g.places.slice(1).forEach(function (p) {
-          var o = document.createElement("option");
-          o.value = p.code;
-          o.textContent = p.name;
-          terrSel.appendChild(o);
-        });
-        if (!PLACE_INFO[view.intlCode] || PLACE_INFO[view.intlCode].country !== view.intlCountry) {
-          view.intlCode = g.national;
+      /* ---- vocabulary bridges: the shared component speaks the
+         register's vocabulary (U.S. jurisdiction codes, country
+         and territory names); the widgets speak in widget codes.
+         These two functions are the only place the vocabularies
+         meet. ---- */
+      function codeToSelection(code) {
+        var info = PLACE_INFO[code];
+        if (!info) return null;
+        if (info.country === "us") {
+          return { scope: "us",
+                    usPlace: code === "us" ? "US" : code.toUpperCase(),
+                    country: "", territory: "" };
         }
-        terrSel.value = view.intlCode;
+        return { scope: "intl", usPlace: "US", country: info.countryName,
+                  territory: info.sub ? info.name : "" };
       }
-      function fillPlace() {
-        Array.prototype.forEach.call(document.querySelectorAll("[data-wscope]"), function (b) {
-          b.setAttribute("aria-pressed", b.getAttribute("data-wscope") === view.scope ? "true" : "false");
-        });
-        placeSel.innerHTML = "";
-        if (view.scope === "intl") {
-          placeLabel.textContent = "Country";
-          INTL.forEach(function (g) {
-            var o = document.createElement("option");
-            o.value = g.country;
-            o.textContent = g.countryName;
-            placeSel.appendChild(o);
-          });
-          placeSel.value = view.intlCountry;
-          terrWrap.hidden = false;
-          fillTerritory();
-        } else {
-          placeLabel.textContent = "State / Territory";
-          GROUPS["us"].places.forEach(function (p) {
-            var o = document.createElement("option");
-            o.value = p.code;
-            o.textContent = p.name;
-            placeSel.appendChild(o);
-          });
-          placeSel.value = view.usCode;
-          terrWrap.hidden = true;
-          /* The territory cascade belongs to International only:
-             empty the select while the scope is U.S. so the
-             hidden control can never hold a stale territory from
-             the other scope (fillTerritory rebuilds it when the
-             scope switches back). The saved state is reconciled
-             in the same transition — writeShared's U.S. branch
-             writes the register filters with territory "". */
-          terrSel.innerHTML = "";
-          terrSel.value = "";
+      function selectionToCode(sel) {
+        if (!sel || sel.scope !== "intl") {
+          if (!sel || !sel.usPlace || sel.usPlace === "US") return "us";
+          var lc = sel.usPlace.toLowerCase();
+          return PLACE_INFO[lc] ? lc : "us";
         }
+        var cc = (window.FRGeo && window.FRGeo.nameToCode[sel.country]) || "";
+        if (!cc || !GROUPS[cc]) return "us";
+        if (sel.territory) {
+          var t = codeForTerritory(cc, sel.territory);
+          if (t) return t;
+        }
+        return GROUPS[cc].national;
       }
-      function apply() {
-        var code = currentCode(), info = PLACE_INFO[code] || PLACE_INFO["us"];
+      function applySelection() {
+        var code = selectionToCode(F.state),
+            info = PLACE_INFO[code] || PLACE_INFO["us"];
         ta.value = '<iframe src="https://flagregister.com/widget/' + code + '.html" width="360" height="200" style="border:0;max-width:100%" title="Flag status — ' + info.name + '" loading="lazy"></iframe>';
         showPreviews(code);
       }
-      function setFromCode(code) {
-        var info = PLACE_INFO[code];
-        if (!info) return false;
-        if (info.country === "us") { view.scope = "us"; view.usCode = code; }
-        else { view.scope = "intl"; view.intlCountry = info.country; view.intlCode = code; }
-        fillPlace();
-        apply();
-        return true;
-      }
 
-      /* ---- shared state: writes ---- */
       var SLUG_TO_CODE = { canada: "ca", australia: "au",
         "united-kingdom": "gb", "new-zealand": "nz" };
       function locationOf(code) {
@@ -215,67 +175,6 @@
         }
         return { country: "us", usState: code.toUpperCase() };
       }
-      function writeShared(code) {
-        if (!window.FRPrefs) return;
-        var info = PLACE_INFO[code];
-        if (!info) return;
-        var loc = locationOf(code);
-        loc.source = "manual";
-        window.FRPrefs.setLocation(loc, { keepWidget: true });
-        /* setLocation syncs the shared location, but it cannot
-           know the widget's exact territory: write the register's
-           filter vocabulary explicitly, so the register opens on
-           this exact place, territory included. The visitor's
-           category and national-events choices are not this
-           page's to change — they carry over untouched. */
-        var p = window.FRPrefs.get() || {};
-        var f = p.filters || {};
-        if (info.country === "us") {
-          f.scope = "us";
-          f.place = info.sub ? code.toUpperCase() : "";
-          f.country = "";
-          f.territory = "";
-        } else {
-          f.scope = "intl";
-          f.place = "";
-          f.country = info.countryName;
-          f.territory = info.sub ? info.name : "";
-        }
-        if (f.category === undefined) f.category = "";
-        if (f.nat === undefined) f.nat = true;
-        window.FRPrefs.set({ widget: code, filters: f });
-      }
-      function manual() {
-        touched = true;
-        apply();
-        writeShared(currentCode());
-      }
-      Array.prototype.forEach.call(document.querySelectorAll("[data-wscope]"), function (b) {
-        b.addEventListener("click", function () {
-          var s = b.getAttribute("data-wscope");
-          if (view.scope === s) return;
-          view.scope = s;
-          fillPlace();
-          manual();
-        });
-      });
-      placeSel.addEventListener("change", function () {
-        if (view.scope === "intl") {
-          view.intlCountry = placeSel.value;
-          view.intlCode = GROUPS[view.intlCountry].national;
-          fillPlace();
-        } else {
-          view.usCode = placeSel.value;
-        }
-        manual();
-      });
-      terrSel.addEventListener("change", function () {
-        view.intlCode = terrSel.value;
-        manual();
-      });
-
-      /* ---- shared state: the opening selection, resolved as
-         the register resolves its opening view ---- */
       function codeOf(loc) {
         if (!loc || !loc.country) return "";
         if (loc.country === "us") return loc.usState ? loc.usState.toLowerCase() : "us";
@@ -321,21 +220,100 @@
         if (window.FRGeo) return window.FRGeo.widgetNational[window.FRGeo.countryFromTimezone()] || "us";
         return "us";
       }
-      /* Baked default first (U.S. scope, national place), matching
-         the baked previews; the shared-state read waits for
-         DOMContentLoaded because prefs.js loads after this script.
-         A URL choice governs and is never overwritten by the
-         bootstrap; a manual pick stops the following entirely. */
-      fillPlace();
-      apply();
+
+      /* ---- shared state: writes. A manual change (and a Reset)
+         records the whole shared selection — the location
+         through FRPrefs.setLocation with this page's exact place
+         kept, then the register's filter values and the widget
+         place explicitly, so every other surface opens on this
+         exact place, territory included. A location found by the
+         dialog's own Use-my-location button writes the same
+         selection with source "geo". The visitor's category and
+         national-events choices are not this page's to change —
+         they carry over untouched. ---- */
+      function writeSharedSel(source) {
+        if (!window.FRPrefs || !F) return;
+        var code = selectionToCode(F.state);
+        var info = PLACE_INFO[code];
+        if (!info) return;
+        var loc = locationOf(code);
+        loc.source = source;
+        window.FRPrefs.setLocation(loc, { keepWidget: true });
+        var p = window.FRPrefs.get() || {};
+        var f = p.filters || {};
+        if (info.country === "us") {
+          f.scope = "us";
+          f.place = info.sub ? code.toUpperCase() : "";
+          f.country = "";
+          f.territory = "";
+        } else {
+          f.scope = "intl";
+          f.place = "";
+          f.country = info.countryName;
+          f.territory = info.sub ? info.name : "";
+        }
+        if (f.category === undefined) f.category = "";
+        if (f.nat === undefined) f.nat = true;
+        window.FRPrefs.set({ widget: code, filters: f });
+      }
+      function onFilterChange(state, reason) {
+        applySelection();
+        if (reason === "manual" || reason === "reset") writeSharedSel("manual");
+        else if (reason === "locate") writeSharedSel("geo");
+      }
+
+
+      /* ---- the selector itself is the shared FRPlace dialog
+         component (assets/placefilter.js) — the same code the
+         register page runs, over this page's widget places. It
+         is created on DOMContentLoaded because prefs.js loads
+         after this script (page_shell puts it at the end of the
+         body); until then the baked panel shows the dialog's
+         default state and the previews show the U.S. national
+         widget, so a preview can never show the wrong place
+         before the shared state resolves. A URL choice governs
+         the opening pick; a manual pick stops the bootstrap
+         follow entirely. ---- */
+      var F = null;
       document.addEventListener("DOMContentLoaded", function () {
-        if (urlPlace) { setFromCode(urlPlace); return; }
-        if (!setFromCode(sharedCode())) setFromCode("us");
+        var initial = codeToSelection(urlPlace || sharedCode() || "us") ||
+          codeToSelection("us");
+        var savedPrefs = (window.FRPrefs && window.FRPrefs.get()) || {};
+        initial.includeNational =
+          !(savedPrefs.filters && savedPrefs.filters.nat === false);
+        initial.category = "";
+        initial.q = "";
+        var terrByCountry = {};
+        INTL.forEach(function (g) {
+          terrByCountry[g.countryName] = g.places.slice(1).map(function (pp) { return pp.name; });
+        });
+        F = window.FRPlace.createFilter({
+          places: {
+            us: GROUPS["us"].places.map(function (pp) {
+              return { code: pp.code === "us" ? "US" : pp.code.toUpperCase(), name: pp.name };
+            }),
+            intlCountries: INTL.map(function (g) { return g.countryName; }),
+            territoriesByCountry: terrByCountry
+          },
+          features: { nat: false, more: false, subscribe: false },
+          allowAllUs: false, allowAllIntl: false, defaultUsPlace: "US",
+          territoryNationalLabel: function (country) { return country + " — national"; },
+          initial: initial,
+          placeName: function (code) {
+            var ps = GROUPS["us"].places;
+            for (var i = 0; i < ps.length; i++) {
+              if ((ps[i].code === "us" ? "US" : ps[i].code.toUpperCase()) === code) return ps[i].name;
+            }
+            return code;
+          },
+          onChange: onFilterChange
+        });
+        applySelection();
       });
       window.addEventListener("fr-location", function (e) {
-        if (touched || urlPlace) return;
+        if (!F || F.isTouched() || urlPlace) return;
         var code = sharedCode() || codeOf(e.detail);
-        if (code && !setFromCode(code)) setFromCode("us");
+        if (code) F.setSelection(codeToSelection(code), "location");
       });
       document.getElementById("w-copy").addEventListener("click", function () {
         ta.select();
@@ -353,6 +331,7 @@
     <p>Flag Register — every lowering, on the record. Register current as of December 10, 2026. <a href="index.html">The Register</a> · <a href="about.html">About</a></p>
   </div>
 </footer>
-<script src="assets/prefs.js?v=79bb05ebfc"></script>
+<script src="assets/prefs.js?v=ebe6c9a07f"></script>
+<script src="assets/placefilter.js?v=c978d91ac7"></script>
 </body>
 </html>
