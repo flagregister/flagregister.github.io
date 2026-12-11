@@ -5,34 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flag status — O&#x27;Higgins, Chile — Flag Register</title>
 <style>
+/* Text-widget card: a full-frame flex column (fluid fill). Flex
+   items' margins do not collapse, so the margins below are set
+   to reproduce the pre-flex collapsed gaps exactly. */
+html,body{height:100%}
 body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#FAF3DE;color:#19155D}
-.card{border:2px solid #19155D;border-radius:6px;padding:10px 12px;max-width:420px;background:#fffdf4}
+.card{border:2px solid #19155D;border-radius:6px;padding:10px 12px;background:#fffdf4;display:flex;flex-direction:column;height:100%;box-sizing:border-box}
 h1{font-size:15px;margin:0 0 6px;letter-spacing:.02em}
-.status{font-size:14px;margin:4px 0}
+.status{font-size:14px;margin:0 0 4px}
 .status b{color:#BF4A4F}
-ul{margin:6px 0 6px 16px;padding:0;font-size:13px}
+ul{margin:2px 0 8px 16px;padding:0;font-size:13px;flex:1 1 auto;min-height:0;overflow-y:auto}
 li{margin:3px 0}
+li:first-child{margin-top:0}
+li:last-child{margin-bottom:0}
 a{color:#19155D}
 .why{font-size:12px}
-.foot{margin-top:8px;font-size:11px;color:#555;border-top:1px solid #ddd;padding-top:6px}
+.foot{margin-top:auto;font-size:11px;color:#555;border-top:1px solid #ddd;padding-top:6px}
 .foot a{font-weight:bold;text-decoration:none}
 
-.card{max-width:320px}
-h1{text-align:center}
-.scene{position:relative;height:240px;border-radius:4px;background:linear-gradient(#BFD9F2,#EAF3FC);overflow:hidden;margin:6px 0 2px}
-.pole{position:absolute;left:36px;top:12px;bottom:16px;width:5px;background:linear-gradient(90deg,#878C94,#D9DDE2,#878C94);border-radius:2px}
-.finial{position:absolute;left:32px;top:3px;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F6D67C,#C9962E)}
-.ground{position:absolute;left:0;right:0;bottom:0;height:16px;background:#7A9A5B;border-top:2px solid #5F7F43}
-.flagwrap{position:absolute;left:41px;width:148px}
+html,body{height:100%;overflow:hidden}
+body{background:#BFD9F2}
+.scene{position:absolute;left:50%;top:50%;width:320px;height:360px;transform:translate(-50%,-50%) scale(1);background:linear-gradient(#BFD9F2,#EAF3FC);overflow:hidden}
+.ftitle{position:absolute;top:10px;left:10px;right:10px;margin:0;text-align:center;font-size:15px;letter-spacing:.02em;color:#19155D;z-index:4}
+.pole{position:absolute;left:36px;top:74px;bottom:48px;width:5px;background:linear-gradient(90deg,#878C94,#D9DDE2,#878C94);border-radius:2px}
+.finial{position:absolute;left:32px;top:65px;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F6D67C,#C9962E)}
+.ground{position:absolute;left:0;right:0;bottom:0;height:52px;background:#7A9A5B;border-top:2px solid #5F7F43;display:flex;align-items:center;justify-content:center;z-index:4}
+.ffoot{margin:0;padding:2px 12px;font-size:11px;line-height:1.35;color:#19155D;text-align:center}
+.ffoot a{color:#19155D;font-weight:bold;text-decoration:none}
+.flagwrap{position:absolute;left:41px;width:148px;z-index:2}
 .flagwrap img{display:block;width:100%;height:auto;border:1px solid rgba(25,21,93,.25)}
 .flagfb{display:none;width:100%;height:96px;background:#19155D;color:#FAF3DE;align-items:center;justify-content:center;text-align:center;font-size:12px;padding:4px;box-sizing:border-box}
-.flag-full{top:14px}
-.flag-half{top:106px}
-.details{position:absolute;left:52px;right:8px;top:12px;font-size:12.5px;line-height:1.4}
+.flag-full{top:78px}
+.flag-half{top:204px}
+.details{position:absolute;left:52px;right:8px;top:62px;font-size:12.5px;line-height:1.4;z-index:3}
 .details p{margin:0 0 4px}
 .details .dstatus b{color:#BF4A4F;letter-spacing:.02em}
 .details .dmore{font-size:12px}
-.fnotice{position:absolute;left:41px;top:120px;width:148px;text-align:center;font-size:12.5px;line-height:1.4}
+.fnotice{position:absolute;left:41px;top:230px;width:148px;text-align:center;font-size:12.5px;line-height:1.4;z-index:3}
 .fnotice p{margin:0}
 </style>
 <script>
@@ -44,19 +53,18 @@ var base=location.pathname.replace(/(-vertical|-flag)?(-dark)?\.html$/,"");
 var target=base+(l==="horizontal"?"":"-"+l)+(t==="dark"?"-dark":"")+".html";
 if(target!==location.pathname)location.replace(target+location.search);}}catch(e){}})();
 </script>
-</head>
+<script>
+(function(){function fit(){var s=document.querySelector(".scene");if(!s)return;var f=Math.max(window.innerWidth/320,window.innerHeight/360);s.style.transform="translate(-50%,-50%) scale("+f+")";}window.addEventListener("resize",fit);document.addEventListener("DOMContentLoaded",fit);fit();})();
+</script></head>
 <body class="w-flag w-light">
-<div class="card">
-<h1>Flag status — O&#x27;Higgins, Chile</h1>
 <div class="scene">
+<h1 class="ftitle">Flag status — O&#x27;Higgins, Chile</h1>
 <div class="pole" aria-hidden="true"></div>
 <div class="finial" aria-hidden="true"></div>
-<div class="ground" aria-hidden="true"></div>
 
 <div class="flagwrap flag-full"><img src="https://flagcdn.com/w320/cl.png" alt="Flag of Chile" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="flagfb" role="img" aria-label="Flag of Chile">Chile</div></div>
 <div class="fnotice"><p>No lowerings in effect in O&#x27;Higgins, Chile — flags fly at <b>full mast</b>.</p></div>
-</div>
-<p class="foot">As of December 11, 2026 · <a href="https://flagregister.com/" target="_blank" rel="noopener">Flag Register</a> — the official record of every flag lowering — and why.</p>
+<div class="ground"><p class="ffoot">As of December 11, 2026 · <a href="https://flagregister.com/" target="_blank" rel="noopener">Flag Register</a> — the official record of every flag lowering — and why.</p></div>
 </div>
 </body>
 </html>
