@@ -100,7 +100,15 @@
     if (ev.startUnstated) {
       start = "Start date not stated in the announcement (recorded " + fmtDate(ev.startRecorded) + ")";
     } else if (ev.start === ev.effEnd && !ev.endOpenEnded) {
-      return fmtDate(ev.start) + (ev.startTime || ev.endTime ? " · " + esc([ev.startTime, ev.endTime].filter(Boolean).join("–")) : "");
+      /* A single-day window still carries its uncertainty marker
+         (Bill, 2026-12-10): without it, a single-day Assumed record
+         showed no uncertainty signal at all once the certainty badge
+         left mobile listings — the marker in the date line is the
+         flag there. Mirrors py_window_text() in generate.py. */
+      var marker = "";
+      if (ev.endAssumed) marker = ' <span class="marker">(end date assumed)</span>';
+      else if (ev.endUnconfirmed) marker = ' <span class="marker">(end date unconfirmed)</span>';
+      return fmtDate(ev.start) + marker + (ev.startTime || ev.endTime ? " · " + esc([ev.startTime, ev.endTime].filter(Boolean).join("–")) : "");
     } else {
       start = fmtDate(ev.start);
     }
