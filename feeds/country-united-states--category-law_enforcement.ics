@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — United States · Law enforcement Half-staff Events
 BEGIN:VEVENT
 UID:watch-lapd-officer-thomas-denton-died-november-5-2026-in-an-on-duty-training-exercise-governor-@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Thomas Denton — Governor of California
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/thomas-denton-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Nick Graham — Governor of Colorado
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/nick-graham-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-greene-county-sheriff-s-sgt-devin-james-governor-2026-11-15@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Devin James — Governor of North Carolina
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/devin-james-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Craig Bell — Governor of Minnesota
@@ -42,7 +42,7 @@ URL:https://flagregister.com/event/craig-bell-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
@@ -51,7 +51,7 @@ URL:https://flagregister.com/event/evan-sands-2026-2026-12-05
 END:VEVENT
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Joshua Phillip Kerr — Governor of Missouri
@@ -60,7 +60,7 @@ URL:https://flagregister.com/event/joshua-phillip-kerr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-10@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Sussex County Board of County Commissioners\, New Jersey
@@ -69,7 +69,7 @@ URL:https://flagregister.com/event/evan-sands-2026-2026-12-10
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-adolfo-mijares-midland-county-sheriff-s-deputy-killed-in-the-line-of-duty-december-6-2026-governor-2026-12-10@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Adolfo Mijares — Governor of Texas
@@ -78,7 +78,7 @@ URL:https://flagregister.com/event/adolfo-mijares-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri
@@ -87,7 +87,7 @@ URL:https://flagregister.com/event/joshua-kerr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Governor of New Jersey

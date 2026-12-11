@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Cultural figure Half-Staff Events
 BEGIN:VEVENT
 UID:ca-2026-dolores-huerta@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Dolores Huerta — Governor of California
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/dolores-huerta-2026-2026-11-16
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-mar-a-delfina-guzm-n-correa-chilean-actress-doyenne-of-chilean-theatre-film-and-television-died-aged-98-2026-11-24@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261126
 SUMMARY:María Delfina Guzmán Correa — President of the Republic of Chile
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/mar-a-delfina-guzm-n-correa-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico

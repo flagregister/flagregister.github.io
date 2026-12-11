@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MI Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:John Reilly — Governor of Michigan
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/john-reilly-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:David Hollister — Governor of Michigan
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/david-hollister-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Glenn Anderson — Governor of Michigan
@@ -42,7 +42,7 @@ URL:https://flagregister.com/event/glenn-anderson-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-memorial-day-2027-05-31@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART:20270531T000000
 DTEND:20270531T120000
 SUMMARY:Memorial Day — 4 U.S.C. § 7(m) — by statute
@@ -51,7 +51,7 @@ URL:https://flagregister.com/event/memorial-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-patriot-day-2027-09-11@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Patriot Day — 36 U.S.C. § 144 — by statute
@@ -60,7 +60,7 @@ URL:https://flagregister.com/event/patriot-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-pearl-harbor-remembrance-day-2027-12-07@flagregister.com
-DTSTAMP:20261211T203637Z
+DTSTAMP:20261211T205843Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day — 36 U.S.C. § 129 — by statute
