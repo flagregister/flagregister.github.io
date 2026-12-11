@@ -53,12 +53,17 @@
   var DAYS = 180;
 
   var COUNTRY_NAMES = { us: "United States", ca: "Canada", au: "Australia",
-    gb: "United Kingdom", nz: "New Zealand" };
+    gb: "United Kingdom", nz: "New Zealand", nl: "Netherlands", de: "Germany",
+    ie: "Ireland", in: "India", ph: "Philippines", za: "South Africa",
+    sg: "Singapore" };
   var NAME_TO_CODE = { "United States": "us", "Canada": "ca", "Australia": "au",
-    "United Kingdom": "gb", "New Zealand": "nz" };
+    "United Kingdom": "gb", "New Zealand": "nz", "Netherlands": "nl",
+    "Germany": "de", "Ireland": "ie", "India": "in", "Philippines": "ph",
+    "South Africa": "za", "Singapore": "sg" };
   var WIDGET_NATIONAL = { us: "us", ca: "canada", au: "australia",
     gb: "united-kingdom", nz: "new-zealand" };
-  var COUNTRY_CODES = ["us", "ca", "au", "gb", "nz"];
+  var COUNTRY_CODES = ["us", "ca", "au", "gb", "nz", "nl", "de", "ie", "in",
+    "ph", "za", "sg"];
 
   function read() {
     try {
@@ -171,6 +176,13 @@
     if (AU_TZ.indexOf(tz) !== -1) return "au";
     if (tz === "Europe/London") return "gb";
     if (tz === "Pacific/Auckland" || tz === "Pacific/Chatham") return "nz";
+    if (tz === "Europe/Amsterdam") return "nl";
+    if (tz === "Europe/Berlin" || tz === "Europe/Busingen") return "de";
+    if (tz === "Europe/Dublin") return "ie";
+    if (tz === "Asia/Kolkata" || tz === "Asia/Calcutta") return "in";
+    if (tz === "Asia/Manila") return "ph";
+    if (tz === "Africa/Johannesburg") return "za";
+    if (tz === "Asia/Singapore") return "sg";
     return "us";
   }
 

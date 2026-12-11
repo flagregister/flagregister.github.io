@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — ID Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261117
 SUMMARY:Joseph Wyatt Gates — Governor of Idaho
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/joseph-wyatt-gates-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

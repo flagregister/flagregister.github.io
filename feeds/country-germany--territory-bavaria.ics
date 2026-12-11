@@ -3,14 +3,23 @@ VERSION:2.0
 PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Flag Register — Germany · Bavaria Half-staff Events
+X-WR-CALNAME:Flag Register — Germany · Bavaria Half-mast Events
 BEGIN:VEVENT
 UID:intl-hubert-aiwanger-funeral-ceremonies-trauerfeierlichkeiten-in-munich-for-the-late-bavarian-deputy-minister-president-2026-@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Hubert Aiwanger — Bavarian State Government
-DESCRIPTION:Ministerpräsident Dr. Markus Söder ordnet Trauerbeflaggung aus Anlass der Trauerfeierlichkeiten für den verstorbenen bayerischen Wirtschaftsminister und stellvertretenden Ministerpräsidenten Hubert Aiwanger an – Bayerisches Landesportal. Half-staff: 2026-11-14 to 2026-11-14. Ordered by Bavarian State Government (Land government of Bavaria). Event: https://flagregister.com/event/hubert-aiwanger-2026-2026-11-14 Official proclamation: https://www.bayern.de/ministerpraesident-dr-markus-soeder-ordnet-trauerbeflaggung-aus-anlass-der-trauerfeierlichkeiten-fuer-den-verstorbenen-bayerischen-wirtschaftsminister-und-stellvertretenden-ministerpraesidenten-hub/
+DESCRIPTION:Ministerpräsident Dr. Markus Söder ordnet Trauerbeflaggung aus Anlass der Trauerfeierlichkeiten für den verstorbenen bayerischen Wirtschaftsminister und stellvertretenden Ministerpräsidenten Hubert Aiwanger an – Bayerisches Landesportal. Half-mast: 2026-11-14 to 2026-11-14. Ordered by Bavarian State Government (Land government of Bavaria). Event: https://flagregister.com/event/hubert-aiwanger-2026-2026-11-14 Official proclamation: https://www.bayern.de/ministerpraesident-dr-markus-soeder-ordnet-trauerbeflaggung-aus-anlass-der-trauerfeierlichkeiten-fuer-den-verstorbenen-bayerischen-wirtschaftsminister-und-stellvertretenden-ministerpraesidenten-hub/
 URL:https://flagregister.com/event/hubert-aiwanger-2026-2026-11-14
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-de-volkstrauertag-2026-11-15@flagregister.com
+DTSTAMP:20261211T011414Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Volkstrauertag (National Day of Mourning) — Standing rule
+DESCRIPTION:Annual observance — the second Sunday before the First Sunday of Advent. Half-mast: 2026-11-15 to 2026-11-15. Ordered by Standing rule — Beflaggungserlass der Bundesregierung\, §II(2). Event: https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026 Official proclamation: https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf
+URL:https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026
 END:VEVENT
 END:VCALENDAR

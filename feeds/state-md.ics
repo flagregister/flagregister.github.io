@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MD Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-dennis-c-mccoy-former-state-delegate-district-44-1975-1986-funeral-service-day-governor-2026-11-12@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Dennis C. McCoy — Governor of Maryland
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/dennis-c-mccoy-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

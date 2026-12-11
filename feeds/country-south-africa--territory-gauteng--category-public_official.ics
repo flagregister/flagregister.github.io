@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Flag Register — South Africa · Gauteng · Public official Half-staff Events
+X-WR-CALNAME:Flag Register — South Africa · Gauteng · Public official Half-mast Events
 BEGIN:VEVENT
 UID:intl-phumzile-mlambo-ngcuka-former-deputy-president-and-former-un-women-executive-director-2026-11-22@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261129
 SUMMARY:Phumzile Mlambo-Ngcuka — President of South Africa
-DESCRIPTION:Mlambo-Ngcuka to receive State Funeral Category 2. Half-staff: 2026-11-22 to 2026-11-28. Ordered by President of South Africa. Event: https://flagregister.com/event/phumzile-mlambo-ngcuka-2026 Official proclamation: https://www.sanews.gov.za/south-africa/mlambo-ngcuka-receive-state-funeral-category-2
+DESCRIPTION:Mlambo-Ngcuka to receive State Funeral Category 2. Half-mast: 2026-11-22 to 2026-11-28. Ordered by President of South Africa. Event: https://flagregister.com/event/phumzile-mlambo-ngcuka-2026 Official proclamation: https://www.sanews.gov.za/south-africa/mlambo-ngcuka-receive-state-funeral-category-2
 URL:https://flagregister.com/event/phumzile-mlambo-ngcuka-2026
 END:VEVENT
 END:VCALENDAR

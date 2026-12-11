@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Germany · Annual observance Half-mast Events
+BEGIN:VEVENT
+UID:obs-de-volkstrauertag-2026-11-15@flagregister.com
+DTSTAMP:20261211T011414Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Volkstrauertag (National Day of Mourning) — Standing rule
+DESCRIPTION:Annual observance — the second Sunday before the First Sunday of Advent. Half-mast: 2026-11-15 to 2026-11-15. Ordered by Standing rule — Beflaggungserlass der Bundesregierung\, §II(2). Event: https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026 Official proclamation: https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf
+URL:https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026
+END:VEVENT
+END:VCALENDAR

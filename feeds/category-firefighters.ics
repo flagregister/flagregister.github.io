@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Firefighters Half-Staff Events
 BEGIN:VEVENT
 UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261117
 SUMMARY:Joseph Wyatt Gates — Governor of Idaho
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/joseph-wyatt-gates-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-ilias-valatsos-and-giorgos-zympidis-firefighters-of-the-10th-fire-station-athens-killed-on-14-november-2026-in-the-zefyr@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ilias Valatsos and Giorgos Zympidis — Hellenic Fire Service
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/ilias-valatsos-and-giorgos-zympidis-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-francesco-capaldi-jr-south-kingstown-fire-captain-iaff-local-3365-died-after-a-medical-event-on-duty-governor-2026-11-30@flagregister.com
-DTSTAMP:20261210T233250Z
+DTSTAMP:20261211T011414Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Francesco Capaldi Jr. — Governor of Rhode Island
