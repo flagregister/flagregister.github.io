@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CT · Annual observance Half-Staff Events
 BEGIN:VEVENT
 UID:obs-us-memorial-day-2027-05-31@flagregister.com
-DTSTAMP:20261211T174129Z
+DTSTAMP:20261211T175039Z
 DTSTART:20270531T000000
 DTEND:20270531T120000
 SUMMARY:Memorial Day — 4 U.S.C. § 7(m) — by statute
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/memorial-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-patriot-day-2027-09-11@flagregister.com
-DTSTAMP:20261211T174129Z
+DTSTAMP:20261211T175039Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Patriot Day — 36 U.S.C. § 144 — by statute
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/patriot-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-pearl-harbor-remembrance-day-2027-12-07@flagregister.com
-DTSTAMP:20261211T174129Z
+DTSTAMP:20261211T175039Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day — 36 U.S.C. § 129 — by statute
