@@ -55,6 +55,22 @@
  * onChange handler writes its filter/widget keys from the same
  * state object, so a selection made anywhere is the selection
  * every other page opens on.
+ *
+ * COUNTRY-LIST ORDERING (Bill, 2026-12-10) is likewise owned
+ * here, once, for every country selector on the site — the
+ * dialog's International place list and the Calendar / Flag
+ * Code dropdown alike: alphabetical by country name, except
+ * that the viewer's own country, when the shared location
+ * model knows it (the saved fr_prefs location, a resolved
+ * fr-location, or the timezone inference the pages already
+ * use), sits at the TOP of the list and the rest stay
+ * alphabetical below it. With no known country the list is
+ * purely alphabetical — which is also the order the generator
+ * bakes into the dropdown's options, so no-JS and
+ * pre-resolution rendering are already correct. Reordering is
+ * presentation only: it never changes the current selection,
+ * never fires a change event, and never writes saved state;
+ * it re-runs whenever a location becomes known or changes.
  */
 (function () {
   "use strict";
@@ -62,6 +78,75 @@
   function blankState() {
     return { scope: "us", usPlace: "", country: "", territory: "",
       category: "", q: "", includeNational: true };
+  }
+
+  /* ---- country-list ordering (Bill, 2026-12-10) ----
+   * The viewer's country code, as the shared location model
+   * knows it: the freshest fr-location resolution wins (the
+   * listener below records it), then the saved fr_prefs
+   * location, then the timezone inference the pages already
+   * use. Null when none of them names a covered country — the
+   * list then stays purely alphabetical. */
+  var resolvedViewerCode = null;
+  window.addEventListener("fr-location", function (e) {
+    var c = e && e.detail && e.detail.country;
+    if (c && window.FRGeo && window.FRGeo.countryNames[c]) {
+      resolvedViewerCode = c;
+    }
+  });
+  function viewerCountryCode() {
+    if (resolvedViewerCode && window.FRGeo &&
+        window.FRGeo.countryNames[resolvedViewerCode]) {
+      return resolvedViewerCode;
+    }
+    if (window.FRPrefs && window.FRGeo) {
+      var saved = window.FRPrefs.get().country;
+      if (saved && window.FRGeo.countryNames[saved]) return saved;
+    }
+    if (window.FRGeo && window.FRGeo.countryFromTimezone) {
+      var tz = window.FRGeo.countryFromTimezone();
+      if (tz && window.FRGeo.countryNames[tz]) return tz;
+    }
+    return null;
+  }
+  /* Country display names in Bill's order: alphabetical, with
+   * the viewer's country (when known and present in the list)
+   * moved to the top. */
+  function orderCountryNames(names) {
+    var sorted = names.slice().sort(function (a, b) {
+      return a < b ? -1 : a > b ? 1 : 0;
+    });
+    var code = viewerCountryCode();
+    var vname = code && window.FRGeo ? window.FRGeo.countryNames[code] : "";
+    if (vname) {
+      var i = sorted.indexOf(vname);
+      if (i > 0) { sorted.splice(i, 1); sorted.unshift(vname); }
+    }
+    return sorted;
+  }
+  /* The same order applied to a country <select>'s options in
+   * place (the Calendar / Flag Code dropdown): alphabetical by
+   * label, the viewer's country first. Re-appending an option
+   * moves it; the current value is restored afterwards and no
+   * change event fires. */
+  function sortSelectOptions(sel, viewerCode) {
+    var opts = [];
+    for (var i = 0; i < sel.options.length; i++) opts.push(sel.options[i]);
+    if (opts.length < 2) return;
+    var cur = sel.value;
+    opts.sort(function (a, b) {
+      return a.text < b.text ? -1 : a.text > b.text ? 1 : 0;
+    });
+    if (viewerCode) {
+      for (var j = 0; j < opts.length; j++) {
+        if (opts[j].value === viewerCode && j > 0) {
+          opts.unshift(opts.splice(j, 1)[0]);
+          break;
+        }
+      }
+    }
+    opts.forEach(function (o) { sel.appendChild(o); });
+    sel.value = cur;
   }
 
   function esc(s) {
@@ -82,6 +167,11 @@
      territory standing — Bill's 2026-12-10 bug.) */
   function applyLocationToState(state, loc, defaultUsPlace) {
     if (!loc || !loc.country) return false;
+    /* A location this transition accepts is the viewer's
+       country for ordering purposes from here on. */
+    if (window.FRGeo && window.FRGeo.countryNames[loc.country]) {
+      resolvedViewerCode = loc.country;
+    }
     if (loc.country === "us") {
       state.scope = "us";
       state.usPlace = loc.usState || defaultUsPlace;
@@ -179,7 +269,9 @@
       el("f-place-label").textContent =
         state.scope === "intl" ? "Country / Territory" : "State / Territory";
       if (state.scope === "intl") {
-        var countries = places.intlCountries.slice();
+        /* Bill's ordering: alphabetical, the viewer's own
+           country first when the location model knows it. */
+        var countries = orderCountryNames(places.intlCountries);
         if (!state.country || countries.indexOf(state.country) === -1) {
           /* The register's "" (all countries) is a real option;
              a page that must name one place (the widget) lands
@@ -428,6 +520,14 @@
     }
     el("btn-reset").addEventListener("click", reset);
     el("btn-locate").addEventListener("click", locate);
+    /* When a location becomes known or changes after this
+       dialog was built, the country list re-sorts around it —
+       presentation only, the selection untouched. (The page's
+       own fr-location handling still applies the location
+       itself; only the International list carries countries.) */
+    window.addEventListener("fr-location", function () {
+      if (state.scope === "intl") fill();
+    });
 
     fill();
 
@@ -484,6 +584,13 @@
     }
     if (!chosen) chosen = window.FRGeo.countryFromTimezone();
     if (COUNTRY_CODES.indexOf(chosen) === -1) chosen = COUNTRY_CODES[0];
+    /* Bill's country ordering: the options the generator baked
+       in are alphabetical; move the viewer's own country (when
+       the location model knows it — saved location first, then
+       the timezone inference) to the top. A ?country= view is a
+       shared link's choice, not the viewer's location, so it
+       never drives the order. */
+    sortSelectOptions(sel, viewerCountryCode());
     function apply(code, push) {
       sections.forEach(function (s) {
         s.hidden = s.getAttribute("data-country-section") !== code;
@@ -507,6 +614,12 @@
       apply(code, true);
     });
     window.addEventListener("fr-location", function (e) {
+      /* A newly resolved location re-sorts the list around the
+         viewer's country even when the view itself is pinned
+         (manual pick or a ?country= link) — order is
+         presentation only and never disturbs the selection. */
+      var vc = e.detail && e.detail.country;
+      if (vc && COUNTRY_CODES.indexOf(vc) !== -1) sortSelectOptions(sel, vc);
       if (manual || urlCountry) return;
       var c = e.detail && e.detail.country;
       if (c && COUNTRY_CODES.indexOf(c) !== -1) apply(c, false);
@@ -518,7 +631,9 @@
     createFilter: createFilter,
     initCountrySwitcher: initCountrySwitcher,
     applyLocationToState: applyLocationToState,
-    blankState: blankState
+    blankState: blankState,
+    orderCountryNames: orderCountryNames,
+    viewerCountryCode: viewerCountryCode
   };
 
   /* The country switcher auto-runs on the pages that carry it
