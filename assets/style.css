@@ -281,7 +281,7 @@ section.block > h2 .count { color: var(--red); }
 
 /* ---- Phase 1 & 2 (2026-12-10): freshness banner, unified filter
    row, pills, card actions, subscribe popover, event pages,
-   calendar, widget landing, state pages ---- */
+   calendar, widget landing ---- */
 .freshness {
   margin: 18px 0 0; padding: 10px 14px; font-size: 14px;
   background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--red);
