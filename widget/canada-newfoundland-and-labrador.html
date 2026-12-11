@@ -17,8 +17,17 @@ a{color:#19155D}
 .foot{margin-top:8px;font-size:11px;color:#555;border-top:1px solid #ddd;padding-top:6px}
 .foot a{font-weight:bold;text-decoration:none}
 </style>
+<script>
+(function(){try{var q=new URLSearchParams(location.search);
+var l=q.get("layout");l=(l==="horizontal"||l==="vertical"||l==="flag")?l:"horizontal";
+var t=q.get("theme");t=(t==="dark"||t==="light")?t:"light";
+if(l!=="horizontal"||t!=="light"){
+var base=location.pathname.replace(/(-vertical|-flag)?(-dark)?\.html$/,"");
+var target=base+(l==="horizontal"?"":"-"+l)+(t==="dark"?"-dark":"")+".html";
+if(target!==location.pathname)location.replace(target+location.search);}}catch(e){}})();
+</script>
 </head>
-<body>
+<body class="w-horizontal w-light">
 <div class="card">
 <h1>Flag status — Newfoundland and Labrador, Canada</h1>
 <p class="status">No orders in effect — flags fly at <b>full mast</b>.</p>

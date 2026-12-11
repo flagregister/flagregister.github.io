@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flag status — Bavaria, Germany — Flag Register</title>
+<style>
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#FAF3DE;color:#19155D}
+.card{border:2px solid #19155D;border-radius:6px;padding:10px 12px;max-width:420px;background:#fffdf4}
+h1{font-size:15px;margin:0 0 6px;letter-spacing:.02em}
+.status{font-size:14px;margin:4px 0}
+.status b{color:#BF4A4F}
+ul{margin:6px 0 6px 16px;padding:0;font-size:13px}
+li{margin:3px 0}
+a{color:#19155D}
+.why{font-size:12px}
+.foot{margin-top:8px;font-size:11px;color:#555;border-top:1px solid #ddd;padding-top:6px}
+.foot a{font-weight:bold;text-decoration:none}
+
+.card{max-width:320px}
+h1{text-align:center}
+.scene{position:relative;height:240px;border-radius:4px;background:linear-gradient(#BFD9F2,#EAF3FC);overflow:hidden;margin:6px 0 2px}
+.pole{position:absolute;left:36px;top:12px;bottom:16px;width:5px;background:linear-gradient(90deg,#878C94,#D9DDE2,#878C94);border-radius:2px}
+.finial{position:absolute;left:32px;top:3px;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F6D67C,#C9962E)}
+.ground{position:absolute;left:0;right:0;bottom:0;height:16px;background:#7A9A5B;border-top:2px solid #5F7F43}
+.flagwrap{position:absolute;left:41px;width:148px}
+.flagwrap img{display:block;width:100%;height:auto;border:1px solid rgba(25,21,93,.25)}
+.flagfb{display:none;width:100%;height:96px;background:#19155D;color:#FAF3DE;align-items:center;justify-content:center;text-align:center;font-size:12px;padding:4px;box-sizing:border-box}
+.flag-full{top:14px}
+.flag-half{top:106px}
+.details{position:absolute;left:52px;right:8px;top:12px;font-size:12.5px;line-height:1.4}
+.details p{margin:0 0 4px}
+.details .dstatus b{color:#BF4A4F;letter-spacing:.02em}
+.details .dmore{font-size:12px}
+.status{text-align:center}
+
+body{background:#12102E;color:#FAF3DE}
+.card{border-color:#FAF3DE;background:#1D1A4D}
+a{color:#FAF3DE}
+.status b{color:#E88A8F}
+.foot{color:#C9C4E8;border-top-color:#3A3670}
+li{border-bottom-color:#3A3670}
+
+.scene{background:linear-gradient(#17143C,#2A2566)}
+.ground{background:#3E5A34;border-top-color:#2F4727}
+.details .dstatus b{color:#E88A8F}
+.flagwrap img{border-color:rgba(250,243,222,.35)}
+</style>
+<script>
+(function(){try{var q=new URLSearchParams(location.search);
+var l=q.get("layout");l=(l==="horizontal"||l==="vertical"||l==="flag")?l:"flag";
+var t=q.get("theme");t=(t==="dark"||t==="light")?t:"dark";
+if(l!=="flag"||t!=="dark"){
+var base=location.pathname.replace(/(-vertical|-flag)?(-dark)?\.html$/,"");
+var target=base+(l==="horizontal"?"":"-"+l)+(t==="dark"?"-dark":"")+".html";
+if(target!==location.pathname)location.replace(target+location.search);}}catch(e){}})();
+</script>
+</head>
+<body class="w-flag w-dark">
+<div class="card">
+<h1>Flag status — Bavaria, Germany</h1>
+<div class="scene">
+<div class="pole" aria-hidden="true"></div>
+<div class="finial" aria-hidden="true"></div>
+<div class="ground" aria-hidden="true"></div>
+
+<div class="flagwrap flag-full"><img src="https://flagcdn.com/w320/de.png" alt="Flag of Germany" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="flagfb" role="img" aria-label="Flag of Germany">Germany</div></div>
+</div><p class="status">No lowerings in effect in Bavaria, Germany — flags fly at <b>full mast</b>.</p>
+<p class="foot">As of December 11, 2026 · <a href="https://flagregister.com/" target="_blank" rel="noopener">Flag Register</a> — the official record of every flag lowering — and why.</p>
+</div>
+</body>
+</html>

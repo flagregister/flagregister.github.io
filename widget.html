@@ -40,7 +40,7 @@
 <main id="main">
   <div class="wrap">
     <h1>Put Flag Register on your site</h1>
-    <p>The Flag Register status widget is a small, self-contained card that shows whether flags are at half-staff right now for the United States or one of its states or territories — or for Canada, Australia, the United Kingdom, New Zealand, the Netherlands, Germany, Ireland, India, the Philippines, South Africa, or Singapore and their provinces, states, and territories — and, when they are, for whom and through what date, with a link to the record. It is built for the people who fly flags and the people who answer for them: <strong>municipalities, schools, veterans' posts, and newsrooms</strong>. It updates with the register, four times a day, and asks nothing of your page — no script, no account, no fee.</p>
+    <p>The Flag Register status widget is a small, self-contained card that shows whether flags are at half-staff right now for the United States or one of its states or territories — or for Canada, Australia, the United Kingdom, New Zealand, the Netherlands, Germany, Ireland, India, the Philippines, South Africa, or Singapore and their provinces, states, and territories — and, when they are, for whom and through what date, with a link to the record. It comes in three layouts — the horizontal card, a vertical card for sidebars, and a flag scene that flies the nation&rsquo;s flag at half-mast or full mast — each in a light or dark theme. It is built for the people who fly flags and the people who answer for them: <strong>municipalities, schools, veterans' posts, and newsrooms</strong>. It updates with the register, four times a day, and asks nothing of your page — no script, no account, no fee.</p>
     <h2>Choose a place</h2>
     <div class="filter-panel">
       <div class="controls filter-row">
@@ -68,6 +68,25 @@
       <p class="view-summary" id="view-summary"></p>
     </div>
     <p class="note">The place you choose here is remembered as your place across Flag Register — the register, the calendar, and the flag code pages open on it too.</p>
+    <h2>Layout and theme</h2>
+    <div class="controls filter-row">
+      <div class="control">
+        <label>Layout</label>
+        <div class="scope-switch" role="group" aria-label="Widget layout">
+          <button type="button" data-layout="horizontal" aria-pressed="true">Horizontal</button>
+          <button type="button" data-layout="vertical" aria-pressed="false">Vertical</button>
+          <button type="button" data-layout="flag" aria-pressed="false">Flag</button>
+        </div>
+      </div>
+      <div class="control">
+        <label>Theme</label>
+        <div class="scope-switch" role="group" aria-label="Widget theme">
+          <button type="button" data-theme="light" aria-pressed="true">Light</button>
+          <button type="button" data-theme="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+    </div>
+    <p class="note">The flag layout flies the place&rsquo;s nation&rsquo;s flag on a pole: at half-mast, with the current lowering&rsquo;s details above it, when an order is in effect — and at full mast, with a notice below, when none is.</p>
     <h2>Preview</h2>
     <div class="widget-previews">
       <div><h3 id="w-pv-country-label">United States — national</h3><iframe id="w-pv-country-frame" src="widget/us.html" width="360" height="190" style="border:0;max-width:100%" title="Flag status — United States" loading="lazy"></iframe></div>
@@ -77,7 +96,7 @@
     <p>Copy this snippet into your page where the card should appear:</p>
     <p><textarea id="w-snippet" rows="3" readonly style="width:100%" aria-label="Widget embed code — copy this snippet into your page"></textarea></p>
     <p><button type="button" id="w-copy" class="mini-btn">Copy snippet</button> <span id="w-copied" role="status"></span></p>
-    <p class="note">The card is responsive: it fills the width you give it up to its natural size. Suggested size is 340–420 px wide and about 180–220 px tall; if a long order list runs taller, allow the frame more height or let it scroll — the card itself never loads scripts or external files.</p>
+    <p class="note">The snippet sizes itself to the layout you picked, and the card fills the width you give it up to its natural size; if a long order list runs taller, allow the frame more height or let it scroll. The layout and theme ride in the card&rsquo;s own address (<code>?layout=</code> and <code>&amp;theme=</code>), and the card reads them itself — embeds pasted before these options existed carry neither and render exactly as they always have. The horizontal and vertical cards are self-contained; the flag card also loads the nation&rsquo;s flag image from flagcdn.com, and if that image ever fails to load, a plain labeled block takes its place so the card never looks broken.</p>
     <script>
     (function () {
       var ta = document.getElementById("w-snippet");
@@ -97,6 +116,38 @@
         if (qp && PLACE_INFO[qp]) urlPlace = qp;
       } catch (e) { urlPlace = ""; }
 
+      /* ---- layout & theme (Bill, 2026-12-11): the embedder's
+         choices, carried in the widget URL itself (?layout=
+         &theme=) and in the file name. The segmented controls
+         wear the shared filter component's own scope-switch
+         styling; every change re-renders the previews and the
+         snippet, exactly like a place change. This page also
+         honors ?layout= / ?theme= in its own address. ---- */
+      var wLayout = "horizontal", wTheme = "light";
+      try {
+        var qp2 = new URLSearchParams(window.location.search || "");
+        var ql = qp2.get("layout");
+        if (ql === "vertical" || ql === "flag") wLayout = ql;
+        if (qp2.get("theme") === "dark") wTheme = "dark";
+      } catch (e) { }
+      /* [frame width, preview height, snippet height] per layout */
+      var W_DIMS = { horizontal: [360, 190, 200], vertical: [300, 340, 340], flag: [320, 360, 360] };
+      function wSuffix() { return (wLayout === "horizontal" ? "" : "-" + wLayout) + (wTheme === "dark" ? "-dark" : ""); }
+      function wSrc(code) { return "widget/" + code + wSuffix() + ".html?layout=" + wLayout + "&theme=" + wTheme; }
+      function syncSeg(attr, val) {
+        document.querySelectorAll("[data-" + attr + "]").forEach(function (b) {
+          b.setAttribute("aria-pressed", b.getAttribute("data-" + attr) === val ? "true" : "false");
+        });
+      }
+      document.querySelectorAll("[data-layout]").forEach(function (b) {
+        b.addEventListener("click", function () { wLayout = b.getAttribute("data-layout"); syncSeg("layout", wLayout); if (F) applySelection(); });
+      });
+      document.querySelectorAll("[data-theme]").forEach(function (b) {
+        b.addEventListener("click", function () { wTheme = b.getAttribute("data-theme"); syncSeg("theme", wTheme); if (F) applySelection(); });
+      });
+      syncSeg("layout", wLayout);
+      syncSeg("theme", wTheme);
+
       /* ---- previews (unchanged model): the resolved place's
          country widget, plus the subdivision's own widget when
          the place is one. The baked first paint is the U.S.
@@ -108,8 +159,10 @@
           pvSubFrame = document.getElementById("w-pv-sub-frame"),
           pvSubLabel = document.getElementById("w-pv-sub-label");
       function setPreview(frame, label, code, labelText, placeName) {
-        var src = "widget/" + code + ".html";
+        var src = wSrc(code);
         if (frame.getAttribute("src") !== src) frame.src = src;
+        var d = W_DIMS[wLayout];
+        frame.width = d[0]; frame.height = d[1];
         frame.title = "Flag status — " + placeName;
         label.textContent = labelText;
       }
@@ -160,7 +213,8 @@
       function applySelection() {
         var code = selectionToCode(F.state),
             info = PLACE_INFO[code] || PLACE_INFO["us"];
-        ta.value = '<iframe src="https://flagregister.com/widget/' + code + '.html" width="360" height="200" style="border:0;max-width:100%" title="Flag status — ' + info.name + '" loading="lazy"></iframe>';
+        var d = W_DIMS[wLayout];
+        ta.value = '<iframe src="https://flagregister.com/widget/' + code + wSuffix() + '.html?layout=' + wLayout + '&theme=' + wTheme + '" width="' + d[0] + '" height="' + d[2] + '" style="border:0;max-width:100%" title="Flag status — ' + info.name + '" loading="lazy"></iframe>';
         showPreviews(code);
       }
 
