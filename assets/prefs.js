@@ -5,8 +5,11 @@
  * expiry, path=/, SameSite=Lax, shared by every surface (register,
  * Flag Calendar, Flag Code, widget landing). Schema (v2):
  *
- *   country         covered-country code: us | ca | au | gb | nz |
- *                   nl | de | ie | in | ph | za | sg
+ *   country         country code: the covered set (us | ca | au |
+ *                   gb | nz | nl | de | ie | in | ph | za | sg) plus,
+ *                   since 2026-12-11, every other country with
+ *                   register records (the generated extension
+ *                   below)
  *   usState         U.S. state/territory code, or null
  *   source          how the location was set: geo | manual | inferred
  *   locateAttempted true once the one-time locate attempt has run
@@ -67,6 +70,18 @@
     sg: "singapore" };
   var COUNTRY_CODES = ["us", "ca", "au", "gb", "nz", "nl", "de", "ie", "in",
     "ph", "za", "sg"];
+  /* The four tables above carry the covered countries statically.
+     generate.py replaces the marker below with Object.assign /
+     push statements extending all four tables to every further
+     country with register records (the widget extension, Bill,
+     2026-12-11), derived from the same data as the widgets
+     themselves — so a place picked for any country with records
+     is honored by setLocation and by the bootstrap on every
+     surface, and these tables can never lag the widget picker. */
+    Object.assign(COUNTRY_NAMES, {"at": "Austria", "bs": "Bahamas", "bd": "Bangladesh", "bb": "Barbados", "be": "Belgium", "br": "Brazil", "cl": "Chile", "co": "Colombia", "cu": "Cuba", "dk": "Denmark", "do": "Dominican Republic", "et": "Ethiopia", "fi": "Finland", "fr": "France", "gh": "Ghana", "gr": "Greece", "gy": "Guyana", "ht": "Haiti", "id": "Indonesia", "it": "Italy", "jo": "Jordan", "ke": "Kenya", "kw": "Kuwait", "lb": "Lebanon", "np": "Nepal", "ng": "Nigeria", "no": "Norway", "pk": "Pakistan", "pl": "Poland", "pt": "Portugal", "qa": "Qatar", "es": "Spain", "lk": "Sri Lanka", "se": "Sweden", "th": "Thailand", "ae": "United Arab Emirates", "ve": "Venezuela", "vn": "Vietnam"});
+  Object.assign(NAME_TO_CODE, {"Austria": "at", "Bahamas": "bs", "Bangladesh": "bd", "Barbados": "bb", "Belgium": "be", "Brazil": "br", "Chile": "cl", "Colombia": "co", "Cuba": "cu", "Denmark": "dk", "Dominican Republic": "do", "Ethiopia": "et", "Finland": "fi", "France": "fr", "Ghana": "gh", "Greece": "gr", "Guyana": "gy", "Haiti": "ht", "Indonesia": "id", "Italy": "it", "Jordan": "jo", "Kenya": "ke", "Kuwait": "kw", "Lebanon": "lb", "Nepal": "np", "Nigeria": "ng", "Norway": "no", "Pakistan": "pk", "Poland": "pl", "Portugal": "pt", "Qatar": "qa", "Spain": "es", "Sri Lanka": "lk", "Sweden": "se", "Thailand": "th", "United Arab Emirates": "ae", "Venezuela": "ve", "Vietnam": "vn"});
+  Object.assign(WIDGET_NATIONAL, {"at": "austria", "bs": "bahamas", "bd": "bangladesh", "bb": "barbados", "be": "belgium", "br": "brazil", "cl": "chile", "co": "colombia", "cu": "cuba", "dk": "denmark", "do": "dominican-republic", "et": "ethiopia", "fi": "finland", "fr": "france", "gh": "ghana", "gr": "greece", "gy": "guyana", "ht": "haiti", "id": "indonesia", "it": "italy", "jo": "jordan", "ke": "kenya", "kw": "kuwait", "lb": "lebanon", "np": "nepal", "ng": "nigeria", "no": "norway", "pk": "pakistan", "pl": "poland", "pt": "portugal", "qa": "qatar", "es": "spain", "lk": "sri-lanka", "se": "sweden", "th": "thailand", "ae": "united-arab-emirates", "ve": "venezuela", "vn": "vietnam"});
+  COUNTRY_CODES.push("at", "bs", "bd", "bb", "be", "br", "cl", "co", "cu", "dk", "do", "et", "fi", "fr", "gh", "gr", "gy", "ht", "id", "it", "jo", "ke", "kw", "lb", "np", "ng", "no", "pk", "pl", "pt", "qa", "es", "lk", "se", "th", "ae", "ve", "vn");
 
   function read() {
     try {
