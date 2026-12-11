@@ -335,7 +335,7 @@
     bar.setAttribute("role", "region");
     bar.setAttribute("aria-label", "Cookie notice");
     bar.innerHTML = "<p>Flag Register uses <strong>one cookie</strong> to remember your " +
-      "place and filters — nothing else. No tracking, no advertising. " +
+      "place and filters. Visits are counted with GoatCounter — no cookies, no personal data, no advertising. " +
       '<a href="' + siteRoot() + 'about.html#cookies">Cookies &amp; privacy</a></p>';
     var btn = document.createElement("button");
     btn.type = "button";
