@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NJ Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-05@flagregister.com
-DTSTAMP:20261211T203616Z
+DTSTAMP:20261211T203637Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Borough of Fair Haven\, New Jersey
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/evan-sands-2026-2026-12-05
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261211T203616Z
+DTSTAMP:20261211T203637Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-10@flagregister.com
-DTSTAMP:20261211T203616Z
+DTSTAMP:20261211T203637Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Sussex County Board of County Commissioners\, New Jersey
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/evan-sands-2026-2026-12-10
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16@flagregister.com
-DTSTAMP:20261211T203616Z
+DTSTAMP:20261211T203637Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Evan Sands — Governor of New Jersey
@@ -42,7 +42,7 @@ URL:https://flagregister.com/event/evan-sands-2026-2026-12-16
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-memorial-day-2027-05-31@flagregister.com
-DTSTAMP:20261211T203616Z
+DTSTAMP:20261211T203637Z
 DTSTART:20270531T000000
 DTEND:20270531T120000
 SUMMARY:Memorial Day — 4 U.S.C. § 7(m) — by statute
@@ -51,7 +51,7 @@ URL:https://flagregister.com/event/memorial-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-patriot-day-2027-09-11@flagregister.com
-DTSTAMP:20261211T203616Z
+DTSTAMP:20261211T203637Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Patriot Day — 36 U.S.C. § 144 — by statute
@@ -60,7 +60,7 @@ URL:https://flagregister.com/event/patriot-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-pearl-harbor-remembrance-day-2027-12-07@flagregister.com
-DTSTAMP:20261211T203616Z
+DTSTAMP:20261211T203637Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day — 36 U.S.C. § 129 — by statute

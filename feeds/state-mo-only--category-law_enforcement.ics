@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MO · Law enforcement Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.com
-DTSTAMP:20261211T203617Z
+DTSTAMP:20261211T203637Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Joshua Phillip Kerr — Governor of Missouri
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/joshua-phillip-kerr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.com
-DTSTAMP:20261211T203617Z
+DTSTAMP:20261211T203637Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri
