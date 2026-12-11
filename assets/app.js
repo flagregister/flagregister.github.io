@@ -575,6 +575,13 @@
         terrs.map(function (t) { return '<option' + (state.territory === t ? " selected" : "") + ' value="' + esc(t) + '">' + esc(t) + "</option>"; }).join("");
     } else {
       terrWrap.hidden = true;
+      /* The territory cascade belongs to International only.
+         Empty the select while the scope is U.S. so the hidden
+         control can never hold a stale territory from the other
+         scope (it is rebuilt from state if the scope switches
+         back). */
+      terrSel.innerHTML = "";
+      terrSel.value = "";
     }
     document.getElementById("btn-locate").style.display = state.scope === "us" ? "" : "none";
     document.querySelectorAll(".scope-switch button").forEach(function (b) {
@@ -696,6 +703,42 @@
     fillFilters(); render();
   }
 
+  /* The ONE transition for a resolved location — "Use my
+     location" and the shared bootstrap's fr-location event both
+     land here, so a location-driven change can never diverge
+     from a manual scope/place change: every scope-dependent
+     field moves together (scope, the U.S. place, the
+     international country, AND the territory) before the
+     controls are rebuilt and the view renders, so the controls,
+     the rendered list, and — via savePrefs — the saved filters
+     always agree. A resolved location carries no territory
+     (geolocation resolves a country, and for the U.S. a state;
+     nothing finer), so the territory resets to the resolved
+     country's national view, and the other scope's fields are
+     cleared. (This is where Bill's 2026-12-10 bug lived: the
+     geo path set scope + place but left state.country and
+     state.territory holding the previous International pick, so
+     the territory control kept a selection the view had left.)
+     Returns false when the location names no covered country. */
+  function applyLocationView(loc) {
+    if (!loc || !loc.country) return false;
+    if (loc.country === "us") {
+      state.scope = "us";
+      sel.usPlace = loc.usState || "";
+      state.country = "";
+      state.territory = "";
+    } else if (window.FRGeo && window.FRGeo.countryNames[loc.country]) {
+      state.scope = "intl";
+      state.country = window.FRGeo.countryNames[loc.country];
+      state.territory = "";
+    } else {
+      return false;
+    }
+    fillFilters();
+    render();
+    return true;
+  }
+
   /* "Use my location": browser geolocation matched approximately
      against state bounding boxes, client-side. It only sets the
      Place filter; a denial, an unavailable fix, or a point outside
@@ -732,37 +775,33 @@
          table below is the fallback if the helper failed to load. */
       var resolved = (window.FRGeo && window.FRGeo.resolveCoordinates)
         ? window.FRGeo.resolveCoordinates(lat, lng) : null;
-      var found = resolved && resolved.country === "us" ? (resolved.usState || "") : "";
       if (!resolved) {
+        var found = "";
         Object.keys(STATE_BBOX).forEach(function (code) {
           var b = STATE_BBOX[code];
           if (lat >= b[0] && lat <= b[1] && lng >= b[2] && lng <= b[3]) found = code;
         });
         if (found) resolved = { country: "us", usState: found };
       }
+      if (!resolved || !applyLocationView(resolved)) {
+        say("That location is outside the United States in the record — pick a state from the list.");
+        return;
+      }
       userTouched = true;
-      if (resolved && window.FRPrefs) {
+      /* The shared location is written AFTER the view transition:
+         the render above already saved the reconciled filters,
+         and writing the geo location last keeps the cookie's
+         source "geo" — savePrefs' own setLocation pass would
+         otherwise re-mark it "manual" — with geography identical
+         to what the controls now show. */
+      if (window.FRPrefs) {
         window.FRPrefs.setLocation({ country: resolved.country,
           usState: resolved.usState || null, source: "geo" }, { attempted: true });
       }
-      if (found) {
-        /* The same path as picking the state in the dropdown:
-           set sel.usPlace, rebuild the controls (fillFilters
-           reads sel.usPlace, so the dropdown itself shows the
-           state), then render. */
-        sel.usPlace = found;
-        state.scope = "us";
-        fillFilters(); render();
-        say("Showing " + placeName(found) + " — set from your approximate location.");
-      } else if (resolved && resolved.country !== "us" && window.FRGeo) {
-        state.scope = "intl";
-        state.country = window.FRGeo.countryNames[resolved.country] || "";
-        state.territory = "";
-        fillFilters(); render();
-        say("Showing " + state.country + " — set from your approximate location.");
-      } else {
-        say("That location is outside the United States in the record — pick a state from the list.");
-      }
+      say("Showing " + (resolved.country === "us" && resolved.usState
+        ? placeName(resolved.usState)
+        : (window.FRGeo ? window.FRGeo.countryNames[resolved.country] : resolved.country)) +
+        " — set from your approximate location.");
     }, function () {
       say("Location was not shared — pick a state from the list.");
     }, { timeout: 8000 });
@@ -1046,20 +1085,12 @@
      visitor has already taken the controls. */
   window.addEventListener("fr-location", function (e) {
     if (hadFilterParams || deepId || userTouched) return;
-    var d = (e && e.detail) || {};
-    if (d.country === "us" && d.usState) {
-      state.scope = "us"; sel.usPlace = d.usState;
-    } else if (d.country && d.country !== "us" && window.FRGeo) {
-      state.scope = "intl";
-      state.country = window.FRGeo.countryNames[d.country] || "";
-      state.territory = "";
-    } else if (d.country === "us") {
-      state.scope = "us"; sel.usPlace = "";
-    } else {
-      return;
-    }
-    fillFilters();
-    render();
+    /* The same single transition "Use my location" takes, so a
+       bootstrap-resolved location reconciles every control too
+       (this handler's U.S. branch used to leave the previous
+       country/territory standing in state, exactly as the geo
+       button's path did). */
+    applyLocationView((e && e.detail) || {});
   });
   if (deepId) {
     var nodes = document.querySelectorAll('[data-ev="' + deepId + '"]');

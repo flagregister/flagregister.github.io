@@ -177,6 +177,15 @@
           });
           placeSel.value = view.usCode;
           terrWrap.hidden = true;
+          /* The territory cascade belongs to International only:
+             empty the select while the scope is U.S. so the
+             hidden control can never hold a stale territory from
+             the other scope (fillTerritory rebuilds it when the
+             scope switches back). The saved state is reconciled
+             in the same transition — writeShared's U.S. branch
+             writes the register filters with territory "". */
+          terrSel.innerHTML = "";
+          terrSel.value = "";
         }
       }
       function apply() {

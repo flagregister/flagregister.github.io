@@ -20,6 +20,18 @@
   --card: #FFFDF4;
 }
 * { box-sizing: border-box; }
+/* The hidden attribute is the site's one visibility switch (filter
+   rows, the Reset button, popovers, switcher sections are all
+   toggled through it) — but an author display rule silently
+   overrides the UA's [hidden] rule, so .control's display:flex and
+   .mini-btn's display:inline-flex left "hidden" rows and buttons
+   rendered: the register's Territory row (and its stale selection)
+   stayed on screen in U.S. scope, the national-events row and the
+   Reset button showed when their state said hidden. Restore the
+   contract globally: hidden always means not rendered. (Found via
+   Bill's Use-my-location report, 2026-12-10; the widget previews'
+   local rule further down is now redundant but harmless.) */
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
