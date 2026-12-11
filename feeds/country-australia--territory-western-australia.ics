@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Australia · Western Australia Half-mast Events
 BEGIN:VEVENT
 UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART:20261111T103000
 DTEND:20261111T110200
 SUMMARY:Remembrance Day — Commonwealth Flag Officer
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11-b8c18a
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-bondi-beach-attack-commemoration-victims-of-the-antisemitic-terrorist-attack-at-bondi-beach-one-year-on-2026-12-14@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Bondi Beach Attack – Commemoration — Commonwealth Flag Officer
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/bondi-beach-attack-commemoration-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-au-anzac-day-2027-04-25@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART:20270425T000000
 DTEND:20270425T120000
 SUMMARY:ANZAC Day — Standing rule
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/anzac-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-au-remembrance-day-2027-11-11@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART:20271111T103000
 DTEND:20271111T110200
 SUMMARY:Remembrance Day — Standing rule

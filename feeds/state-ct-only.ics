@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CT Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-victims-of-the-sandy-hook-elementary-school-tragedy-the-twenty-children-and-six-adults-killed-in-newtown-anniversary-obs@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Victims of the Sandy Hook Elementary School tragedy — Governor of Connecticut

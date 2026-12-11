@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Service member Half-Staff Events
 BEGIN:VEVENT
 UID:intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261128
 SUMMARY:Delio Gómez Ochoa — President of the Dominican Republic
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/delio-g-mez-ochoa-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261128
 SUMMARY:Sarah Beckstrom and Andrew Wolfe — Governor of West Virginia
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/sarah-beckstrom-and-andrew-wolfe-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:wi-2026-kenneth-gift@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Kenneth Mace Gift — Governor of Wisconsin
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/kenneth-mace-gift-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1@flagregister.com
-DTSTAMP:20261211T175125Z
+DTSTAMP:20261211T202547Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:William A. Gervais Jr. — Governor of Massachusetts
