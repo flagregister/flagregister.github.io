@@ -250,12 +250,12 @@ section.block > h2 .count { color: var(--red); }
 /* Social links — one list, rendered from the generator's
    SOCIAL_LINKS partial in two forms. The labeled buttons below
    (.social-links) appear only in the About page's follow-along
-   section. Every footer instead carries the icon-only row
+   section. Every footer instead carries the simple glyph row
    (.footer-social): Bill (2026-12-11) asked for the footer
-   buttons to become "much simpler — a row of simple icons," so
-   the footer shows just the brand glyphs — no visible label, no
-   border or box — while each link keeps its full accessible name
-   via aria-label. Navy on cream clears AA; the hover fill and
+   buttons to become "much simpler — a row of simple icons," and
+   later the same day asked for a small visible caption under
+   each glyph, matching the feeds row — no border or box, and
+   each link keeps its full accessible name via aria-label. Navy on cream clears AA; the hover fill and
    the red focus outline keep state visible on the buttons, and
    the footer icons get a color shift plus the same red focus
    ring. */
@@ -283,8 +283,9 @@ section.block > h2 .count { color: var(--red); }
    padding keeps each link's hit area at 40px square for touch.
    The homepage's "Feeds:" line (.footer-feeds) is the matched
    pair (Bill, 2026-12-11): same bold label, same icon row —
-   RSS glyphs for the three RSS feeds and a calendar glyph for
-   the .ics feed, each feed link's full name carried in its
+   RSS glyphs for the three RSS feeds, calendar glyphs for the
+   two .ics feeds, and database glyphs for the two open-data
+   JSON links, each feed link's full name carried in its
    aria-label/title and a short visible caption under its glyph
    (see .footer-feed-link below). The two rows share the rules
    below so they cannot drift apart. */
@@ -309,20 +310,20 @@ section.block > h2 .count { color: var(--red); }
 .footer-social-link:focus-visible, .footer-feed-link:focus-visible {
   outline: 3px solid var(--red); outline-offset: 2px; color: var(--red-text);
 }
-/* Feed links stack a short visible caption under the glyph
-   (Bill, 2026-12-11): three identical RSS glyphs cannot be told
-   apart, and title tooltips never appear on touch devices. The
-   caption rides inside the link, in the footer's small text and
-   the link's own color (navy here, the dark scheme's light
-   periwinkle there), and the hit area stays at least 40px in
-   both dimensions. The Follow row stays icon-only — the brand
-   glyphs identify themselves. */
-.footer-feed-link {
+/* Both footer rows stack a short visible caption under the
+   glyph (Bill, 2026-12-11): three identical RSS glyphs cannot
+   be told apart, and title tooltips never appear on touch
+   devices — and Bill then asked for the same captions on the
+   Follow row's platform icons. The caption rides inside the
+   link, in the footer's small text and the link's own color
+   (navy here, the dark scheme's light periwinkle there), and
+   the hit area stays at least 40px in both dimensions. */
+.footer-feed-link, .footer-social-link {
   flex-direction: column; gap: 2px;
   width: auto; height: auto; min-width: 40px; min-height: 40px;
   padding: 6px 8px;
 }
-.feed-caption { font-size: 11px; line-height: 1.2; }
+.footer-caption { font-size: 11px; line-height: 1.2; }
 
 @media (max-width: 640px) {
   .site-header .wrap { flex-wrap: wrap; }
