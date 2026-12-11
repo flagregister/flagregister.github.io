@@ -502,26 +502,44 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   .site-footer .feeds a { display: inline-block; padding: 7px 2px; }
   .cal-menu a { padding: 10px 4px; }
 
-  /* Concise event cards (Bill, 2026-12-10): on a phone, a listing
-     card shows only the fields that identify the event and where
-     it applies — the title (the link to the event's own page), the
-     proclamation subtitle, the authority and place line, the date
-     window, the Applies-to note, the scope line, the certainty
-     pill (and the Annual observance badge), the place-match note,
-     Details & notes, and the card actions. Secondary fields are
-     display:none inside this query only: the category chip, the
-     level pill (the authority line above it already names the
-     issuer), the full "Also announced by" list, and the source
-     line. Nothing essential is lost to any reader: every hidden
-     field stands in full on the event's own page, one tap away on
-     the card's title — the category as a record row, the
-     announcements under "Announcements on record", the source
-     link with them. Same markup, same pages; desktop rendering is
-     untouched because the rules live entirely in this block. */
+  /* Concise event cards (Bill, 2026-12-10, sharpened the same
+     evening): on a phone, a listing card carries literally only
+     the essentials — the title (the link to the event's own page),
+     the proclamation subtitle, the date window, and the certainty
+     pill when the end date is not Verified (a Verified end renders
+     no pill at all, per the badge rule) with the Annual observance
+     badge. Everything else is display:none inside this query only:
+     the authority + place line, the category chip, the level pill,
+     the Applies-to note, the scope line, the announcement lines
+     (the full "Also announced by" list and the place-match note),
+     Details & notes, the source line, and the card actions (Copy
+     notice / Add to calendar — repeated on the event's own page,
+     so the listing need not carry them). Nothing is lost to any
+     reader: the event page, one tap away on the card's title,
+     holds every dropped field — the authority and place as record
+     rows, the category as a record row, the notes under "Notes",
+     the scope under "Scope of the order", the announcements
+     under "Announcements on record" with their source links, and
+     the two actions under the record. The card box itself
+     tightens — padding, line spacing, the gaps between the kept
+     lines, and the space between cards — bringing a card to
+     roughly a third of its original height. Same markup, same
+     pages; desktop rendering is untouched because the rules live
+     entirely in this block. */
+  .event { padding: 9px 12px; margin-bottom: 8px; line-height: 1.25; }
+  .event h3 { margin-bottom: 2px; }
+  .event .event-sub { margin: 0 0 2px; }
+  .event .dates { margin-top: 1px; }
+  .event .chips { margin-top: 5px; }
+  .event .meta { display: none; }
   .event .chips .chip { display: none; }
   .event .pill.level { display: none; }
-  .event .announce:not(.match-note) { display: none; }
+  .event .applies { display: none; }
+  .event .scope-text { display: none; }
+  .event .announce { display: none; }
+  .event details { display: none; }
   .event .source { display: none; }
+  .event .card-actions { display: none; }
 }
 
 /* Narrowest phones: the calendar table's longest single words

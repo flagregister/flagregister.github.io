@@ -723,7 +723,17 @@
     if (!btn) return;
     var act = btn.getAttribute("data-act");
     if (act === "reset") { F.reset(); return; }
-    var ev = findEvent(btn.getAttribute("data-ev") || "");
+    var evId = btn.getAttribute("data-ev") || "";
+    if (!evId && act === "ics") {
+      /* The menu's Download .ics anchor carries no data-ev of its
+         own; resolve the event from the Add to calendar button in
+         the same action row. (Without this, the lookup below got
+         "" and the download silently did nothing.) */
+      var row = btn.closest(".card-actions");
+      var calBtn = row && row.querySelector('[data-act="cal"]');
+      if (calBtn) evId = calBtn.getAttribute("data-ev") || "";
+    }
+    var ev = findEvent(evId);
     if (!ev) return;
     if (act === "copy") {
       var text = noticeText(ev);
