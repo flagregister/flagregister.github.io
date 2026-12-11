@@ -150,6 +150,37 @@
     if (st.indexOf("(news)") !== -1) return "official notice (republished)";
     return "official record";
   }
+  /* Announcement presentation order (Bill, 2026-12-11): highest
+     authority first (kind ranks mirror the generator's
+     US_KIND_RANK), then alphabetically by announcing authority,
+     then official sources before news, then by date. Mirrors the
+     generator's announcement_sort_key(); data.js already arrives
+     sorted from load_data, and this keeps any client-side list
+     built from the same announcements in the same order. */
+  var ANNOUNCE_KIND_RANK = { president: 0, governor: 1, territorial_governor: 1, mayor: 2, local: 3 };
+  function announcementCompare(primaryUrl) {
+    return function (a, b) {
+      var ra = ANNOUNCE_KIND_RANK[a.authorityKind] != null ? ANNOUNCE_KIND_RANK[a.authorityKind] : 4;
+      var rb = ANNOUNCE_KIND_RANK[b.authorityKind] != null ? ANNOUNCE_KIND_RANK[b.authorityKind] : 4;
+      if (ra !== rb) return ra - rb;
+      var na = (a.authority || "").toLowerCase(), nb = (b.authority || "").toLowerCase();
+      if (na !== nb) return na < nb ? -1 : 1;
+      var wa = sourceLinkLabel(a.sourceType) === "news report" ? 1 : 0;
+      var wb = sourceLinkLabel(b.sourceType) === "news report" ? 1 : 0;
+      if (wa !== wb) return wa - wb;
+      var da = a.start || "", db = b.start || "";
+      if (da !== db) return da < db ? -1 : 1;
+      /* Full ties: the record's own credited announcement first. */
+      var pa = primaryUrl && a.sourceUrl === primaryUrl ? 0 : 1;
+      var pb = primaryUrl && b.sourceUrl === primaryUrl ? 0 : 1;
+      if (pa !== pb) return pa - pb;
+      var ua = a.sourceUrl || "", ub = b.sourceUrl || "";
+      return ua < ub ? -1 : ua > ub ? 1 : 0;
+    };
+  }
+  function sortedAnnouncements(ev) {
+    return (ev.announcements || []).slice().sort(announcementCompare(ev.sourceUrl || ""));
+  }
   function levelOf(ev) {
     if (ev.basisClass) return ev.basisClass;
     if (ev.scope === "intl") return "International";
@@ -176,16 +207,17 @@
       (ev.kind === "observance" ? '<span class="pill observance">Annual observance</span>' : "");
     var applies = ev.appliesTo ? '<div class="applies">Applies to ' + esc(ev.appliesTo) + "</div>" : "";
     var also = "";
-    if (ev.announcements && ev.announcements.length > 1) {
+    var anns = sortedAnnouncements(ev);
+    if (anns.length > 1) {
       var otherNames = [];
-      ev.announcements.slice(1).forEach(function (a) {
+      anns.slice(1).forEach(function (a) {
         if (otherNames.indexOf(a.authority) === -1) otherNames.push(a.authority);
       });
       also = '<div class="announce">Also announced by: ' + otherNames.map(esc).join("; ") + "</div>";
     }
     var via = [];
     if (state.place && ev.place !== state.place) {
-      via = via.concat((ev.announcements || []).filter(function (a) { return a.jurisdiction === state.place; }));
+      via = via.concat(anns.filter(function (a) { return a.jurisdiction === state.place; }));
     }
     var viaLine = "";
     if (via.length) {
