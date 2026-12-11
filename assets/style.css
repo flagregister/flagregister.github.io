@@ -470,6 +470,20 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   .site-header img.mark { width: 52px; height: 52px; }
   .brand-link { gap: 12px; }
   .site-header .tagline { font-size: 14px; }
+  /* Tagline wrap (2026-12-11): the longer tagline adopted that day
+     ("The official record of every flag lowering — and why") could
+     not wrap — .brand-link is flex:none and the tagline sized to
+     its 321px max-content, so the 385px brand block ran past the
+     right edge of a 390px phone (11px page overflow; 41px at
+     360px) and the tail "— and why" sat off-screen. On phones the
+     brand block may now shrink to the header's content box, and
+     the tagline breaks at its phrase boundary: line one is "The
+     official record of every flag lowering", the tail span drops
+     to its own line. Desktop is untouched (the span is inline
+     there and these rules live only in this query). */
+  .brand-link { flex: 1 1 auto; min-width: 0; }
+  .brand-link > div { min-width: 0; }
+  .site-header .tagline .tagline-tail { display: block; }
   .site-header nav { flex: 1 1 100%; width: 100%; display: flex; gap: 2px; }
   .site-header nav a {
     flex: 1 1 0; margin-left: 0;
