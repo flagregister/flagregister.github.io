@@ -505,10 +505,14 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   /* Concise event cards (Bill, 2026-12-10, sharpened the same
      evening): on a phone, a listing card carries literally only
      the essentials — the title (the link to the event's own page),
-     the proclamation subtitle, the date window, and the certainty
-     pill when the end date is not Verified (a Verified end renders
-     no pill at all, per the badge rule) with the Annual observance
-     badge. Everything else is display:none inside this query only:
+     the proclamation subtitle, and the date window, with the Annual
+     observance badge. The certainty pill is display:none here too
+     (Bill, 2026-12-10): in listings it only ever flags an uncertain
+     end (a Verified end renders no pill at all, per the badge rule),
+     and on a phone that flag is redundant — the date line already
+     marks an assumed / unconfirmed / interment end in red bold
+     (.dates .marker). Desktop listings keep the pill; event pages
+     never carried it. Everything else is display:none inside this query only:
      the authority + place line, the category chip, the level pill,
      the Applies-to note, the scope line, the announcement lines
      (the full "Also announced by" list and the place-match note),
@@ -534,6 +538,7 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   .event .meta { display: none; }
   .event .chips .chip { display: none; }
   .event .pill.level { display: none; }
+  .event .pill.certainty { display: none; }
   .event .applies { display: none; }
   .event .scope-text { display: none; }
   .event .announce { display: none; }
