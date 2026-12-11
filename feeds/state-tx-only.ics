@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — TX Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-adolfo-mijares-midland-county-sheriff-s-deputy-killed-in-the-line-of-duty-december-6-2026-governor-2026-12-10@flagregister.com
+DTSTAMP:20261211T020159Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Adolfo Mijares — Governor of Texas
+DESCRIPTION:Midland County Sheriff's Deputy\; killed in the line of duty December 6\, 2026. Half-staff: 2026-12-10 to 2026-12-10. Ordered by Governor of Texas. Event: https://flagregister.com/event/adolfo-mijares-2026 Official proclamation: https://signalnewsodessa.com/story/162813/midland-county-flags-to-fly-at-half-staff-in-honor-of-sheriffs-deputy-adolfo-mijares/
+URL:https://flagregister.com/event/adolfo-mijares-2026
+END:VEVENT
 END:VCALENDAR

@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CT · Remembrance day Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261211T011414Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

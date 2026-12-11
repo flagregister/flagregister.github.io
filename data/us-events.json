@@ -121,6 +121,64 @@
     ]
   },
   {
+    "id": "watch-evan-sands-barnegat-township-police-officer-killed-in-the-line-of-duty-december-2-2026-local-2026-12-10",
+    "title": "Evan Sands",
+    "subtitle": "Barnegat Township Police Officer; killed in the line of duty December 2, 2026",
+    "authority": "Borough of New Providence, New Jersey",
+    "jurisdiction": "NJ",
+    "level": "local",
+    "category": "law_enforcement",
+    "startDate": "2026-12-10",
+    "startTime": null,
+    "endDate": "2026-12-16",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-16",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Evan Sands — Barnegat Township Police Officer; killed in the line of duty December 2, 2026",
+    "notes": "Borough News posted December 10, 2026: Flags will be flown at half-staff in honor of Officer Evan Sands from December 10 through December 16, the day of his funeral. New Providence stands with his loved ones and the Barnegat Police Department. Local echo of the statewide observance for Sands.",
+    "sourceUrl": "http://www.newprov.us/m/newsflash/Home/Detail/1100",
+    "announcements": [
+      {
+        "authority": "Borough of New Providence, New Jersey",
+        "jurisdiction": "NJ",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-16",
+        "sourceUrl": "http://www.newprov.us/m/newsflash/Home/Detail/1100"
+      }
+    ]
+  },
+  {
+    "id": "watch-adolfo-mijares-midland-county-sheriff-s-deputy-killed-in-the-line-of-duty-december-6-2026-governor-2026-12-10",
+    "title": "Adolfo Mijares",
+    "subtitle": "Midland County Sheriff's Deputy; killed in the line of duty December 6, 2026",
+    "authority": "Governor of Texas",
+    "jurisdiction": "TX",
+    "level": "state_provincial",
+    "category": "law_enforcement",
+    "startDate": "2026-12-10",
+    "startTime": null,
+    "endDate": "2026-12-10",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-10",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Adolfo Mijares — Midland County Sheriff's Deputy; killed in the line of duty December 6, 2026",
+    "notes": "Gov. Greg Abbott ordered/authorized flags flown at half-staff throughout Midland County in honor of Midland County Sheriff's Deputy Adolfo Mijares, through December 10, 2026, per the opened Dec. 9, 2026 KOSA/First Alert 7 report (also carried by The Midland). The report gives no start date and no end time; Mijares, 30, was shot and killed Dec. 6, 2026 responding to a domestic disturbance call. No matching order posting was found on gov.texas.gov.",
+    "sourceUrl": "https://signalnewsodessa.com/story/162813/midland-county-flags-to-fly-at-half-staff-in-honor-of-sheriffs-deputy-adolfo-mijares/",
+    "announcements": [
+      {
+        "authority": "Governor of Texas",
+        "jurisdiction": "TX",
+        "startDate": null,
+        "endDate": "2026-12-10",
+        "sourceUrl": "https://signalnewsodessa.com/story/162813/midland-county-flags-to-fly-at-half-staff-in-honor-of-sheriffs-deputy-adolfo-mijares/"
+      }
+    ]
+  },
+  {
     "id": "watch-shawn-corbeil-biddeford-public-works-department-member-mayor-2026-12-09",
     "title": "Shawn Corbeil",
     "subtitle": "City Flag at Half Staff",
@@ -705,20 +763,20 @@
     "startDate": "2026-11-30",
     "startTime": null,
     "endDate": "2026-11-30",
-    "endTime": null,
-    "effectiveEndDate": "2026-12-06",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-11-30",
     "endAssumed": false,
-    "endUnconfirmed": true,
-    "endOpenEnded": true,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
     "honoree": "Francesco Capaldi Jr. — South Kingstown Fire Captain (IAFF Local 3365), died after a medical event on duty",
-    "notes": "No end date stated in the opened release.",
+    "notes": "End resolved this run: funeral date found in local news opened and read — WJAR/NBC 10 report published November 30, 2026 (coastalabc.com) states the funeral begins at 11 that morning at St. Barnabas Episcopal Church in Warwick, and the South Kingstown Insider of December 1, 2026 confirms Capaldi's funeral was held Monday (November 30) in Warwick. Original proclamation sourceUrl retained; order runs through sunset on the funeral day, November 30, 2026. Obituary check: no separate funeral-home obituary with a different date was found; the funeral date comes from the local news funeral report.",
     "sourceUrl": "https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-honor-fallen-fire-captain-francesco-capaldi-jr",
     "announcements": [
       {
         "authority": "Governor of Rhode Island",
         "jurisdiction": "RI",
         "startDate": "2026-11-30",
-        "endDate": "2026-12-06",
+        "endDate": "2026-11-30",
         "sourceUrl": "https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-honor-fallen-fire-captain-francesco-capaldi-jr"
       },
       {
@@ -5306,21 +5364,21 @@
     "category": "public_official",
     "startDate": "2026-07-12",
     "startTime": null,
-    "endDate": "2026-07-12",
-    "endTime": "date of interment",
-    "effectiveEndDate": "2026-08-02",
+    "endDate": "2026-07-29",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-07-29",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "U.S. Senator Lindsey O. Graham",
-    "notes": "Executive Order 2026-15, effective immediately Jul 12, until interment.",
+    "notes": "Executive Order 2026-15, effective immediately Jul 12, 2026, until interment. RESOLVED this run: the interment date was found and verified from pages opened this run — the U.S. Senate funeral schedule announcement (lgraham.senate.gov) placed the Columbia funeral service on Wednesday, July 29, 2026, followed by a private family burial in Pickens County, and a local report (pumpkintownsc.com, citing FOX Carolina's completed-service report) confirms Graham was buried beside his parents at Mount Zion Cemetery in Central, SC on July 29, 2026. July 29, 2026 is therefore the verified end (through sunset that day). Original proclamation sourceUrl retained.",
     "sourceUrl": "https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-07-12%20FINAL%20Executive%20Order%20No.%202026-15%20-%20Lowering%20Flags%20for%20Senator%20Graham.pdf",
     "announcements": [
       {
         "authority": "Governor of South Carolina",
         "jurisdiction": "SC",
         "startDate": "2026-07-12",
-        "endDate": "2026-08-02",
+        "endDate": "2026-07-29",
         "sourceUrl": "https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-07-12%20FINAL%20Executive%20Order%20No.%202026-15%20-%20Lowering%20Flags%20for%20Senator%20Graham.pdf"
       }
     ]

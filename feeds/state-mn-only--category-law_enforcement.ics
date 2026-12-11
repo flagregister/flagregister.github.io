@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MN · Law enforcement Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:mn-2026-craig-bell@flagregister.com
-DTSTAMP:20261211T011414Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261210
 SUMMARY:Craig Bell — Governor of Minnesota

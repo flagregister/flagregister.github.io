@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Canada · Annual observance Half-mast Events
 BEGIN:VEVENT
 UID:obs-ca-vimy-ridge-day-2027-04-09@flagregister.com
-DTSTAMP:20261211T012742Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:National Day of Remembrance of the Battle of Vimy Ridge — Standing rule
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/national-day-of-remembrance-of-the-battle-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-ca-day-of-mourning-2027-04-28@flagregister.com
-DTSTAMP:20261211T012742Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Day of Mourning for Persons Killed or Injured in the Workplace — Standing rule
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/day-of-mourning-for-persons-killed-or-injured
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-ca-victims-of-terrorism-remembrance-day-2027-06-23@flagregister.com
-DTSTAMP:20261211T012742Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:National Day of Remembrance for Victims of Terrorism — Standing rule
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/national-day-of-remembrance-for-victims-of-te
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-ca-firefighters-national-memorial-day-2027-09-12@flagregister.com
-DTSTAMP:20261211T012742Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Firefighters' National Memorial Day — Standing rule
@@ -42,7 +42,7 @@ URL:https://flagregister.com/event/firefighters-national-memorial-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-ca-police-and-peace-officers-memorial-day-2027-09-26@flagregister.com
-DTSTAMP:20261211T012742Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Police and Peace Officers' National Memorial Day — Standing rule
@@ -51,7 +51,7 @@ URL:https://flagregister.com/event/police-and-peace-officers-national-memorial-d
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-ca-truth-and-reconciliation-day-2027-09-30@flagregister.com
-DTSTAMP:20261211T012742Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:National Day for Truth and Reconciliation — Standing rule
@@ -60,7 +60,7 @@ URL:https://flagregister.com/event/national-day-for-truth-and-reconciliation-202
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-ca-remembrance-day-2027-11-11@flagregister.com
-DTSTAMP:20261211T012742Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Remembrance Day — Standing rule
@@ -69,7 +69,7 @@ URL:https://flagregister.com/event/remembrance-day-2027-2027-11-11-7d6048
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-ca-violence-against-women-remembrance-day-2027-12-06@flagregister.com
-DTSTAMP:20261211T012742Z
+DTSTAMP:20261211T020159Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Standing rule
