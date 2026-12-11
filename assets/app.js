@@ -198,8 +198,8 @@
     var msg = section === "current"
       ? "No active " + viewTerm() + " orders for " + esc(viewPlaceName()) + " as of " + esc(today) + "."
       : "No announced lowerings starting in the next 30 days for " + esc(viewPlaceName()) + " as of " + esc(today) + ".";
-    return '<div class="empty-card"><p>' + msg + '</p><p>' +
-      '<a class="mini-btn link-btn" href="#recent">Jump to Recent</a> ' +
+    return '<div class="empty-card"><p>' + msg + '</p><p class="empty-actions">' +
+      '<a class="mini-btn link-btn" href="#recent">Jump to Recent</a>' +
       '<button type="button" class="mini-btn" data-act="reset">Reset filters</button></p></div>';
   }
 

@@ -89,8 +89,10 @@ a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 }
 .scope-switch { display: flex; border: 2px solid var(--navy); }
 .scope-switch button {
-  appearance: none; border: 0; background: transparent; color: var(--navy);
-  font: inherit; font-size: 14.5px; padding: 7px 14px; cursor: pointer;
+  appearance: none; -webkit-appearance: none; border: 0; background: transparent; color: var(--navy);
+  font: inherit; font-size: 14.5px; line-height: 1.3; text-align: center;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 7px 14px; cursor: pointer;
 }
 .scope-switch button[aria-pressed="true"] { background: var(--navy); color: var(--cream); }
 .control { display: flex; flex-direction: column; gap: 4px; }
@@ -120,7 +122,8 @@ a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 .filter-panel { margin: 20px 0 4px; }
 .tabs { display: flex; gap: 6px; }
 .tab {
-  appearance: none; font: inherit; font-size: 15px; font-weight: 700;
+  appearance: none; -webkit-appearance: none; font: inherit; font-size: 15px; font-weight: 700;
+  line-height: 1.5;
   padding: 9px 20px; cursor: pointer;
   background: var(--cream-dark); color: var(--muted);
   border: 1px solid var(--line); border-bottom: none;
@@ -152,7 +155,9 @@ a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 .subscribe h2 { font-size: 19px; margin: 0 0 8px; }
 .sub-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .sub-btn {
-  display: inline-block; padding: 7px 14px; border: 2px solid var(--navy);
+  display: inline-flex; align-items: center; justify-content: center;
+  line-height: 1.5; text-align: center;
+  padding: 7px 14px; border: 2px solid var(--navy);
   color: var(--navy); text-decoration: none; font-weight: 600; font-size: 14.5px;
   background: var(--cream);
 }
@@ -246,6 +251,7 @@ section.block > h2 .count { color: var(--red); }
 }
 .social-link {
   display: inline-flex; align-items: center; gap: 7px;
+  line-height: 1.5;
   min-height: 40px; padding: 6px 11px;
   border: 1.5px solid var(--navy); border-radius: 3px;
   color: var(--navy); font-weight: 600; text-decoration: none;
@@ -270,15 +276,37 @@ section.block > h2 .count { color: var(--red); }
 }
 .filter-panel .controls { margin-top: 14px; }
 .filter-row .btns { flex-direction: row; flex-wrap: wrap; gap: 8px; align-items: end; margin-left: auto; }
+/* Button normalization (2026-12-10): every button-like control on
+   the site — <button> elements and anchors styled as buttons —
+   shares ONE rendering path, defined here and in the per-class
+   rules below: inline-flex with the label flex-centered, an
+   explicit unitless line-height, inherited font, appearance
+   stripped (prefixed too — WebKit keeps native button layout
+   otherwise), and a 40px minimum height. This rule is the single
+   source for .mini-btn; do not re-declare its layout elsewhere.
+   Why: the empty-state pair "Jump to Recent" (an anchor) /
+   "Reset filters" (a <button>) rendered mismatched on iOS —
+   a.mini-btn.link-btn's old display:inline-block (specificity
+   0,2,1) silently overrode the shared inline-flex centering
+   (0,1,0), so the anchor's label sat in a normal line box pinned
+   to the top of its content box while the button's was centered,
+   and as inline siblings the two baseline-aligned at different
+   offsets (measured: tops 2.9px apart, labels 2.9px apart). */
 .mini-btn {
-  appearance: none; font: inherit; font-size: 13.5px; font-weight: 600;
+  appearance: none; -webkit-appearance: none;
+  font: inherit; font-size: 13.5px; font-weight: 600;
+  line-height: 1.3; text-align: center;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 40px;
   padding: 6px 12px; cursor: pointer; background: var(--card);
   border: 1.5px solid var(--navy); color: var(--navy); border-radius: 3px;
 }
 .mini-btn:hover { background: var(--navy); color: var(--cream); }
 .mini-btn.subscribe-btn { border-color: var(--red-text); color: var(--red-text); }
 .mini-btn.subscribe-btn:hover { background: var(--red-text); color: var(--cream); }
-a.mini-btn.link-btn { text-decoration: none; display: inline-block; }
+/* Anchor-buttons take the shared .mini-btn rendering above; this
+   rule may only take the underline away, never restyle the box. */
+a.mini-btn.link-btn { text-decoration: none; }
 .more-drawer .controls { margin: 0; border-top: none; }
 .locate-note { font-size: 13.5px; color: var(--muted); margin: 8px 2px 0; }
 .sub-popover {
@@ -306,6 +334,12 @@ a.mini-btn.link-btn { text-decoration: none; display: inline-block; }
   padding: 13px 16px; margin: 0 0 10px;
 }
 .empty-card p { margin: 4px 0; }
+/* The empty-state actions are a flex row, never inline siblings:
+   inline-level anchor/button pairs baseline-align, and the two
+   element types carry different baselines, which is what offset
+   "Jump to Recent" / "Reset filters" (button normalization,
+   2026-12-10). Stretch makes the pair equal-height by construction. */
+.empty-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
 
 /* Event pages */
 .crumb { margin: 16px 0 6px; font-size: 14px; }
@@ -350,7 +384,8 @@ dl.record dd { margin: 0; font-size: 15px; }
   display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 6px;
 }
 .country-switch .cs-btn {
-  appearance: none; font: inherit; font-size: 14.5px; font-weight: 600;
+  appearance: none; -webkit-appearance: none; font: inherit; font-size: 14.5px; font-weight: 600;
+  line-height: 1.5; text-align: center; justify-content: center;
   padding: 7px 14px; cursor: pointer; text-decoration: none;
   background: var(--card); color: var(--navy);
   border: 2px solid var(--navy); border-radius: 3px;
@@ -402,9 +437,11 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
 }
 .brand-link:hover { color: inherit; }
 /* Touch targets: ~40px minimum on the filter row, card actions,
-   switchers, and picker controls. */
+   switchers, and picker controls. (.mini-btn's 40px and its
+   centering live in its own rule — see "Button normalization"
+   above; the switcher and picker rules below carry the same
+   explicit line-height treatment.) */
 .control select, .control input { min-height: 40px; }
-.mini-btn { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; }
 .scope-switch button { min-height: 40px; }
 .country-switch .cs-btn { min-height: 40px; display: inline-flex; align-items: center; }
 .tab { min-height: 40px; }
