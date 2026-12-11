@@ -25,6 +25,7 @@ a{color:#19155D}
 
 html,body{height:100%;overflow:hidden}
 body{background:#BFD9F2}
+.ext{position:absolute;inset:0;background:#BFD9F2}
 .scene{position:absolute;left:50%;top:50%;width:320px;height:360px;transform:translate(-50%,-50%) scale(1);background:linear-gradient(#BFD9F2,#EAF3FC);overflow:hidden}
 .ftitle{position:absolute;top:10px;left:10px;right:10px;margin:0;text-align:center;font-size:15px;letter-spacing:.02em;color:#19155D;z-index:4}
 .pole{position:absolute;left:36px;top:74px;bottom:48px;width:5px;background:linear-gradient(90deg,#878C94,#D9DDE2,#878C94);border-radius:2px}
@@ -54,9 +55,19 @@ var target=base+(l==="horizontal"?"":"-"+l)+(t==="dark"?"-dark":"")+".html";
 if(target!==location.pathname)location.replace(target+location.search);}}catch(e){}})();
 </script>
 <script>
-(function(){function fit(){var s=document.querySelector(".scene");if(!s)return;var f=Math.max(window.innerWidth/320,window.innerHeight/360);s.style.transform="translate(-50%,-50%) scale("+f+")";}window.addEventListener("resize",fit);document.addEventListener("DOMContentLoaded",fit);fit();})();
+(function(){var ST=[191, 217, 242],SB=[234, 243, 252],BD=[95, 127, 67],GR=[122, 154, 91];
+function c(a){return "rgb("+a[0]+","+a[1]+","+a[2]+")";}
+function mix(a,b,t){return "rgb("+Math.round(a[0]+(b[0]-a[0])*t)+","+Math.round(a[1]+(b[1]-a[1])*t)+","+Math.round(a[2]+(b[2]-a[2])*t)+")";}
+function fit(){var s=document.querySelector(".scene");if(!s)return;
+var W=window.innerWidth,H=window.innerHeight,f=Math.min(W/320,H/360);
+s.style.transform="translate(-50%,-50%) scale("+f+")";
+var e=document.querySelector(".ext");if(!e)return;
+var top=(H-360*f)/2,g=top+306*f,g2=g+2*f;
+e.style.background="linear-gradient("+c(ST)+" "+top+"px,"+mix(ST,SB,306/360)+" "+g+"px,"+c(BD)+" "+g+"px,"+c(BD)+" "+g2+"px,"+c(GR)+" "+g2+"px,"+c(GR)+" "+H+"px)";}
+window.addEventListener("resize",fit);document.addEventListener("DOMContentLoaded",fit);fit();})();
 </script></head>
 <body class="w-flag w-light">
+<div class="ext" aria-hidden="true"></div>
 <div class="scene">
 <h1 class="ftitle">Flag status — Victoria, Australia</h1>
 <div class="pole" aria-hidden="true"></div>
