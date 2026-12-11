@@ -6,11 +6,164 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Annual observance Half-Staff Events
 BEGIN:VEVENT
 UID:obs-de-volkstrauertag-2026-11-15@flagregister.com
-DTSTAMP:20261211T011414Z
+DTSTAMP:20261211T012742Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Volkstrauertag (National Day of Mourning) — Standing rule
 DESCRIPTION:Annual observance — the second Sunday before the First Sunday of Advent. Half-mast: 2026-11-15 to 2026-11-15. Ordered by Standing rule — Beflaggungserlass der Bundesregierung\, §II(2). Event: https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026 Official proclamation: https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf
 URL:https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-de-victims-of-national-socialism-2027-01-27@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Day of Remembrance for the Victims of National Socialism — Standing rule
+DESCRIPTION:Annual observance — January 27. Half-mast: 2027-01-27 to 2027-01-27. Ordered by Standing rule — Beflaggungserlass der Bundesregierung\, §II(2). Event: https://flagregister.com/event/day-of-remembrance-for-the-victims-of-national-socialism-2027 Official proclamation: https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf
+URL:https://flagregister.com/event/day-of-remembrance-for-the-victims-of-national-socialism-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-de-victims-of-terrorist-violence-2027-03-11@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:National Day of Remembrance for the Victims of Terrorist Violence — Standing rule
+DESCRIPTION:Annual observance — March 11. Half-mast: 2027-03-11 to 2027-03-11. Ordered by Standing rule — Federal Government decision of 16 February 2022\; Trauerbeflaggung ordered annually by the Federal Ministry of the Interior. Event: https://flagregister.com/event/national-day-of-remembrance-for-the-victims-of-terrorist-violence-2027 Official proclamation: https://www.bundesregierung.de/breg-de/suche/gedenken-an-die-opfer-terroristischer-gewalt-2168136
+URL:https://flagregister.com/event/national-day-of-remembrance-for-the-victims-of-terrorist-violence-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-ca-vimy-ridge-day-2027-04-09@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:National Day of Remembrance of the Battle of Vimy Ridge — Standing rule
+DESCRIPTION:Annual observance — April 9. Half-mast: 2027-04-09 to 2027-04-09. Ordered by Standing rule — Canadian Heritage half-masting rules. Event: https://flagregister.com/event/national-day-of-remembrance-of-the-battle-of-vimy-ridge-2027 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/flag-canada-masting-rules.html/1461935727088
+URL:https://flagregister.com/event/national-day-of-remembrance-of-the-battle-of-vimy-ridge-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-au-anzac-day-2027-04-25@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART:20270425T000000
+DTEND:20270425T120000
+SUMMARY:ANZAC Day — Standing rule
+DESCRIPTION:Annual observance — April 25. Half-mast: 2027-04-25 to 2027-04-25. Ordered by Standing rule — Australian Government flag protocols (PM&C). Event: https://flagregister.com/event/anzac-day-2027 Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/australian-national-flag-protocols
+URL:https://flagregister.com/event/anzac-day-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-ca-day-of-mourning-2027-04-28@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Day of Mourning for Persons Killed or Injured in the Workplace — Standing rule
+DESCRIPTION:Annual observance — April 28. Half-mast: 2027-04-28 to 2027-04-28. Ordered by Standing rule — Canadian Heritage half-masting rules. Event: https://flagregister.com/event/day-of-mourning-for-persons-killed-or-injured-in-the-workplace-2027 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/flag-canada-masting-rules.html/1461935727088
+URL:https://flagregister.com/event/day-of-mourning-for-persons-killed-or-injured-in-the-workplace-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-nl-dodenherdenking-2027-05-04@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART:20270504T180000
+DTEND:20270504T235959
+SUMMARY:Remembrance Day (Dodenherdenking) — Standing rule — Algemene vlaginstructie
+DESCRIPTION:Annual observance — May 4\, from 6 p.m. to sunset. Half-mast: 2027-05-04 to 2027-05-04. Ordered by Standing rule — Algemene vlaginstructie (General Flag Instruction). Event: https://flagregister.com/event/remembrance-day-dodenherdenking-2027 Official proclamation: https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/grondwet-en-statuut/wanneer-kan-ik-de-vlag-uithangen-en-wat-is-de-vlaginstructie
+URL:https://flagregister.com/event/remembrance-day-dodenherdenking-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-us-memorial-day-2027-05-31@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART:20270531T000000
+DTEND:20270531T120000
+SUMMARY:Memorial Day — 4 U.S.C. § 7(m) — by statute
+DESCRIPTION:Annual observance — the last Monday in May. Half-staff: 2027-05-31 to 2027-05-31. Ordered by 4 U.S.C. § 7(m) — by statute. Event: https://flagregister.com/event/memorial-day-2027 Official proclamation: https://www.govinfo.gov/content/pkg/USCODE-2022-title4/html/USCODE-2022-title4-chap1-sec7.htm
+URL:https://flagregister.com/event/memorial-day-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-ca-victims-of-terrorism-remembrance-day-2027-06-23@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:National Day of Remembrance for Victims of Terrorism — Standing rule
+DESCRIPTION:Annual observance — June 23. Half-mast: 2027-06-23 to 2027-06-23. Ordered by Standing rule — Canadian Heritage half-masting rules. Event: https://flagregister.com/event/national-day-of-remembrance-for-victims-of-terrorism-2027 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/flag-canada-masting-rules.html/1461935727088
+URL:https://flagregister.com/event/national-day-of-remembrance-for-victims-of-terrorism-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-us-patriot-day-2027-09-11@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Patriot Day — 36 U.S.C. § 144 — by statute
+DESCRIPTION:Annual observance — September 11. Half-staff: 2027-09-11 to 2027-09-11. Ordered by 36 U.S.C. § 144 — by statute. Event: https://flagregister.com/event/patriot-day-2027 Official proclamation: http://uscode.house.gov/us/usc/t36/s144/
+URL:https://flagregister.com/event/patriot-day-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-ca-firefighters-national-memorial-day-2027-09-12@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Firefighters' National Memorial Day — Standing rule
+DESCRIPTION:Annual observance — the second Sunday in September. Half-mast: 2027-09-12 to 2027-09-12. Ordered by Standing rule — Canadian Heritage half-masting rules. Event: https://flagregister.com/event/firefighters-national-memorial-day-2027 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/flag-canada-masting-rules.html/1461935727088
+URL:https://flagregister.com/event/firefighters-national-memorial-day-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-ca-police-and-peace-officers-memorial-day-2027-09-26@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Police and Peace Officers' National Memorial Day — Standing rule
+DESCRIPTION:Annual observance — the last Sunday in September. Half-mast: 2027-09-26 to 2027-09-26. Ordered by Standing rule — Canadian Heritage half-masting rules. Event: https://flagregister.com/event/police-and-peace-officers-national-memorial-day-2027 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/flag-canada-masting-rules.html/1461935727088
+URL:https://flagregister.com/event/police-and-peace-officers-national-memorial-day-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-ca-truth-and-reconciliation-day-2027-09-30@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:National Day for Truth and Reconciliation — Standing rule
+DESCRIPTION:Annual observance — September 30. Half-mast: 2027-09-30 to 2027-09-30. Ordered by Standing rule — Canadian Heritage half-masting rules. Event: https://flagregister.com/event/national-day-for-truth-and-reconciliation-2027 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/flag-canada-masting-rules.html/1461935727088
+URL:https://flagregister.com/event/national-day-for-truth-and-reconciliation-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-ca-remembrance-day-2027-11-11@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Remembrance Day — Standing rule
+DESCRIPTION:Annual observance — November 11. Half-mast: 2027-11-11 to 2027-11-11. Ordered by Standing rule — Canadian Heritage half-masting rules. Event: https://flagregister.com/event/remembrance-day-2027-2027-11-11-7d6048 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/flag-canada-masting-rules.html/1461935727088
+URL:https://flagregister.com/event/remembrance-day-2027-2027-11-11-7d6048
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-au-remembrance-day-2027-11-11@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART:20271111T103000
+DTEND:20271111T110200
+SUMMARY:Remembrance Day — Standing rule
+DESCRIPTION:Annual observance — November 11. Half-mast: 2027-11-11 to 2027-11-11. Ordered by Standing rule — Australian Government flag protocols (PM&C). Event: https://flagregister.com/event/remembrance-day-2027-2027-11-11 Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/australian-national-flag-protocols
+URL:https://flagregister.com/event/remembrance-day-2027-2027-11-11
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-de-volkstrauertag-2027-11-14@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Volkstrauertag (National Day of Mourning) — Standing rule
+DESCRIPTION:Annual observance — the second Sunday before the First Sunday of Advent. Half-mast: 2027-11-14 to 2027-11-14. Ordered by Standing rule — Beflaggungserlass der Bundesregierung\, §II(2). Event: https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2027 Official proclamation: https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf
+URL:https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-ca-violence-against-women-remembrance-day-2027-12-06@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:National Day of Remembrance and Action on Violence Against Women — Standing rule
+DESCRIPTION:Annual observance — December 6. Half-mast: 2027-12-06 to 2027-12-06. Ordered by Standing rule — Canadian Heritage half-masting rules. Event: https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2027 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/flag-canada-masting-rules.html/1461935727088
+URL:https://flagregister.com/event/national-day-of-remembrance-and-action-on-violence-against-women-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-us-pearl-harbor-remembrance-day-2027-12-07@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:National Pearl Harbor Remembrance Day — 36 U.S.C. § 129 — by statute
+DESCRIPTION:Annual observance — December 7. Half-staff: 2027-12-07 to 2027-12-07. Ordered by 36 U.S.C. § 129 — by statute. Event: https://flagregister.com/event/national-pearl-harbor-remembrance-day-2027 Official proclamation: https://uscode.house.gov/us/usc/t36/s129/
+URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2027
 END:VEVENT
 END:VCALENDAR

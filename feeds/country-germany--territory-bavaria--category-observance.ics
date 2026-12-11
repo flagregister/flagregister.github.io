@@ -6,11 +6,38 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Germany · Bavaria · Annual observance Half-mast Events
 BEGIN:VEVENT
 UID:obs-de-volkstrauertag-2026-11-15@flagregister.com
-DTSTAMP:20261211T011414Z
+DTSTAMP:20261211T012742Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Volkstrauertag (National Day of Mourning) — Standing rule
 DESCRIPTION:Annual observance — the second Sunday before the First Sunday of Advent. Half-mast: 2026-11-15 to 2026-11-15. Ordered by Standing rule — Beflaggungserlass der Bundesregierung\, §II(2). Event: https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026 Official proclamation: https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf
 URL:https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-de-victims-of-national-socialism-2027-01-27@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Day of Remembrance for the Victims of National Socialism — Standing rule
+DESCRIPTION:Annual observance — January 27. Half-mast: 2027-01-27 to 2027-01-27. Ordered by Standing rule — Beflaggungserlass der Bundesregierung\, §II(2). Event: https://flagregister.com/event/day-of-remembrance-for-the-victims-of-national-socialism-2027 Official proclamation: https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf
+URL:https://flagregister.com/event/day-of-remembrance-for-the-victims-of-national-socialism-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-de-victims-of-terrorist-violence-2027-03-11@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:National Day of Remembrance for the Victims of Terrorist Violence — Standing rule
+DESCRIPTION:Annual observance — March 11. Half-mast: 2027-03-11 to 2027-03-11. Ordered by Standing rule — Federal Government decision of 16 February 2022\; Trauerbeflaggung ordered annually by the Federal Ministry of the Interior. Event: https://flagregister.com/event/national-day-of-remembrance-for-the-victims-of-terrorist-violence-2027 Official proclamation: https://www.bundesregierung.de/breg-de/suche/gedenken-an-die-opfer-terroristischer-gewalt-2168136
+URL:https://flagregister.com/event/national-day-of-remembrance-for-the-victims-of-terrorist-violence-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-de-volkstrauertag-2027-11-14@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Volkstrauertag (National Day of Mourning) — Standing rule
+DESCRIPTION:Annual observance — the second Sunday before the First Sunday of Advent. Half-mast: 2027-11-14 to 2027-11-14. Ordered by Standing rule — Beflaggungserlass der Bundesregierung\, §II(2). Event: https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2027 Official proclamation: https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf
+URL:https://flagregister.com/event/volkstrauertag-national-day-of-mourning-2027
 END:VEVENT
 END:VCALENDAR

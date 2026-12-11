@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Australia · Western Australia · Annual observance Half-mast Events
+BEGIN:VEVENT
+UID:obs-au-anzac-day-2027-04-25@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART:20270425T000000
+DTEND:20270425T120000
+SUMMARY:ANZAC Day — Standing rule
+DESCRIPTION:Annual observance — April 25. Half-mast: 2027-04-25 to 2027-04-25. Ordered by Standing rule — Australian Government flag protocols (PM&C). Event: https://flagregister.com/event/anzac-day-2027 Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/australian-national-flag-protocols
+URL:https://flagregister.com/event/anzac-day-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:obs-au-remembrance-day-2027-11-11@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART:20271111T103000
+DTEND:20271111T110200
+SUMMARY:Remembrance Day — Standing rule
+DESCRIPTION:Annual observance — November 11. Half-mast: 2027-11-11 to 2027-11-11. Ordered by Standing rule — Australian Government flag protocols (PM&C). Event: https://flagregister.com/event/remembrance-day-2027-2027-11-11 Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/australian-national-flag-protocols
+URL:https://flagregister.com/event/remembrance-day-2027-2027-11-11
+END:VEVENT
+END:VCALENDAR

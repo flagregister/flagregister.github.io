@@ -5,7 +5,8 @@
  * expiry, path=/, SameSite=Lax, shared by every surface (register,
  * Flag Calendar, Flag Code, widget landing). Schema (v2):
  *
- *   country         covered-country code: us | ca | au | gb | nz
+ *   country         covered-country code: us | ca | au | gb | nz |
+ *                   nl | de | ie | in | ph | za | sg
  *   usState         U.S. state/territory code, or null
  *   source          how the location was set: geo | manual | inferred
  *   locateAttempted true once the one-time locate attempt has run
@@ -61,7 +62,9 @@
     "Germany": "de", "Ireland": "ie", "India": "in", "Philippines": "ph",
     "South Africa": "za", "Singapore": "sg" };
   var WIDGET_NATIONAL = { us: "us", ca: "canada", au: "australia",
-    gb: "united-kingdom", nz: "new-zealand" };
+    gb: "united-kingdom", nz: "new-zealand", nl: "netherlands", de: "germany",
+    ie: "ireland", "in": "india", ph: "philippines", za: "south-africa",
+    sg: "singapore" };
   var COUNTRY_CODES = ["us", "ca", "au", "gb", "nz", "nl", "de", "ie", "in",
     "ph", "za", "sg"];
 

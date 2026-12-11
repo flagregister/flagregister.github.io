@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Netherlands · Annual observance Half-mast Events
+BEGIN:VEVENT
+UID:obs-nl-dodenherdenking-2027-05-04@flagregister.com
+DTSTAMP:20261211T012742Z
+DTSTART:20270504T180000
+DTEND:20270504T235959
+SUMMARY:Remembrance Day (Dodenherdenking) — Standing rule — Algemene vlaginstructie
+DESCRIPTION:Annual observance — May 4\, from 6 p.m. to sunset. Half-mast: 2027-05-04 to 2027-05-04. Ordered by Standing rule — Algemene vlaginstructie (General Flag Instruction). Event: https://flagregister.com/event/remembrance-day-dodenherdenking-2027 Official proclamation: https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/grondwet-en-statuut/wanneer-kan-ik-de-vlag-uithangen-en-wat-is-de-vlaginstructie
+URL:https://flagregister.com/event/remembrance-day-dodenherdenking-2027
+END:VEVENT
 END:VCALENDAR
