@@ -18,6 +18,18 @@
   --muted: #5C5872;
   --line: #D8CFAF;
   --card: #FFFDF4;
+  /* About heat-map scale (2026-12-11): six steps from the card
+     ground to a deep Register Red. The dark block below re-steps
+     the same variables against the dark card, brightening as the
+     count rises so the scale stays legible in both schemes. The
+     numeric legend beside the chart carries the values, so no
+     step needs to be told from its neighbour by colour alone. */
+  --hm0: #F1E7CB;
+  --hm1: #EFC9C4;
+  --hm2: #E29A93;
+  --hm3: #D06A64;
+  --hm4: #BF4A4F;
+  --hm5: #8E2F36;
 }
 * { box-sizing: border-box; }
 /* The hidden attribute is the site's one visibility switch (filter
@@ -92,6 +104,57 @@ a.stat:hover { background: var(--cream); border-color: var(--navy); }
 a.stat:hover .num { color: var(--red); }
 a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 .generated-note { color: var(--muted); font-size: 13.5px; margin: 6px 0 0; }
+
+/* By the numbers — collapsible detail + charts (2026-12-11).
+   Native <details>, no JavaScript: the summary takes the global
+   summary:focus-visible outline above. The charts are inline SVG
+   drawn at build time; both are aria-hidden with the values in
+   adjacent visually hidden tables, so the fills are decoration
+   and the fills' classes only step the --hm* variables. */
+.numbers-more {
+  border: 1px solid var(--line); background: var(--card);
+  padding: 2px 18px 16px; margin: 12px 0 6px;
+}
+.numbers-more > summary {
+  cursor: pointer; font-weight: 600; color: var(--navy);
+  font-size: 16.5px; padding: 10px 0 6px;
+}
+.numbers-more h3 { font-size: 18px; margin: 22px 0 4px; }
+.numbers-more .stats { margin-top: 14px; }
+.bn-cap { color: var(--muted); font-size: 14px; margin: 0 0 8px; }
+.bn-chart svg { display: block; width: 100%; height: auto; }
+.bn-chart svg text {
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.bn-bar { fill: var(--navy); }
+.bn-num { fill: var(--navy); font-size: 13px; font-weight: 600; text-anchor: middle; }
+.bn-mon { fill: var(--muted); font-size: 11px; text-anchor: middle; }
+.bn-lab { fill: var(--muted); font-size: 10px; }
+.bn-axis { stroke: var(--line); stroke-width: 1; }
+.hm0 { fill: var(--hm0); } .hm1 { fill: var(--hm1); }
+.hm2 { fill: var(--hm2); } .hm3 { fill: var(--hm3); }
+.hm4 { fill: var(--hm4); } .hm5 { fill: var(--hm5); }
+.hm-legend {
+  display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center;
+  color: var(--muted); font-size: 13.5px; margin: 8px 0 0;
+}
+.hm-key { display: inline-flex; align-items: center; gap: 5px; }
+.hm-swatch {
+  width: 12px; height: 12px; display: inline-block;
+  border: 1px solid var(--line);
+}
+.hm-swatch.hm0 { background: var(--hm0); } .hm-swatch.hm1 { background: var(--hm1); }
+.hm-swatch.hm2 { background: var(--hm2); } .hm-swatch.hm3 { background: var(--hm3); }
+.hm-swatch.hm4 { background: var(--hm4); } .hm-swatch.hm5 { background: var(--hm5); }
+.lvl-rows { display: grid; gap: 8px; margin: 10px 0 4px; }
+.lvl-row { display: flex; align-items: center; gap: 10px; }
+.lvl-name { flex: 0 0 200px; font-size: 14.5px; }
+.lvl-track { flex: 1; height: 14px; background: var(--cream-dark); }
+.lvl-fill { display: block; height: 100%; background: var(--red); }
+.lvl-num { font-weight: 600; color: var(--navy); min-width: 3ch; text-align: right; }
+@media (max-width: 640px) {
+  .lvl-name { flex-basis: 118px; font-size: 13.5px; }
+}
 
 /* Controls */
 .controls {
@@ -715,6 +778,14 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
     --line: #3D3A6E;
     --navy: #AEA9EA;
     --red-text: #F09BA0;
+    /* Heat-map steps against the dark card (see the light :root
+       note): the scale brightens as the count rises. */
+    --hm0: #2A2760;
+    --hm1: #572635;
+    --hm2: #77303C;
+    --hm3: #9C3A43;
+    --hm4: #C05055;
+    --hm5: #E88B90;
   }
   body { background: #100D2B; }
 
