@@ -246,7 +246,6 @@ section.block > h2 .count { color: var(--red); }
   border-top: 3px solid var(--navy); margin-top: 46px; padding: 22px 0 34px;
   color: var(--muted); font-size: 14px;
 }
-.site-footer .feeds a { margin-right: 16px; }
 .site-footer p { max-width: 78ch; }
 /* Social links — one list, rendered from the generator's
    SOCIAL_LINKS partial in two forms. The labeled buttons below
@@ -279,28 +278,51 @@ section.block > h2 .count { color: var(--red); }
 .social-link:hover { background: var(--navy); color: var(--cream); }
 .social-link:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 /* Footer social icons — a simple, quiet row of glyphs (Bill,
-   2026-12-11), opened by a plain "Follow:" tag word in the same
+   2026-12-11), opened by a bold "Follow:" tag word in the same
    quiet footer styling. The glyph is ~20px; the invisible
-   padding keeps each link's hit area at 40px square for touch. */
-.footer-social {
+   padding keeps each link's hit area at 40px square for touch.
+   The homepage's "Feeds:" line (.footer-feeds) is the matched
+   pair (Bill, 2026-12-11): same bold label, same icon row —
+   RSS glyphs for the three RSS feeds and a calendar glyph for
+   the .ics feed, each feed link's full name carried in its
+   aria-label/title and a short visible caption under its glyph
+   (see .footer-feed-link below). The two rows share the rules
+   below so they cannot drift apart. */
+.footer-social, .footer-feeds {
   display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px;
   margin: 0 0 10px;
 }
-.footer-social-label { color: var(--muted); }
-.footer-social ul {
+.footer-social-label, .footer-feeds-label { color: var(--muted); }
+.footer-social ul, .footer-feeds ul {
   display: flex; flex-wrap: wrap; gap: 2px 6px;
   list-style: none; margin: 0; padding: 0;
 }
-.footer-social-link {
+.footer-social-link, .footer-feed-link {
   display: inline-flex; align-items: center; justify-content: center;
   width: 40px; height: 40px; padding: 10px;
   color: var(--navy); text-decoration: none; border-radius: 3px;
 }
-.footer-social-link svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
-.footer-social-link:hover { color: var(--red-text); }
-.footer-social-link:focus-visible {
+.footer-social-link svg, .footer-feed-link svg {
+  width: 20px; height: 20px; fill: currentColor; flex: none;
+}
+.footer-social-link:hover, .footer-feed-link:hover { color: var(--red-text); }
+.footer-social-link:focus-visible, .footer-feed-link:focus-visible {
   outline: 3px solid var(--red); outline-offset: 2px; color: var(--red-text);
 }
+/* Feed links stack a short visible caption under the glyph
+   (Bill, 2026-12-11): three identical RSS glyphs cannot be told
+   apart, and title tooltips never appear on touch devices. The
+   caption rides inside the link, in the footer's small text and
+   the link's own color (navy here, the dark scheme's light
+   periwinkle there), and the hit area stays at least 40px in
+   both dimensions. The Follow row stays icon-only — the brand
+   glyphs identify themselves. */
+.footer-feed-link {
+  flex-direction: column; gap: 2px;
+  width: auto; height: auto; min-width: 40px; min-height: 40px;
+  padding: 6px 8px;
+}
+.feed-caption { font-size: 11px; line-height: 1.2; }
 
 @media (max-width: 640px) {
   .site-header .wrap { flex-wrap: wrap; }
@@ -540,10 +562,9 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
     font-size: 13.5px; gap: 6px 12px; justify-content: flex-start;
     padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
   }
-  /* Secondary tappables up to size: card summaries and the footer's
-     feed links stood ~16–20px tall. */
+  /* Secondary tappables up to size: card summaries stood
+     ~16–20px tall. */
   .event summary { padding: 10px 0; }
-  .site-footer .feeds a { display: inline-block; padding: 7px 2px; }
   .cal-menu a { padding: 10px 4px; }
 
   /* Concise event cards (Bill, 2026-12-10, sharpened the same
@@ -739,7 +760,9 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   /* Focus outlines that take plain brand red: on the dark
      ground the lightened text red is the visible one. */
   a.stat:focus-visible, .social-link:focus-visible,
-  .footer-social-link:focus-visible { outline-color: var(--red-text); }
+  .footer-social-link:focus-visible, .footer-feed-link:focus-visible {
+    outline-color: var(--red-text);
+  }
   .event.deep-linked { outline-color: var(--red-text); }
 
   /* The About mark: the standard mark carries a cream ground,
