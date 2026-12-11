@@ -569,3 +569,51 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   .calendar-table { font-size: 12.5px; }
   .calendar-table th, .calendar-table td { padding: 5px; overflow-wrap: anywhere; }
 }
+
+/* ---- Landscape phones (Bill, 2026-12-11): a phone turned sideways
+   is 641–1023px wide and at most ~500px tall, so it fell between
+   the two existing treatments — too wide for the ≤640px phone
+   block, it got the desktop header in a short, wide viewport.
+   Measured at 844×390 / 932×430 / 740×360 before this block: the
+   header flex row never wraps above 640px and its two flex:none
+   items (the 449px brand block + the 448px nav) set a 935px
+   minimum page width — 195px of sideways overflow at 740px, 91px
+   at 844px, 3px at 932px — with nav links off the right edge
+   (Flag Code, Widget and About at 740px; Widget and About at
+   844px; About alone at 932px), standing 19–20px tall; the header
+   took 117px of a 360–430px-tall screen; the filter selects sat
+   at 14.5px, the size that makes iOS Safari zoom on focus (the
+   ≤640px block's 16px rule stopped at 640px); and the cookie
+   notice kept its desktop bulk. This block is the compact-header
+   treatment for exactly that window — width above the phone
+   block, height no phone portrait reaches — so portrait phones
+   and desktop are untouched: the brand shrinks a step (40px mark,
+   24px wordmark, 13px tagline, still one line), the header row
+   may wrap (at ~740px the nav drops to its own line, right-aligned
+   as on desktop, instead of running off-screen), and the nav
+   links become real ~38px targets. The filter drawer and the
+   Subscribe popover are in-flow blocks, not fixed dialogs —
+   measured open at 272px and 240px tall respectively, fully
+   reachable by page scroll, nothing clips — so they need no
+   internal scrolling and are unchanged. ---- */
+@media (min-width: 641px) and (max-height: 500px) and (orientation: landscape) {
+  .site-header .wrap { flex-wrap: wrap; padding: 10px 20px; gap: 6px 14px; }
+  .site-header img.mark { width: 40px; height: 40px; }
+  .brand-link { gap: 14px; }
+  .site-header .wordmark { font-size: 24px; }
+  .site-header .tagline { font-size: 13px; }
+  .site-header nav { display: flex; flex-wrap: wrap; align-items: center; }
+  .site-header nav a {
+    display: inline-flex; align-items: center; min-height: 38px;
+    margin-left: 12px; padding: 4px 0; font-size: 14px;
+  }
+  /* 16px control text, as in the phone block: below it, iOS
+     Safari zooms on focus — in landscape as much as portrait. */
+  .control select, .control input, #w-snippet { font-size: 16px; }
+  /* Cookie notice: the phone block's tighter cut, safe-area
+     padding included. */
+  .cookie-notice {
+    font-size: 13.5px; gap: 6px 12px; justify-content: flex-start;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+  }
+}
