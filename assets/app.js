@@ -130,6 +130,18 @@
     if (ev.endOpenEnded && !ev.end) return "Unconfirmed";
     return "Verified";
   }
+  /* Source-link anchor text reflecting what the source actually
+     is (audit fix, 2026-12-10): a news outlet's page is a "news
+     report", not the "official record". Mirrors the generator's
+     source_link_label(). */
+  function sourceLinkLabel(sourceType) {
+    var st = (sourceType || "").toLowerCase();
+    if (st.indexOf("news report") !== -1 || st.indexOf("news") === 0 || st.indexOf("report ") === 0) {
+      return "news report";
+    }
+    if (st.indexOf("(news)") !== -1) return "official notice (republished)";
+    return "official record";
+  }
   function levelOf(ev) {
     if (ev.basisClass) return ev.basisClass;
     if (ev.scope === "intl") return "International";
@@ -153,8 +165,11 @@
     var applies = ev.appliesTo ? '<div class="applies">Applies to ' + esc(ev.appliesTo) + "</div>" : "";
     var also = "";
     if (ev.announcements && ev.announcements.length > 1) {
-      var others = ev.announcements.slice(1).map(function (a) { return esc(a.authority); }).join("; ");
-      also = '<div class="announce">Also announced by: ' + others + "</div>";
+      var otherNames = [];
+      ev.announcements.slice(1).forEach(function (a) {
+        if (otherNames.indexOf(a.authority) === -1) otherNames.push(a.authority);
+      });
+      also = '<div class="announce">Also announced by: ' + otherNames.map(esc).join("; ") + "</div>";
     }
     var via = [];
     if (state.place && ev.place !== state.place) {
@@ -171,7 +186,8 @@
     }
     var notes = ev.notes ? '<details><summary>Details &amp; notes</summary><div class="notes">' + esc(ev.notes) + "</div></details>" : "";
     var scopeText = ev.scopeText ? '<div class="scope-text">' + esc(ev.scopeText) + "</div>" : "";
-    var source = ev.sourceUrl ? '<div class="source">Source (' + esc(ev.sourceType || "official") + '): <a href="' + esc(ev.sourceUrl) + '" rel="noopener">official record</a></div>' : "";
+    var srcLabel = sourceLinkLabel(ev.sourceType);
+    var source = ev.sourceUrl ? '<div class="source">Source (' + esc(ev.sourceType || "official") + '): <a href="' + esc(ev.sourceUrl) + '" rel="noopener" aria-label="' + esc(srcLabel.charAt(0).toUpperCase() + srcLabel.slice(1) + " for " + (ev.title || ev.name)) + '">' + srcLabel + "</a></div>" : "";
     var actions = '<div class="card-actions">' +
       '<button type="button" class="mini-btn" data-act="copy" data-ev="' + esc(ev.id) + '">Copy notice</button>' +
       '<button type="button" class="mini-btn" data-act="cal" data-ev="' + esc(ev.id) + '" aria-expanded="false">Add to calendar</button>' +

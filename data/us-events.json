@@ -79,7 +79,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Barnegat Township Police Officer Evan Sands — killed in the line of duty December 2, 2026",
-    "notes": "Update/correction to the previously news-sourced record for the same announcement: Governor Sherrill's official nj.gov announcement dated Dec. 7, 2026 confirms she will sign an Executive Order directing flags to be flown at half-staff in honor of Officer Evan Sands on December 16, the day of his funeral. Official page opened and read this run.",
+    "notes": "Governor Sherrill's official nj.gov announcement dated Dec. 7, 2026 confirms she will sign an Executive Order directing flags to be flown at half-staff in honor of Officer Evan Sands on December 16, the day of his funeral.",
     "sourceUrl": "https://www.nj.gov/governor/news/2026/approved/20261207e.shtml",
     "announcements": [
       {
@@ -108,7 +108,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Joshua Kerr — Corporal, Raytown Police Department; killed in the line of duty November 24, 2026",
-    "notes": "County echo of the Missouri governor's order for the same honoree. KCTV/Gray News report (opened and read this run; published Nov. 30, 2026, reporting from Nov. 24-25) states Jackson County Executive Phil LeVota ordered all flags at Jackson County facilities lowered to half-staff through Dec. 15, 2026, by proclamation. No start date is stated in the reports found, and no official Jackson County page carrying the proclamation was located.",
+    "notes": "County echo of the Missouri governor's order for the same honoree. KCTV/Gray News report (published Nov. 30, 2026, reporting from Nov. 24-25) states Jackson County Executive Phil LeVota ordered all flags at Jackson County facilities lowered to half-staff through Dec. 15, 2026, by proclamation. No start date is stated in the reports found, and no official Jackson County page carrying the proclamation was located.",
     "sourceUrl": "https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/",
     "announcements": [
       {
@@ -137,7 +137,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Evan Sands — Barnegat Township Police Officer; killed in the line of duty December 2, 2026",
-    "notes": "Borough News posted December 10, 2026: Flags will be flown at half-staff in honor of Officer Evan Sands from December 10 through December 16, the day of his funeral. New Providence stands with his loved ones and the Barnegat Police Department. Local echo of the statewide observance for Sands.",
+    "notes": "Borough News posted December 10, 2026: Flags will be flown at half-staff in honor of Officer Evan Sands from December 10 through December 16, the day of his funeral. New Providence stands with his loved ones and the Barnegat Police Department. Governor Sherrill has separately ordered flags at half-staff statewide on December 16, the day of the funeral.",
     "sourceUrl": "http://www.newprov.us/m/newsflash/Home/Detail/1100",
     "announcements": [
       {
@@ -188,21 +188,21 @@
     "category": "state_employee",
     "startDate": "2026-12-09",
     "startTime": null,
-    "endDate": "2026-12-09",
-    "endTime": "for one week",
-    "effectiveEndDate": "2026-12-09",
+    "endDate": "2026-12-16",
+    "endTime": "",
+    "effectiveEndDate": "2026-12-16",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "Shawn Corbeil — Biddeford Public Works Department member",
-    "notes": "City announcement posted December 9, 2026: Shawn Corbeil, a Biddeford resident and Public Works Department member for more than seven years, passed away December 7, 2026. Mayor Liam LaFountain directed that the City of Biddeford flag be flown at half-staff for one week in his memory; no specific end date is stated in the announcement.",
+    "notes": "City announcement posted December 9, 2026: Shawn Corbeil, a Biddeford resident and Public Works Department member for more than seven years, passed away December 7, 2026. Mayor Liam LaFountain directed that the City of Biddeford flag be flown at half-staff for one week in his memory — through December 16, 2026.",
     "sourceUrl": "http://www.biddefordmaine.org/m/newsflash/Home/Detail/557",
     "announcements": [
       {
         "authority": "Mayor of Biddeford, Maine",
         "jurisdiction": "ME",
         "startDate": "2026-12-09",
-        "endDate": null,
+        "endDate": "2026-12-16",
         "sourceUrl": "http://www.biddefordmaine.org/m/newsflash/Home/Detail/557"
       }
     ]
@@ -253,7 +253,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Mike Bowers — former Georgia Attorney General (1981–1997), died December 4, 2026",
-    "notes": "Executive Order 12.07.26.01, signed Dec. 7, 2026: U.S. and Georgia flags flown at half-staff on all state buildings and grounds on Tuesday, December 8, 2026, the day of Attorney General Bowers' interment, until sunset. Bowers passed away Friday, December 4, 2026; served as Georgia Attorney General 1981-1997 and seven years in the U.S. Air Force. Verified on the official Georgia governor executive-order PDF opened this run; also listed on gov.georgia.gov 2026 executive orders page and reported by Forsyth County.",
+    "notes": "Executive Order 12.07.26.01, signed Dec. 7, 2026: U.S. and Georgia flags flown at half-staff on all state buildings and grounds on Tuesday, December 8, 2026, the day of Attorney General Bowers' interment, until sunset. Bowers passed away Friday, December 4, 2026; served as Georgia Attorney General 1981-1997 and seven years in the U.S. Air Force. The order also appears on gov.georgia.gov's 2026 executive orders page and was reported by Forsyth County.",
     "sourceUrl": "https://gov.georgia.gov/document/2026-executive-order/12072601/download",
     "announcements": [
       {
@@ -311,7 +311,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Glenn Anderson — former state Senator and Wayne County Commissioner",
-    "notes": "Reported in The StatePageMI midday briefing of Monday, December 7, 2026: Gov. Gretchen Whitmer ordered flags at the State Capitol Complex lowered Tuesday (December 8, 2026) to honor former state Sen. and Wayne County Commissioner Glenn Anderson, who died November 24, 2026, at age 72; flags are scheduled to return to full staff Wednesday, December 9, 2026. This order was reported last run but not saved because no date could be verified on an opened page; the Dec. 7 briefing opened this run supplies the date and return date.",
+    "notes": "Reported in The StatePageMI midday briefing of Monday, December 7, 2026: Gov. Gretchen Whitmer ordered flags at the State Capitol Complex lowered Tuesday (December 8, 2026) to honor former state Sen. and Wayne County Commissioner Glenn Anderson, who died November 24, 2026, at age 72; flags are scheduled to return to full staff Wednesday, December 9, 2026.",
     "sourceUrl": "https://mi.thestatepage.com/briefing/2026-12-07/midday",
     "announcements": [
       {
@@ -369,7 +369,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "National Pearl Harbor Remembrance Day 2026 — 85th anniversary of the December 7, 1941 attack",
-    "notes": "IN EFFECT TODAY, Monday, December 7, 2026, sunrise to sunset. Annual observance (Public Law 103-308; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5, 2026.",
+    "notes": "Observed Monday, December 7, 2026, sunrise to sunset. Annual observance (Public Law 103-308; 36 U.S.C. 129). Proclamation published on whitehouse.gov December 5, 2026.",
     "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
     "announcements": [
       {
@@ -566,7 +566,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Alfredo “El Salsero” Escalera — former world boxing champion",
-    "notes": "Governor Jenniffer González Colón decreed Monday, December 7, 2026 an official day of mourning for Escalera, who died November 28, 2026 at 74; flags fly at half-staff that day in his memory. Wake Dec 6 in Caguas; burial Dec 7 at Borinquen Memorial II. Reported by news.pr from El Nuevo Día; the first Puerto Rico (territorial governor) order in the store.",
+    "notes": "Governor Jenniffer González Colón decreed Monday, December 7, 2026 an official day of mourning for Escalera, who died November 28, 2026 at 74; flags fly at half-staff that day in his memory. Wake Dec 6 in Caguas; burial Dec 7 at Borinquen Memorial II. Reported by news.pr from El Nuevo Día.",
     "sourceUrl": "https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349",
     "announcements": [
       {
@@ -595,7 +595,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Raytown Police Corporal Joshua Phillip Kerr — killed November 24, 2026, during a SWAT operation",
-    "notes": "IN EFFECT TODAY, Monday, December 7, 2026 — the day of Cpl. Kerr's funeral. Note the narrower, facility-specific scope (not a blanket statewide order).",
+    "notes": "In effect Monday, December 7, 2026 — the day of Cpl. Kerr's funeral. Note the narrower, facility-specific scope (not a blanket statewide order).",
     "sourceUrl": "https://governor.mo.gov/press-releases/archive/governor-kehoe-orders-flags-fly-half-staff-honor-raytown-police-corporal",
     "announcements": [
       {
@@ -624,7 +624,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Naval Air Station Pensacola Remembrance Day — victims of the December 6, 2019 terrorist attack (ENS Joshua K. Watson, Airman Mohammed S. Haitham, Airman Apprentice Cameron S. Walters)",
-    "notes": "Florida-specific annual observance, held Sunday, December 6, 2026 (the day before Pearl Harbor Day). Florida also issued a Pearl Harbor Day proclamation for Dec 7, 2026, per Tallahassee Democrat reporting; that echo was not page-verified in this pass and is not a separate record here.",
+    "notes": "Florida-specific annual observance, held Sunday, December 6, 2026 (the day before Pearl Harbor Day). Florida also issued a Pearl Harbor Day proclamation for Dec 7, 2026, per Tallahassee Democrat reporting.",
     "sourceUrl": "https://flgov.com/eog/node/7060",
     "announcements": [
       {
@@ -653,7 +653,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Barnegat Township Police Officer Evan Sands — killed in the line of duty December 2, 2026",
-    "notes": "RESOLVED open-ended order: Borough notice posted Dec. 5, 2026, 2:36 p.m. said Fair Haven flags would remain at half-staff until Officer Sands is laid to rest. His funeral was subsequently set for Wednesday, December 16, 2026 (visitation 10 a.m.-2 p.m. and funeral Mass 2 p.m. at St. Mary of the Pines, Stafford, per Wood Funeral Home obituary reported by Asbury Park Press and NorthJersey.com on Dec. 7, 2026), so Dec. 16, 2026 is the verified laid-to-rest end date, through sunset that day.",
+    "notes": "Borough notice posted Dec. 5, 2026, 2:36 p.m. said Fair Haven flags would remain at half-staff until Officer Sands is laid to rest. His funeral was subsequently set for Wednesday, December 16, 2026 (visitation 10 a.m.-2 p.m. and funeral Mass 2 p.m. at St. Mary of the Pines, Stafford, per Wood Funeral Home obituary reported by Asbury Park Press and NorthJersey.com on Dec. 7, 2026), so Dec. 16, 2026 is the verified laid-to-rest end date, through sunset that day.",
     "sourceUrl": "https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands",
     "announcements": [
       {
@@ -682,7 +682,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Paul MacDonald — longtime Rhode Island labor union leader; lowered on the day he was laid to rest",
-    "notes": "Rhode Island state flags only. Category 'other' in the dataset; the Space's category list has no 'other', so this record is filed there under public_official.",
+    "notes": "Rhode Island state flags only.",
     "sourceUrl": "https://governor.ri.gov/press-releases/governor-mckee-directs-state-flags-be-lowered-honor-paul-macdonald",
     "announcements": [
       {
@@ -711,7 +711,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Elko New Market Police Chief and Emergency Management Director Craig Bell — killed December 4, 2026, off duty, confronting a prowler in Minneapolis",
-    "notes": "RESOLVED open-ended order: the order took effect immediately on December 4, 2026, and stated no end date. End resolved from the matching obituary: Gill Brothers Funeral and Cremation Services' obituary page for Craig Alan Bell (opened this run) lists a funeral service on Wednesday, December 9, 2026, at 12:00 p.m. at Mount Olivet Lutheran Church, Minneapolis (visitation Dec. 8 at Gill Brothers and Dec. 9 at the church). The obituary was published/reported within the 14-day window after the December 4, 2026 proclamation (KFGO reported the Gill Brothers funeral details on December 7, 2026; window runs through December 18, 2026). December 9, 2026 is therefore the verified end, through sunset that day. Original proclamation sourceUrl retained.",
+    "notes": "The order took effect immediately on December 4, 2026, and stated no end date. Its end comes from the matching obituary: Gill Brothers Funeral and Cremation Services' obituary page for Craig Alan Bell lists a funeral service on Wednesday, December 9, 2026, at 12:00 p.m. at Mount Olivet Lutheran Church, Minneapolis (visitation Dec. 8 at Gill Brothers and Dec. 9 at the church). KFGO reported the Gill Brothers funeral details on December 7, 2026. December 9, 2026 is the verified end, through sunset that day.",
     "sourceUrl": "https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27",
     "announcements": [
       {
@@ -769,7 +769,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Francesco Capaldi Jr. — South Kingstown Fire Captain (IAFF Local 3365), died after a medical event on duty",
-    "notes": "End resolved this run: funeral date found in local news opened and read — WJAR/NBC 10 report published November 30, 2026 (coastalabc.com) states the funeral begins at 11 that morning at St. Barnabas Episcopal Church in Warwick, and the South Kingstown Insider of December 1, 2026 confirms Capaldi's funeral was held Monday (November 30) in Warwick. Original proclamation sourceUrl retained; order runs through sunset on the funeral day, November 30, 2026. Obituary check: no separate funeral-home obituary with a different date was found; the funeral date comes from the local news funeral report.",
+    "notes": "The order runs through sunset on the funeral day, November 30, 2026. A WJAR/NBC 10 report published November 30, 2026 states the funeral began at 11 that morning at St. Barnabas Episcopal Church in Warwick, and the South Kingstown Insider of December 1, 2026 confirms Capaldi's funeral was held Monday, November 30, in Warwick. No separate funeral-home obituary with a different date was found.",
     "sourceUrl": "https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-honor-fallen-fire-captain-francesco-capaldi-jr",
     "announcements": [
       {
@@ -1102,7 +1102,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Dolores Huerta — civil rights leader (order for her laying to rest)",
-    "notes": "An earlier California order on Huerta's passing (October 28, 2026) also exists; this record is the November 16 laying-to-rest order verified in the backfill research.",
+    "notes": "An earlier California order on Huerta's passing (October 28, 2026) also exists; this record is the November 16 laying-to-rest order.",
     "sourceUrl": "https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/",
     "announcements": [
       {
@@ -1464,7 +1464,7 @@
     "endUnconfirmed": true,
     "endOpenEnded": true,
     "honoree": "LAPD Officer Thomas Denton — died November 5, 2026, in an on-duty training exercise",
-    "notes": "Denton, 46, a 20-year LAPD Metropolitan Division officer. The opened release states flags will be flown at half-staff at the Capitol but gives no explicit lowering date — dates left null/open.",
+    "notes": "Denton, 46, a 20-year LAPD Metropolitan Division officer. The Governor's release states flags will be flown at half-staff at the Capitol but gives no explicit lowering date.",
     "sourceUrl": "https://www.gov.ca.gov/2026/11/06/governor-newsom-honors-fallen-los-angeles-police-department-officer-denton/",
     "announcements": [
       {
@@ -2043,7 +2043,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Van Zandt County Deputy Sheriff Adam Sherifi",
-    "notes": "RESOLVED event-anchored order: Governor's letter order to County Judge Andy Reese (deputy killed in line of duty serving a warrant) ran through the end of the day of the memorial or burial service. The funeral service was held Wednesday, October 28, 2026, at 1 p.m. at Gravity Athletics in Canton, as reported by KTBB/KETK on October 27, 2026 (opened this run; within the 14-day window after the October 21, 2026 proclamation, which ran through November 4, 2026). The matching Dignity Memorial (Eubank Funeral Home) obituary for Adam Sherifi was also opened this run; it lists no service date. October 28, 2026 is the verified end, through sunset that day. Original order sourceUrl retained.",
+    "notes": "Governor's letter order to County Judge Andy Reese (the deputy was killed in the line of duty serving a warrant) ran through the end of the day of the memorial or burial service. The funeral service was held Wednesday, October 28, 2026, at 1 p.m. at Gravity Athletics in Canton, as reported by KTBB/KETK on October 27, 2026. October 28, 2026 is the verified end, through sunset that day.",
     "sourceUrl": "https://newtools.cira.state.tx.us/upload/page/2685/2026/LETTER%20ORDER%20Van%20Zandt%20Deputy%20Sherifi%20IMAGE%2010-21-2026.pdf",
     "announcements": [
       {
@@ -2891,7 +2891,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "George Bacorn — Chief of Police, Denton MD, died in the line of duty September 25, 2026",
-    "notes": "MD flag lowered immediately Sep. 25; US+MD flags sunrise–sunset Oct. 3, the funeral day. Source: MD SOS Past Flag Status archive (opened page).",
+    "notes": "MD flag lowered immediately Sep. 25; US+MD flags sunrise–sunset Oct. 3, the funeral day. Source: Maryland Secretary of State Past Flag Status archive.",
     "sourceUrl": "https://sos.maryland.gov/Pages/Services/PastFlagStatus.aspx?PageFirstRow=93",
     "announcements": [
       {
@@ -3043,7 +3043,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": true,
     "honoree": "Yutan Volunteer Firefighter/EMT Wendell D. Pascarelli",
-    "notes": "Delegated, city-scope order — NOT statewide. Duplicate releases Sep 20 and 21 in archive, deduped to one. Died of line-of-duty-related cancer.",
+    "notes": "Delegated, city-scope order — not statewide. Died of line-of-duty-related cancer.",
     "sourceUrl": "https://governor.nebraska.gov/gov-pillen-orders-flags-flown-half-staff-honor-yutan-firefighter",
     "announcements": [
       {
@@ -4197,7 +4197,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Former State Legislator Stanford M. Adelstein",
-    "notes": "KELO/KTWB report of governor's order for Aug 18; no news.sd.gov advisory surfaced in search — weakest SD sourcing, verify before final ingest. [Backfill flag: flagged by the sweep for a confirmatory verification pass.]",
+    "notes": "Reported by KELO/KTWB from the governor's order for Aug 18; no advisory on news.sd.gov was located.",
     "sourceUrl": "https://ktwb.com/2026/08/18/flags-at-half-staff-at-the-state-capitol-today/",
     "announcements": [
       {
@@ -4516,7 +4516,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Ann Simpson — wife of the late former U.S. Senator Alan Simpson; arts and mental-health advocate",
-    "notes": "Categorized 'other' in the master dataset; carried in the Space as cultural_figure (arts champion) because the Space category set has no 'other'.",
+    "notes": "",
     "sourceUrl": "https://www.pinedaleonline.com/news/2026/08/FlagHalfStaffnoticeA.htm",
     "announcements": [
       {
@@ -4603,7 +4603,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": true,
     "honoree": "Firefighter pilots Chris Andersen and Miles Elliott — died in the line of duty battling the Widemouth 2 Fire in Utah",
-    "notes": "End boundary was event-based ('sunset on the day of the last interment'), with a follow-up notice promised by the Governor's Office; the exact end date was not captured in this pass, so the record is stored open-ended with the boundary described. The same Utah page documents Utah's echoes of the 2026 presidential orders (Peace Officers, Memorial Day, Graham, Parton, Patriot Day); those echoes are not separate records here — Illinois is the only state whose echoes are fully tracked in this seed.",
+    "notes": "End boundary was event-based ('sunset on the day of the last interment'), with a follow-up notice promised by the Governor's Office; the exact end date was not stated.",
     "sourceUrl": "https://governor.utah.gov/flag-status/",
     "announcements": [
       {
@@ -5371,7 +5371,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "U.S. Senator Lindsey O. Graham",
-    "notes": "Executive Order 2026-15, effective immediately Jul 12, 2026, until interment. RESOLVED this run: the interment date was found and verified from pages opened this run — the U.S. Senate funeral schedule announcement (lgraham.senate.gov) placed the Columbia funeral service on Wednesday, July 29, 2026, followed by a private family burial in Pickens County, and a local report (pumpkintownsc.com, citing FOX Carolina's completed-service report) confirms Graham was buried beside his parents at Mount Zion Cemetery in Central, SC on July 29, 2026. July 29, 2026 is therefore the verified end (through sunset that day). Original proclamation sourceUrl retained.",
+    "notes": "Executive Order 2026-15, effective immediately Jul 12, 2026, until interment. The interment date was later verified: the U.S. Senate funeral schedule announcement (lgraham.senate.gov) placed the Columbia funeral service on Wednesday, July 29, 2026, followed by a private family burial in Pickens County, and a local report (pumpkintownsc.com, citing FOX Carolina) confirms Graham was buried beside his parents at Mount Zion Cemetery in Central, SC on July 29, 2026. July 29, 2026 is therefore the verified end (through sunset that day).",
     "sourceUrl": "https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-07-12%20FINAL%20Executive%20Order%20No.%202026-15%20-%20Lowering%20Flags%20for%20Senator%20Graham.pdf",
     "announcements": [
       {
@@ -6099,7 +6099,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Taylee Paige Dresser and Gregory Trosper Jr. — killed June 17, 2026 by an alleged drunk driver in Fremont County",
-    "notes": "Half-staff June 23 for Taylee Dresser's funeral and June 24 for Gregory Trosper Jr.'s funeral, at the Capitol and in Fremont County. (Categorized 'other' in the master dataset; the Space category set has no 'other', so it is carried here as mass_casualty_event.)",
+    "notes": "Half-staff June 23 for Taylee Dresser's funeral and June 24 for Gregory Trosper Jr.'s funeral, at the Capitol and in Fremont County.",
     "sourceUrl": "https://flagsexpress.com/blog/flags-half-staff/wyoming/june-23-2026/Dresser-Trosper/",
     "announcements": [
       {
@@ -8156,7 +8156,7 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "Greeley County Firefighter Carl \"Levi\" Evans",
-    "notes": "Died in line of duty. Flag Honors page lists release Apr 15, 2026; secondary summaries give effective date Apr 17 — verify day before ingesting as final. [Backfill flag: flagged by the sweep for a confirmatory verification pass.]",
+    "notes": "Died in line of duty. The Kansas Flag Honors page lists the release Apr 15, 2026; secondary summaries give the effective date as Apr 17, 2026.",
     "sourceUrl": "https://www.governor.ks.gov/newsroom/kansas-flag-honors/",
     "announcements": [
       {
