@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MI · Public official Half-Staff Events
 BEGIN:VEVENT
 UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.com
-DTSTAMP:20261211T205843Z
+DTSTAMP:20261211T205900Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:John Reilly — Governor of Michigan
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/john-reilly-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.com
-DTSTAMP:20261211T205843Z
+DTSTAMP:20261211T205900Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:David Hollister — Governor of Michigan
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/david-hollister-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.com
-DTSTAMP:20261211T205843Z
+DTSTAMP:20261211T205900Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Glenn Anderson — Governor of Michigan

@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — IA · Public official Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-wally-e-horn-governor-2026-11-23@flagregister.com
-DTSTAMP:20261211T205843Z
+DTSTAMP:20261211T205900Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Wally E. Horn — Governor of Iowa
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/wally-e-horn-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-steve-olson-former-iowa-legislator-and-chair-of-the-iowa-telecommunications-and-technology-commission-governor-2026-12-0@flagregister.com
-DTSTAMP:20261211T205843Z
+DTSTAMP:20261211T205900Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Steve Olson — Governor of Iowa
