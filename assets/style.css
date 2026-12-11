@@ -647,3 +647,105 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
     padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* ---- Dark mode (Bill, 2026-12-11): follows the visitor's OS /
+   browser preference via prefers-color-scheme — no toggle, no
+   script, no cookie change (the fr_prefs schema is untouched).
+   Everything lives inside this one query, so the light scheme
+   above renders exactly as before for light-preference visitors.
+
+   Palette, derived from the brand colors:
+   - Page background #100D2B — Register Navy darkened. Warm Cream
+     #FAF3DE becomes the primary text (--ink stays the text role,
+     now holding cream). Surfaces lift in steps from the ground:
+     the secondary surface (--cream-dark's role: controls, tab
+     panes, the certainty box) #191738, cards (--card) #1F1C47.
+   - --navy keeps its name but takes the foreground role it
+     mostly plays (headings, links, button and chip text,
+     borders): a light periwinkle #AEA9EA from the navy family.
+     The rules that use navy as a FILL are pinned below — the
+     static fills (header, calendar table head, cookie notice,
+     skip link, observance pill) to brand navy #19155D itself,
+     so the header looks the same in both schemes, and the
+     interactive fills (selected tab, pressed scope button,
+     button hovers) to a lifted navy #2B2773, so a filled control
+     still reads as filled against the dark surfaces.
+   - --red stays brand #BF4A4F for borders, rules, and large
+     text (3.9:1 on the background, 3.3:1 on cards — clears the
+     3:1 large-text bar). --red-text lightens to #F09BA0, the
+     dark-scheme counterpart of the light scheme's #AE4045
+     adjustment; the three small-text rules that take plain
+     --red (the date-line marker, the level chip, the place-match
+     note) are repointed at it below.
+   - --muted lightens to #BDB8D2 and --line to #3D3A6E, so
+     secondary text and card/table borders stay visible.
+   Measured contrast (WCAG): on cards, cream 14.4:1, muted
+   8.3:1, periwinkle 7.4:1, text-red 7.5:1; on the calendar
+   half-row tint, 12.7 / 7.4 / 6.5 / 6.7 — every text pair
+   clears AA for normal text on every dark surface. ---- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --cream-dark: #191738;
+    --card: #1F1C47;
+    --ink: #FAF3DE;
+    --muted: #BDB8D2;
+    --line: #3D3A6E;
+    --navy: #AEA9EA;
+    --red-text: #F09BA0;
+  }
+  body { background: #100D2B; }
+
+  /* Navy fills, pinned back to brand navy (see the note above). */
+  .site-header { background: #19155D; }
+  .calendar-table th { background: #19155D; }
+  .cookie-notice { background: #19155D; box-shadow: 0 -2px 10px rgba(0, 0, 0, .45); }
+  .skip-link { background: #19155D; }
+  .pill.observance { background: #19155D; }
+
+  /* Interactive navy fills: a lifted navy. */
+  .scope-switch button[aria-pressed="true"] { background: #2B2773; }
+  .tab[aria-selected="true"] { background: #2B2773; border-color: #2B2773; }
+  .tab-pane { border-top-color: #2B2773; }
+  .mini-btn:hover, .sub-btn:hover, .social-link:hover { background: #2B2773; }
+
+  /* The header tagline takes --cream-dark as a TEXT color in the
+     light scheme; here that variable is a surface, so pin the
+     tagline to the light tint it was. */
+  .site-header .tagline { color: #F1E7CB; }
+
+  /* Surfaces that must not follow --cream into the dark: the
+     subscribe buttons sit on the card, a stat card's hover takes
+     the secondary surface, and the cookie notice's button keeps
+     its light-scheme look (cream ground, navy text). */
+  .sub-btn { background: var(--card); }
+  a.stat:hover { background: var(--cream-dark); }
+  .cookie-notice .mini-btn { color: #19155D; }
+
+  /* The subscribe button's hover fills with --red-text in the
+     light scheme; here that variable is a light text red, so the
+     fill takes the mid red the light scheme's hover pairs with
+     cream text. */
+  .mini-btn.subscribe-btn:hover { background: #AE4045; }
+
+  /* Small red text repointed at the lightened text red. */
+  .event .dates .marker { color: var(--red-text); }
+  .chip.level { color: var(--red-text); }
+  .event .announce.match-note { color: var(--red-text); }
+
+  /* Calendar half-row tint: the dark counterpart of #f7e8e4. */
+  .calendar-table tr.half-row { background: #40222E; }
+
+  /* Focus outlines that take plain brand red: on the dark
+     ground the lightened text red is the visible one. */
+  a.stat:focus-visible, .social-link:focus-visible,
+  .footer-social-link:focus-visible { outline-color: var(--red-text); }
+  .event.deep-linked { outline-color: var(--red-text); }
+
+  /* The About mark: the standard mark carries a cream ground,
+     which would sit on the dark page as a light tile; the
+     reversed mark (navy ground, cream drawing) belongs there.
+     The URL is stylesheet-relative — this file lives in
+     assets/, beside the SVGs. */
+  .brand-fig img { content: url("mark-c-reversed.svg"); }
+}
