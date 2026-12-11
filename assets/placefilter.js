@@ -336,7 +336,7 @@
         terrSel.value = "";
       }
       el("btn-locate").style.display = state.scope === "us" ? "" : "none";
-      Array.prototype.forEach.call(document.querySelectorAll(".scope-switch button"), function (b) {
+      Array.prototype.forEach.call(document.querySelectorAll(".scope-switch button[data-scope]"), function (b) {
         b.setAttribute("aria-pressed", b.getAttribute("data-scope") === state.scope ? "true" : "false");
       });
       if (features.more) {
@@ -455,7 +455,17 @@
     }
 
     /* ---- wiring ---- */
-    Array.prototype.forEach.call(document.querySelectorAll(".scope-switch button"), function (btn) {
+    /* Only the component's own scope buttons — the ones carrying
+       data-scope — are wired and synced here. Other controls on a
+       page may reuse the .scope-switch styling without being scope
+       buttons (the widget picker's layout/theme switches do, with
+       data-layout / data-theme instead); binding by the class
+       alone once read their missing data-scope as a scope change
+       to null, which fill() reconciles to "us" — flipping an
+       international selection back to the United States whenever
+       a layout or theme button was clicked (Bill's bug report,
+       2026-12-11). */
+    Array.prototype.forEach.call(document.querySelectorAll(".scope-switch button[data-scope]"), function (btn) {
       btn.addEventListener("click", function () {
         if (state.scope !== btn.getAttribute("data-scope")) {
           touched = true;
