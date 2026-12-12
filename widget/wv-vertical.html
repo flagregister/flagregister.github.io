@@ -32,10 +32,10 @@ li{margin:5px 0;padding-bottom:5px;border-bottom:1px dotted #c9c2a8}
 </style>
 <script>
 (function(){try{var q=new URLSearchParams(location.search);
-var l=q.get("layout");l=(l==="horizontal"||l==="vertical"||l==="flag")?l:"vertical";
+var l=q.get("layout");l=(l==="horizontal"||l==="vertical"||l==="flag"||l==="text")?l:"vertical";
 var t=q.get("theme");t=(t==="dark"||t==="light")?t:"light";
 if(l!=="vertical"||t!=="light"){
-var base=location.pathname.replace(/(-vertical|-flag)?(-dark)?\.html$/,"");
+var base=location.pathname.replace(/(-vertical|-flag|-text)?(-dark)?\.html$/,"");
 var target=base+(l==="horizontal"?"":"-"+l)+(t==="dark"?"-dark":"")+".html";
 if(target!==location.pathname)location.replace(target+location.search);}}catch(e){}})();
 </script>

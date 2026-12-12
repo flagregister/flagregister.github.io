@@ -190,6 +190,18 @@ a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 .control.nat-toggle .check input { width: 17px; height: 17px; accent-color: var(--navy); margin: 0; }
 .control.nat-toggle .hint { font-size: 13px; color: var(--muted); }
 
+/* Radio groups (widget page Theme + Size, Phase 2, 2026-12-11):
+   real radio inputs with visible labels — keyboard-accessible,
+   unlike the segmented buttons they replaced for those two
+   controls. The option labels undo .control label's heading
+   styling; the inputs undo .control input's field styling. */
+.control .radio-group { display: flex; flex-direction: column; gap: 4px; }
+.control label.radio-opt {
+  font-size: 14.5px; text-transform: none; letter-spacing: 0; color: var(--ink);
+  display: flex; align-items: center; gap: 7px; cursor: pointer; min-height: 32px;
+}
+.control .radio-opt input { width: 17px; height: 17px; accent-color: var(--navy); margin: 0; padding: 0; border: none; min-height: 0; flex: none; }
+
 /* Filter tabs — exactly one tab's filter set is active at a time.
    The active tab is filled navy so the governing view is unmistakable;
    a red dot on an inactive tab means it holds saved selections that

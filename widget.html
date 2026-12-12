@@ -71,29 +71,39 @@
       <p class="view-summary" id="view-summary"></p>
     </div>
     <p class="note">The place you choose here is remembered as your place across Flag Register — the register, the calendar, and the flag code pages open on it too.</p>
-    <h2>Layout and theme</h2>
+    <h2>Layout, theme, and size</h2>
     <div class="controls filter-row">
       <div class="control">
         <label>Layout</label>
         <div class="scope-switch" role="group" aria-label="Widget layout">
-          <button type="button" data-layout="horizontal" aria-pressed="true">Horizontal</button>
-          <button type="button" data-layout="vertical" aria-pressed="false">Vertical</button>
-          <button type="button" data-layout="flag" aria-pressed="false">Flag</button>
+          <button type="button" data-layout="flag" aria-pressed="true">Flag</button>
+          <button type="button" data-layout="text" aria-pressed="false">Text</button>
         </div>
       </div>
       <div class="control">
-        <label>Theme</label>
-        <div class="scope-switch" role="group" aria-label="Widget theme">
-          <button type="button" data-theme="light" aria-pressed="true">Light</button>
-          <button type="button" data-theme="dark" aria-pressed="false">Dark</button>
+        <label id="w-theme-label">Theme</label>
+        <div class="radio-group" role="radiogroup" aria-labelledby="w-theme-label">
+          <label class="radio-opt"><input type="radio" name="w-theme" value="light" checked> Light</label>
+          <label class="radio-opt"><input type="radio" name="w-theme" value="dark"> Dark</label>
+        </div>
+      </div>
+      <div class="control">
+        <label id="w-size-label">Size</label>
+        <div class="radio-group" role="radiogroup" aria-labelledby="w-size-label">
+          <label class="radio-opt"><input type="radio" name="w-size" value="portrait" checked> Portrait — 320 × 360</label>
+          <label class="radio-opt"><input type="radio" name="w-size" value="square"> Square — 300 × 300</label>
+          <label class="radio-opt"><input type="radio" name="w-size" value="medium"> Medium rectangle — 300 × 250</label>
+          <label class="radio-opt"><input type="radio" name="w-size" value="wide"> Wide — 728 × 90</label>
+          <label class="radio-opt"><input type="radio" name="w-size" value="halfpage"> Half page — 300 × 600</label>
         </div>
       </div>
     </div>
     <p class="note">The flag layout flies the place&rsquo;s nation&rsquo;s flag on a pole, under a small badge that names the current status in the place&rsquo;s own term: lowered, with the current lowering&rsquo;s details above it, when an order is in effect — and raised to the top of the pole, with the notice beneath it inside the scene, when none is.</p>
+    <p class="note">The text layout is the plain-text card: the same status badge over the current lowerings, each one a single link, in a card that stretches to the frame you give it. The size choices set the snippet&rsquo;s width and height, and both layouts adapt to the frame — the flag scene scales to fit whole, and the text card fills the frame, scrolling its list if it must. The preview follows your place: a state or territory selection previews that place&rsquo;s widget alone, and the snippet embeds the same one; the national widget appears when the nation itself is the selection.</p>
     <h2>Preview</h2>
     <div class="widget-previews">
-      <div><h3 id="w-pv-country-label">United States — national</h3><iframe id="w-pv-country-frame" src="widget/us.html" width="360" height="190" style="border:0;max-width:100%" title="Flag status — United States" loading="lazy"></iframe></div>
-      <div id="w-pv-sub" hidden><h3 id="w-pv-sub-label"></h3><iframe id="w-pv-sub-frame" width="360" height="190" style="border:0;max-width:100%" title="Flag status" loading="lazy"></iframe></div>
+      <div id="w-pv-country"><h3 id="w-pv-country-label">United States — national</h3><iframe id="w-pv-country-frame" src="widget/us-flag.html" width="320" height="360" style="border:0;max-width:100%" title="Flag status — United States" loading="lazy"></iframe></div>
+      <div id="w-pv-sub" hidden><h3 id="w-pv-sub-label"></h3><iframe id="w-pv-sub-frame" width="320" height="360" style="border:0;max-width:100%" title="Flag status" loading="lazy"></iframe></div>
     </div>
     <h2>Get the code</h2>
     <p>Copy this snippet into your page where the card should appear:</p>
@@ -132,8 +142,13 @@
          so the selector, the previews, and the snippet start on
          the variant that matches how this page itself renders.
          An explicit ?theme= in the address still wins, and the
-         embedder can always switch by hand. ---- */
-      var wLayout = "horizontal", wTheme = "light";
+         embedder can always switch by hand. Phase 2 (Bill,
+         2026-12-11): the picker offers two layouts — Flag (the
+         default) and the unified Text card — the theme control
+         is a real radio group (still scheme-initialized,
+         ?theme= still wins), and a Size radio group drives the
+         preview frame and the snippet's width/height. ---- */
+      var wLayout = "flag", wTheme = "light";
       try {
         if (window.matchMedia &&
             window.matchMedia("(prefers-color-scheme: dark)").matches)
@@ -142,13 +157,22 @@
       try {
         var qp2 = new URLSearchParams(window.location.search || "");
         var ql = qp2.get("layout");
-        if (ql === "vertical" || ql === "flag") wLayout = ql;
+        if (ql === "flag" || ql === "text") wLayout = ql;
         var qt = qp2.get("theme");
         if (qt === "dark" || qt === "light") wTheme = qt;
       } catch (e) { }
-      /* [frame width, preview height, snippet height] per layout */
-      var W_DIMS = { horizontal: [360, 190, 200], vertical: [300, 340, 340], flag: [320, 360, 360] };
-      function wSuffix() { return (wLayout === "horizontal" ? "" : "-" + wLayout) + (wTheme === "dark" ? "-dark" : ""); }
+      /* Size presets (Phase 2, Bill, 2026-12-11): [width,
+         height] per size radio. Each layout has a default size
+         — flag: portrait (its native 320x360); text: medium
+         rectangle — that applies until the visitor picks a
+         size of their own; after that the size is theirs and
+         layout switches leave it alone. The preset drives the
+         preview frame and the snippet's width/height alike. */
+      var W_SIZES = { portrait: [320, 360], square: [300, 300], medium: [300, 250], wide: [728, 90], halfpage: [300, 600] };
+      var W_LAYOUT_SIZE = { flag: "portrait", text: "medium" };
+      var wSize = W_LAYOUT_SIZE[wLayout], wSizeTouched = false;
+      function wDims() { return W_SIZES[wSize]; }
+      function wSuffix() { return "-" + wLayout + (wTheme === "dark" ? "-dark" : ""); }
       function wSrc(code) { return "widget/" + code + wSuffix() + ".html?layout=" + wLayout + "&theme=" + wTheme; }
       function syncSeg(attr, val) {
         document.querySelectorAll("[data-" + attr + "]").forEach(function (b) {
@@ -156,20 +180,38 @@
         });
       }
       document.querySelectorAll("[data-layout]").forEach(function (b) {
-        b.addEventListener("click", function () { wLayout = b.getAttribute("data-layout"); syncSeg("layout", wLayout); if (F) applySelection(); });
+        b.addEventListener("click", function () {
+          wLayout = b.getAttribute("data-layout"); syncSeg("layout", wLayout);
+          if (!wSizeTouched) { wSize = W_LAYOUT_SIZE[wLayout]; syncSizeRadios(); }
+          if (F) applySelection();
+        });
       });
-      document.querySelectorAll("[data-theme]").forEach(function (b) {
-        b.addEventListener("click", function () { wTheme = b.getAttribute("data-theme"); syncSeg("theme", wTheme); if (F) applySelection(); });
+      function syncThemeRadios() {
+        document.querySelectorAll('input[name="w-theme"]').forEach(function (r) { r.checked = (r.value === wTheme); });
+      }
+      document.querySelectorAll('input[name="w-theme"]').forEach(function (r) {
+        r.addEventListener("change", function () { if (r.checked) { wTheme = r.value; if (F) applySelection(); } });
+      });
+      function syncSizeRadios() {
+        document.querySelectorAll('input[name="w-size"]').forEach(function (r) { r.checked = (r.value === wSize); });
+      }
+      document.querySelectorAll('input[name="w-size"]').forEach(function (r) {
+        r.addEventListener("change", function () { if (r.checked) { wSize = r.value; wSizeTouched = true; if (F) applySelection(); } });
       });
       syncSeg("layout", wLayout);
-      syncSeg("theme", wTheme);
+      syncThemeRadios();
+      syncSizeRadios();
 
-      /* ---- previews (unchanged model): the resolved place's
-         country widget, plus the subdivision's own widget when
-         the place is one. The baked first paint is the U.S.
-         national widget alone, so a preview can never show the
-         wrong place before the shared state resolves. ---- */
-      var pvCountryFrame = document.getElementById("w-pv-country-frame"),
+      /* ---- previews: ONE preview, of the selected place
+         itself (Bill, 2026-12-11). A state/territory selection
+         previews that place's widget alone — no national widget
+         beside it; the national widget previews only when the
+         nation itself is the selection. The snippet embeds the
+         same single widget. The baked first paint is the U.S.
+         national widget, so a preview can never show the wrong
+         place before the shared state resolves. ---- */
+      var pvCountry = document.getElementById("w-pv-country"),
+          pvCountryFrame = document.getElementById("w-pv-country-frame"),
           pvCountryLabel = document.getElementById("w-pv-country-label"),
           pvSub = document.getElementById("w-pv-sub"),
           pvSubFrame = document.getElementById("w-pv-sub-frame"),
@@ -177,7 +219,7 @@
       function setPreview(frame, label, code, labelText, placeName) {
         var src = wSrc(code);
         if (frame.getAttribute("src") !== src) frame.src = src;
-        var d = W_DIMS[wLayout];
+        var d = wDims();
         frame.width = d[0]; frame.height = d[1];
         frame.title = "Flag status — " + placeName;
         label.textContent = labelText;
@@ -185,14 +227,17 @@
       function showPreviews(code) {
         var info = PLACE_INFO[code] || PLACE_INFO["us"];
         if (!info) return;
-        setPreview(pvCountryFrame, pvCountryLabel, info.national,
-                   info.countryName + " — national", info.countryName);
         if (info.sub) {
+          pvCountry.hidden = true;
+          pvCountryFrame.removeAttribute("src");
           pvSub.hidden = false;
           setPreview(pvSubFrame, pvSubLabel, code, info.name, info.name);
         } else {
           pvSub.hidden = true;
           pvSubFrame.removeAttribute("src");
+          pvCountry.hidden = false;
+          setPreview(pvCountryFrame, pvCountryLabel, info.national,
+                     info.countryName + " — national", info.countryName);
         }
       }
 
@@ -229,8 +274,8 @@
       function applySelection() {
         var code = selectionToCode(F.state),
             info = PLACE_INFO[code] || PLACE_INFO["us"];
-        var d = W_DIMS[wLayout];
-        ta.value = '<iframe src="https://flagregister.com/widget/' + code + wSuffix() + '.html?layout=' + wLayout + '&theme=' + wTheme + '" width="' + d[0] + '" height="' + d[2] + '" style="border:0;max-width:100%" title="Flag status — ' + info.name + '" loading="lazy"></iframe>';
+        var d = wDims();
+        ta.value = '<iframe src="https://flagregister.com/widget/' + code + wSuffix() + '.html?layout=' + wLayout + '&theme=' + wTheme + '" width="' + d[0] + '" height="' + d[1] + '" style="border:0;max-width:100%" title="Flag status — ' + info.name + '" loading="lazy"></iframe>';
         showPreviews(code);
       }
 

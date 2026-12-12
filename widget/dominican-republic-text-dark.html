@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flag status — Dominican Republic — Flag Register</title>
+<style>
+/* Text-widget card: a full-frame flex column (fluid fill). Flex
+   items' margins do not collapse, so the margins below are set
+   to reproduce the pre-flex collapsed gaps exactly. */
+html,body{height:100%}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#FAF3DE;color:#19155D}
+.card{border:2px solid #19155D;border-radius:6px;padding:10px 12px;background:#fffdf4;display:flex;flex-direction:column;height:100%;box-sizing:border-box}
+h1{font-size:15px;margin:0 0 6px;letter-spacing:.02em}
+.status{font-size:14px;margin:0 0 4px}
+.status b{color:#BF4A4F}
+ul{margin:2px 0 8px 16px;padding:0;font-size:13px;flex:1 1 auto;min-height:0;overflow-y:auto}
+li{margin:3px 0}
+li:first-child{margin-top:0}
+li:last-child{margin-bottom:0}
+a{color:#19155D}
+.why{font-size:12px}
+.foot{margin-top:auto;font-size:11px;color:#555;border-top:1px solid #ddd;padding-top:6px}
+.foot a{font-weight:bold;text-decoration:none}
+
+.spill{margin:0 0 6px}
+.spill span{display:inline-block;padding:3px 11px;border-radius:999px;font-size:11px;font-weight:bold;letter-spacing:.07em;background:#E1EBD4;color:#2F4A1E}
+.spill-half span{background:#AE4045;color:#FAF3DE}
+li .evlink{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:44px;color:inherit;text-decoration:none}
+/* At very short frames (the wide preset) the full-state status
+   line is the one flexible element besides the list: it gives
+   up its height so the footer stays pinned inside the frame
+   instead of overflowing past it. */
+.status{flex:0 1 auto;min-height:0;overflow:hidden}
+
+body{background:#12102E;color:#FAF3DE}
+.card{border-color:#FAF3DE;background:#1D1A4D}
+a{color:#FAF3DE}
+.status b{color:#E88A8F}
+.foot{color:#C9C4E8;border-top-color:#3A3670}
+li{border-bottom-color:#3A3670}
+
+.spill span{background:#3E5A34;color:#FAF3DE}
+.spill-half span{background:#AE4045;color:#FAF3DE}
+</style>
+<script>
+(function(){try{var q=new URLSearchParams(location.search);
+var l=q.get("layout");l=(l==="horizontal"||l==="vertical"||l==="flag"||l==="text")?l:"text";
+var t=q.get("theme");t=(t==="dark"||t==="light")?t:"dark";
+if(l!=="text"||t!=="dark"){
+var base=location.pathname.replace(/(-vertical|-flag|-text)?(-dark)?\.html$/,"");
+var target=base+(l==="horizontal"?"":"-"+l)+(t==="dark"?"-dark":"")+".html";
+if(target!==location.pathname)location.replace(target+location.search);}}catch(e){}})();
+</script>
+</head>
+<body class="w-text w-dark">
+<div class="card">
+<h1>Flag status — Dominican Republic</h1>
+<div class="spill spill-full"><span>FULL MAST</span></div><p class="status">No orders in effect — flags fly at <b>full mast</b>.</p>
+<p class="foot">As of December 11, 2026 · <a href="https://flagregister.com/" target="_blank" rel="noopener">Flag Register</a> — the official record of every flag lowering — and why.</p>
+</div>
+</body>
+</html>

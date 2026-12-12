@@ -25,10 +25,10 @@ a{color:#19155D}
 </style>
 <script>
 (function(){try{var q=new URLSearchParams(location.search);
-var l=q.get("layout");l=(l==="horizontal"||l==="vertical"||l==="flag")?l:"horizontal";
+var l=q.get("layout");l=(l==="horizontal"||l==="vertical"||l==="flag"||l==="text")?l:"horizontal";
 var t=q.get("theme");t=(t==="dark"||t==="light")?t:"light";
 if(l!=="horizontal"||t!=="light"){
-var base=location.pathname.replace(/(-vertical|-flag)?(-dark)?\.html$/,"");
+var base=location.pathname.replace(/(-vertical|-flag|-text)?(-dark)?\.html$/,"");
 var target=base+(l==="horizontal"?"":"-"+l)+(t==="dark"?"-dark":"")+".html";
 if(target!==location.pathname)location.replace(target+location.search);}}catch(e){}})();
 </script>
