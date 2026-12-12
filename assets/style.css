@@ -771,10 +771,12 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
    widget canvas's 320x360 proportions, its elements placed in
    percent so the composition scales whole at any width. The
    scene's information (place, status, the no-lowerings
-   notice) is real text, as in the widget. The scene never
-   names a single lowering — the header's list below it is the
-   full filtered set of cards (Bill's correction, 2026-12-12).
-   The day
+   notice) is real text, as in the widget. The scene's frame
+   carries the day's lowerings INSIDE it, in a details area
+   under the visual listing the full filtered set as block
+   links — the widget's model (Bill's corrections, 2026-12-12:
+   a single featured lowering misrepresented the view, and a
+   details-free scene read as empty of events). The day
    tools beside it pick a single day to view; the date lives only
    in the page URL and is never saved. Dark-scheme counterparts
    are in the dark block below. */
@@ -783,9 +785,22 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
 .reg-head-side { flex: 1 1 260px; min-width: 240px; }
 .reg-head-side > h2 { margin-top: 0; }
 .scene-status { font-size: 15px; margin: 4px 0 14px; }
-.rs-scene { position: relative; width: 100%; aspect-ratio: 320 / 360;
-  background: linear-gradient(#BFD9F2, #EAF3FC); overflow: hidden;
-  border: 1px solid var(--line); border-radius: 8px; }
+.rs-scene { width: 100%; overflow: hidden;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.rs-visual { position: relative; width: 100%; aspect-ratio: 320 / 360;
+  background: linear-gradient(#BFD9F2, #EAF3FC); overflow: hidden; }
+.rs-details { display: flex; flex-direction: column; gap: 8px;
+  padding: 10px 12px 12px; background: #F7F1DC; }
+.rs-devent { display: block; min-height: 44px; padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--card);
+  color: var(--ink); text-decoration: none; }
+.rs-devent b { display: block; font-size: 14px; line-height: 1.3; }
+.rs-devent:hover b, .rs-devent:focus-visible b { text-decoration: underline; }
+.rs-devent:focus-visible { outline: 2px solid #19155D; outline-offset: 2px; }
+.rs-devent.deep-linked { outline: 3px solid #BF4A4F; outline-offset: 2px; }
+.rs-ddates { display: block; margin-top: 2px; font-size: 12.5px; opacity: .85; }
+.rs-ddates .marker { font-weight: 600; color: #AE4045; }
+.rs-dscope { display: block; margin-top: 2px; font-size: 12.5px; font-style: italic; }
 .rs-ftitle { position: absolute; top: 2.8%; left: 3%; right: 3%; margin: 0;
   text-align: center; font-size: 15px; letter-spacing: .02em; color: #19155D; z-index: 4; }
 .rs-spill { position: absolute; top: 10.3%; left: 0; right: 0; text-align: center; z-index: 4; }
@@ -934,7 +949,11 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
      dark palette — night sky, deep grass, cream title — with the
      status pill's dark steps; the half-staff pill keeps its red
      in both schemes. */
-  .rs-scene { background: linear-gradient(#17143C, #2A2566); }
+  .rs-visual { background: linear-gradient(#17143C, #2A2566); }
+  .rs-details { background: #241F52; }
+  .rs-devent { background: #2C2766; border-color: #4A4490; color: #FAF3DE; }
+  .rs-devent:focus-visible { outline-color: #FAF3DE; }
+  .rs-ddates .marker { color: #F2A0A5; }
   .rs-ftitle { color: #FAF3DE; }
   .rs-spill span { background: #3E5A34; color: #FAF3DE; }
   .rs-spill-half span { background: #AE4045; color: #FAF3DE; }

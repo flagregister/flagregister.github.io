@@ -135,7 +135,17 @@
       var f = p.filters || {};
       if (loc.country === "us") {
         f.scope = "us";
-        f.place = loc.usState || "";
+        /* A country-level U.S. write (usState null — the timezone
+           inference, a country-switcher pick of "United States")
+           carries no state, so it must not silently revoke the
+           register's Nationwide selection (place "US"): that
+           selection is a U.S.-level place, not a state, and
+           losing it dropped the register back to the all-states
+           aggregate while the page still called the view
+           "United States" — Bill's twice-reported "national view
+           includes state proclamations" bug, 2026-12-12. A write
+           naming an actual state still governs, as before. */
+        f.place = loc.usState || (f.place === "US" ? "US" : "");
         f.country = "";
         f.territory = "";
       } else {

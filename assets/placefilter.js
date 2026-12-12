@@ -174,7 +174,16 @@
     }
     if (loc.country === "us") {
       state.scope = "us";
-      state.usPlace = loc.usState || defaultUsPlace;
+      /* A country-only U.S. resolution (usState null — timezone
+         inference, a country-level pick) carries no state, so it
+         does not demote a Nationwide selection (usPlace "US") to
+         the surface's default place: Nationwide is a U.S.-level
+         place, and silently replacing it with the all-states
+         aggregate was half of Bill's twice-reported "national
+         view includes state proclamations" bug (2026-12-12).
+         A resolution naming an actual state still governs. */
+      state.usPlace = loc.usState ||
+        (state.usPlace === "US" ? "US" : defaultUsPlace);
       state.country = "";
       state.territory = "";
     } else if (window.FRGeo && window.FRGeo.countryNames[loc.country]) {
@@ -360,6 +369,14 @@
        visibility — one rendering of the state, both pages. */
     function chrome() {
       var bits = [state.scope === "intl" ? "International (United States included)" : "United States"];
+      /* The U.S. aggregate (no place picked) names itself: it
+         shows every state's records, so the summary says "all
+         states" rather than letting the view pass as the
+         national-level one — Nationwide is the national view
+         (Bill's report, 2026-12-12). The widget picker never
+         carries "" here (it always names a place), so this bit
+         is the register's alone in practice. */
+      if (state.scope === "us" && !state.usPlace) bits.push("all states");
       if (state.scope === "intl" && state.country) bits.push(esc(state.country));
       if (state.scope === "intl" && state.territory) bits.push(esc(state.territory));
       if (state.scope === "us" && state.usPlace) {

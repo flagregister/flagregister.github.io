@@ -308,7 +308,10 @@
       if (state.territory) return state.territory + ", " + state.country;
       return state.country || "this view";
     }
-    return state.place ? placeName(state.place) : "the United States";
+    /* The aggregate reads "all U.S. states" (see sceneHeading):
+       "3 lowerings in effect in all U.S. states" is the honest
+       sentence for a view holding state and local records. */
+    return state.place ? placeName(state.place) : "all U.S. states";
   }
 
   /* Terminology (Bill, 2026-12-10): the covered Commonwealth
@@ -352,31 +355,43 @@
      markup and visual language (see generate.py's
      register_scene_html, which pre-renders this same structure
      for the default view) re-rendered for the active filter and
-     day. The scene is the VISUAL only — flag, status pill, and
-     the no-lowerings notice when the filtered set is empty. It
-     never features a single lowering: the header's list is the
-     full filtered set, rendered as individual event cards in
-     the list inside this header section (the Current section in
-     the live view, On this day in day view) through the same
-     matches() path as every other section — no cap, no
-     collapse, no "+N more" (that summary presentation belongs
-     to the embed widgets only; Bill's correction, 2026-12-12:
-     a collapsed scene summary showed one New Jersey local
-     lowering as the header's event even in views it did not
-     belong to, and hid the rest behind a count). The flag is
-     the selected place's NATION's flag (the widget pattern):
-     the United States for U.S. scope, the selected country in
-     international scope; a view with no single nation
-     (international, no country picked) flies no flag image and
-     shows the labeled block instead. The scene's information is
-     real text: the heading, the status pill, the notice, and
-     the status sentence beside the scene (#scene-status). */
+     day. The scene carries the day's lowerings INSIDE its frame,
+     the way the widget's flag layout does: a details area under
+     the visual listing EVERY event in the filtered set as a
+     block link — honoree/title plus the card's own date line
+     (windowText, with its assumed-end markers and time notes) —
+     through the same matches() path as every section, no cap,
+     no collapse, no "+N more" (that summary belongs to the
+     embed widgets only). Two of Bill's same-day corrections
+     shaped this: a collapsed scene summary named one New Jersey
+     local lowering as the header's event in views it did not
+     belong to; and stripping the details out of the scene
+     entirely (the first fix's overcorrection) left the
+     illustration reading as empty of events — "None are listed
+     in the illustration" (Bill, 2026-12-12 10:34 CT). With no
+     lowerings, the in-frame notice ("No lowerings in effect
+     in …") sits in the visual instead, as in the widget. The
+     flag is the selected place's NATION's flag (the widget
+     pattern): the United States for U.S. scope, the selected
+     country in international scope; a view with no single
+     nation (international, no country picked) flies no flag
+     image and shows the labeled block instead. The scene's
+     information is real text: the heading, the status pill,
+     the detail blocks, the notice, and the status sentence
+     beside the scene (#scene-status). */
   function sceneHeading() {
     if (state.scope === "intl") {
       if (state.territory) return state.territory + ", " + state.country;
       return state.country || "International";
     }
-    return state.place ? placeName(state.place) : "United States";
+    /* The U.S. aggregate (no place picked) names itself "all
+       states": it shows every state's and locality's records,
+       and heading it plain "United States" made it
+       indistinguishable from the Nationwide (national-level)
+       view — the naming half of Bill's twice-reported bug
+       (2026-12-12). Nationwide's own heading is placeName("US")
+       = "Nationwide", unchanged. */
+    return state.place ? placeName(state.place) : "United States (all states)";
   }
   function sceneNation(list) {
     if (state.scope === "us") return { nation: "United States", code: "us" };
@@ -389,13 +404,32 @@
     }
     return { nation: state.country, code: code };
   }
+  /* One in-scene detail block (the widget's .devent pattern):
+     the honoree/title as a block link to the event's page, its
+     date line exactly as the register's cards print it
+     (windowText — assumed-end markers, open-ended notes, and
+     time notes such as "12:00 (noon)" included), plus the
+     record's scope line when the noon note lives only there. */
+  function sceneDetail(ev) {
+    var dates = windowText(ev);
+    var noon = "";
+    if (ev.scopeText && /noon/i.test(ev.scopeText) &&
+        !/noon/i.test(dates.replace(/<[^>]*>/g, ""))) {
+      noon = '<span class="rs-dscope">' + esc(ev.scopeText) + "</span>";
+    }
+    return '<a class="rs-devent" data-ev="' + esc(ev.id) + '" href="event/' +
+      esc(ev.slug) + '"><b>' + esc(ev.title || ev.name) +
+      '</b><span class="rs-ddates">' + dates + "</span>" + noon + "</a>";
+  }
+
   function renderScene(list) {
     var heading = sceneHeading();
     var nat = sceneNation(list);
     var term = viewTerm();
     var full = term === "half-mast" ? "full mast" : "full staff";
     var half = list.length > 0;
-    var inPlace = heading === "United States" ? "the United States" : heading;
+    var inPlace = (heading === "United States" ||
+      (state.scope === "us" && !state.place)) ? "the United States" : heading;
     var flagName = nat.nation
       ? "Flag of " + (nat.nation === "United States" ? "the United States" : nat.nation) : "";
     var alt = nat.nation ? flagName + " flying at " + (half ? term : full)
@@ -419,14 +453,29 @@
       : "";
     var flagFb = '<div class="rs-flagfb" role="img" aria-label="' + esc(alt) + '"' +
       (nat.code ? "" : ' style="display:flex"') + ">" + esc(nat.nation || heading) + "</div>";
+    var details = "";
+    if (half) {
+      details = '<div class="rs-details">' +
+        list.map(function (e) { return sceneDetail(e); }).join("") + "</div>";
+    }
+    /* Flag-box fit (Bill, 2026-12-12): a flag taller than the
+       standard 3:2 box (Nepal's portrait pennon, Belgium's
+       near-square, …) narrows its wrap to the fitted width the
+       generator baked into meta.flagFit from the shared
+       flag-aspects.json — the same rule, the same numbers, as
+       the widget scenes. Landscape flags carry no entry and
+       render at the full box width, as always. */
+    var fit = (DATA.meta.flagFit || {})[nat.code];
+    var fitStyle = fit ? ' style="width:' + fit + '%"' : "";
     document.getElementById("flag-scene").innerHTML =
-      '<div class="rs-scene">' +
+      '<div class="rs-scene"><div class="rs-visual">' +
       '<p class="rs-ftitle">Flag status — ' + esc(heading) + "</p>" + pill +
       '<div class="rs-pole" aria-hidden="true"></div>' +
       '<div class="rs-finial" aria-hidden="true"></div>' +
-      '<div class="rs-flagwrap ' + (half ? "rs-flag-half" : "rs-flag-full") + '">' +
+      '<div class="rs-flagwrap ' + (half ? "rs-flag-half" : "rs-flag-full") + '"' +
+      fitStyle + ">" +
       flagImg + flagFb + "</div>" + notice +
-      '<div class="rs-ground" aria-hidden="true"></div></div>';
+      '<div class="rs-ground" aria-hidden="true"></div></div>' + details + "</div>";
     document.getElementById("h-flagstatus").textContent =
       "Flag status — " + heading + (dayDate ? " — " + fmtDateLong(dayDate) : "");
     var n = list.length;
@@ -498,17 +547,6 @@
     }
     banner.innerHTML = "<p>" + msg + "</p>";
     banner.hidden = false;
-  }
-
-  function renderDayList(list) {
-    var el = document.getElementById("list-day");
-    document.querySelector("#list-day-count").textContent =
-      list.length ? "(" + list.length + ")" : "";
-    document.getElementById("day-note").textContent =
-      "Lowerings in effect in " + viewPlaceName() + " on " + fmtDateLong(dayDate) + ".";
-    el.innerHTML = list.length
-      ? list.map(function (e) { return eventCard(e, "day"); }).join("")
-      : '<p class="empty">No lowerings recorded for ' + esc(viewPlaceName()) + " on this date.</p>";
   }
 
   function drillEvents(events) {
@@ -901,15 +939,13 @@
   function render(first) {
     state.place = state.scope === "us" ? state.usPlace : "";
     savePrefs();
-    /* Day mode (Bill, 2026-12-12): the drill-down sections hide
-       and the day's full list takes their place; the header scene
-       renders from the same filtered list either way — today's
-       active lowerings in the live view (the Current section's
-       own semantics, uncapped), the day's covering records in
-       day mode. */
+    /* Day mode (Bill, 2026-12-12): the drill-down sections hide;
+       the header scene renders from the same filtered list
+       either way — its in-scene details area IS the list:
+       today's active lowerings in the live view (the Current
+       section's own semantics, uncapped), the day's covering
+       records in day mode. */
     var dayMode = !!dayDate;
-    document.getElementById("dayview").hidden = !dayMode;
-    document.getElementById("current").hidden = dayMode;
     document.getElementById("upcoming").hidden = dayMode;
     document.getElementById("recent").hidden = dayMode;
     document.getElementById("past-year").hidden = dayMode;
@@ -918,10 +954,8 @@
       active = (DATA.dayEvents || []).filter(function (ev) {
         return matches(ev) && coversDate(ev, dayDate);
       });
-      renderDayList(active);
     } else {
       active = DATA.sections.current.filter(matches);
-      renderSection("list-current", DATA.sections.current, "current");
       renderSection("list-upcoming", DATA.sections.upcoming, "upcoming");
       renderSection("list-recent", DATA.sections.recent, "recent");
       renderPastYear(pastYearRows());
@@ -1180,7 +1214,17 @@
       ? window.FRGeo.countryNames[prefs.country] : null;
     if (locName && prefs.country === "us") {
       state.scope = "us";
-      state.usPlace = prefs.usState || "";
+      /* The shared location governs geography — but a
+         country-only U.S. location (usState null) carries no
+         state, so a saved Nationwide selection (filters.place
+         "US") survives it: Nationwide is a U.S.-level place,
+         not a state, and letting the country-level location
+         reset it to "" silently returned Bill to the all-states
+         aggregate under a "United States" heading — his
+         twice-reported "national view includes state
+         proclamations" bug (2026-12-12). A location naming an
+         actual state still governs, as before. */
+      state.usPlace = prefs.usState || (saved.place === "US" ? "US" : "");
       state.country = "";
       state.territory = "";
     } else if (locName) {
