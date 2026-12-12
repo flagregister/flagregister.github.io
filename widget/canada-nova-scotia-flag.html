@@ -28,6 +28,9 @@ body{background:#BFD9F2}
 .ext{position:absolute;inset:0;background:#BFD9F2}
 .scene{position:absolute;left:50%;top:50%;width:320px;height:360px;transform:translate(-50%,-50%) scale(1);background:linear-gradient(#BFD9F2,#EAF3FC);overflow:hidden}
 .ftitle{position:absolute;top:10px;left:10px;right:10px;margin:0;text-align:center;font-size:15px;letter-spacing:.02em;color:#19155D;z-index:4}
+.spill{position:absolute;top:37px;left:0;right:0;text-align:center;z-index:4}
+.spill span{display:inline-block;padding:3px 11px;border-radius:999px;font-size:11px;font-weight:bold;letter-spacing:.07em;background:#E1EBD4;color:#2F4A1E}
+.spill-half span{background:#AE4045;color:#FAF3DE}
 .pole{position:absolute;left:36px;top:74px;bottom:48px;width:5px;background:linear-gradient(90deg,#878C94,#D9DDE2,#878C94);border-radius:2px}
 .finial{position:absolute;left:32px;top:65px;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F6D67C,#C9962E)}
 .ground{position:absolute;left:0;right:0;bottom:0;height:52px;background:#7A9A5B;border-top:2px solid #5F7F43;display:flex;align-items:center;justify-content:center;z-index:4}
@@ -41,6 +44,7 @@ body{background:#BFD9F2}
 .details{position:absolute;left:52px;right:8px;top:62px;font-size:12.5px;line-height:1.4;z-index:3}
 .details p{margin:0 0 4px}
 .details .dstatus b{color:#BF4A4F;letter-spacing:.02em}
+.details .devent{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:44px;margin:0 0 4px;color:inherit;text-decoration:none}
 .details .dmore{font-size:12px}
 .fnotice{position:absolute;left:41px;top:230px;width:148px;text-align:center;font-size:12.5px;line-height:1.4;z-index:3}
 .fnotice p{margin:0}
@@ -70,10 +74,11 @@ window.addEventListener("resize",fit);document.addEventListener("DOMContentLoade
 <div class="ext" aria-hidden="true"></div>
 <div class="scene">
 <h1 class="ftitle">Flag status — Nova Scotia, Canada</h1>
+<div class="spill spill-full"><span>FULL MAST</span></div>
 <div class="pole" aria-hidden="true"></div>
 <div class="finial" aria-hidden="true"></div>
 
-<div class="flagwrap flag-full"><img src="https://flagcdn.com/w320/ca.png" alt="Flag of Canada" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="flagfb" role="img" aria-label="Flag of Canada">Canada</div></div>
+<div class="flagwrap flag-full"><img src="https://flagcdn.com/w320/ca.png" alt="Flag of Canada flying at full mast" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="flagfb" role="img" aria-label="Flag of Canada flying at full mast">Canada</div></div>
 <div class="fnotice"><p>No lowerings in effect in Nova Scotia, Canada — flags fly at <b>full mast</b>.</p></div>
 <div class="ground"><p class="ffoot">As of December 11, 2026 · <a href="https://flagregister.com/" target="_blank" rel="noopener">Flag Register</a> — the official record of every flag lowering — and why.</p></div>
 </div>
