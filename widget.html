@@ -71,12 +71,23 @@
       <p class="view-summary" id="view-summary"></p>
     </div>
     <p class="note">The place you choose here is remembered as your place across Flag Register — the register, the calendar, and the flag code pages open on it too.</p>
+    <p class="note" id="w-layout-desc">The place&rsquo;s flag on a pole inside a small scene, with the current status badge and the lowering&rsquo;s details.</p>
+    <h2>Preview</h2>
+    <div class="widget-previews">
+      <div id="w-pv-country"><h3 id="w-pv-country-label">United States — national</h3><iframe id="w-pv-country-frame" src="widget/us-flag.html" width="320" height="360" style="border:0;max-width:100%" title="Flag status — United States" loading="lazy"></iframe></div>
+      <div id="w-pv-sub" hidden><h3 id="w-pv-sub-label"></h3><iframe id="w-pv-sub-frame" width="320" height="360" style="border:0;max-width:100%" title="Flag status" loading="lazy"></iframe></div>
+    </div>
+    <h2>Get the code</h2>
+    <p>Copy this snippet into your page where the card should appear:</p>
+    <p><textarea id="w-snippet" rows="3" readonly style="width:100%" aria-label="Widget embed code — copy this snippet into your page"></textarea></p>
+    <p><button type="button" id="w-copy" class="mini-btn">Copy snippet</button> <span id="w-copied" role="status"></span></p>
+    <p class="note">The card fills the width you give it up to its natural size; if a long order list runs taller, allow the frame more height or let it scroll. The layout and theme ride in the card&rsquo;s own address (<code>?layout=</code> and <code>&amp;theme=</code>), and the card reads them itself — embeds pasted before these options existed carry neither and render exactly as they always have. The horizontal and vertical cards are self-contained; the flag card also loads the nation&rsquo;s flag image from flagcdn.com, and if that image ever fails to load, a plain labeled block takes its place so the card never looks broken.</p>
     <h2>Layout, theme, and size</h2>
-    <div class="controls filter-row">
+    <div class="controls w-panel">
       <div class="control">
         <label>Layout</label>
         <div class="scope-switch" role="group" aria-label="Widget layout">
-          <button type="button" data-layout="flag" aria-pressed="true">Flag</button>
+          <button type="button" data-layout="flag" aria-pressed="true">Scene</button>
           <button type="button" data-layout="text" aria-pressed="false">Text</button>
         </div>
       </div>
@@ -98,18 +109,7 @@
         </div>
       </div>
     </div>
-    <p class="note">The flag layout flies the place&rsquo;s nation&rsquo;s flag on a pole, under a small badge that names the current status in the place&rsquo;s own term: lowered, with the current lowering&rsquo;s details above it, when an order is in effect — and raised to the top of the pole, with the notice beneath it inside the scene, when none is.</p>
-    <p class="note">The text layout is the plain-text card: the same status badge over the current lowerings, each one a single link, in a card that stretches to the frame you give it. The size choices set the snippet&rsquo;s width and height, and both layouts adapt to the frame — the flag scene scales to fit whole, and the text card fills the frame, scrolling its list if it must. The preview follows your place: a state or territory selection previews that place&rsquo;s widget alone, and the snippet embeds the same one; the national widget appears when the nation itself is the selection.</p>
-    <h2>Preview</h2>
-    <div class="widget-previews">
-      <div id="w-pv-country"><h3 id="w-pv-country-label">United States — national</h3><iframe id="w-pv-country-frame" src="widget/us-flag.html" width="320" height="360" style="border:0;max-width:100%" title="Flag status — United States" loading="lazy"></iframe></div>
-      <div id="w-pv-sub" hidden><h3 id="w-pv-sub-label"></h3><iframe id="w-pv-sub-frame" width="320" height="360" style="border:0;max-width:100%" title="Flag status" loading="lazy"></iframe></div>
-    </div>
-    <h2>Get the code</h2>
-    <p>Copy this snippet into your page where the card should appear:</p>
-    <p><textarea id="w-snippet" rows="3" readonly style="width:100%" aria-label="Widget embed code — copy this snippet into your page"></textarea></p>
-    <p><button type="button" id="w-copy" class="mini-btn">Copy snippet</button> <span id="w-copied" role="status"></span></p>
-    <p class="note">The snippet sizes itself to the layout you picked, and the card fills the width you give it up to its natural size; if a long order list runs taller, allow the frame more height or let it scroll. The layout and theme ride in the card&rsquo;s own address (<code>?layout=</code> and <code>&amp;theme=</code>), and the card reads them itself — embeds pasted before these options existed carry neither and render exactly as they always have. The horizontal and vertical cards are self-contained; the flag card also loads the nation&rsquo;s flag image from flagcdn.com, and if that image ever fails to load, a plain labeled block takes its place so the card never looks broken.</p>
+    <p class="note">Custom sizes: the size choices above set the snippet&rsquo;s width and height. For a different size, pick the closest one and edit the <code>width</code> and <code>height</code> numbers in the snippet by hand — the flag scene scales to fit the frame whole, and the text card fills the frame, scrolling its list if it must.</p>
     <script>
     (function () {
       var ta = document.getElementById("w-snippet");
@@ -147,7 +147,14 @@
          default) and the unified Text card — the theme control
          is a real radio group (still scheme-initialized,
          ?theme= still wins), and a Size radio group drives the
-         preview frame and the snippet's width/height. ---- */
+         preview frame and the snippet's width/height. Rework
+         (Bill, later 2026-12-11): the Flag layout is LABELED
+         "Scene" (the layout value stays "flag"), each
+         layout gets ONE description sentence and only the
+         selected layout's shows (under the place picker), and
+         ALL THREE option groups — layout, theme, size — sit
+         in one tidy panel BELOW the preview and the snippet,
+         with the custom-size note under the panel. ---- */
       var wLayout = "flag", wTheme = "light";
       try {
         if (window.matchMedia &&
@@ -179,9 +186,19 @@
           b.setAttribute("aria-pressed", b.getAttribute("data-" + attr) === val ? "true" : "false");
         });
       }
+      /* One-sentence layout descriptions (rework, Bill,
+         2026-12-11): only the SELECTED layout's sentence shows,
+         swapped on every layout change; the baked paragraph
+         carries the Scene sentence, matching the default. */
+      var W_LAYOUT_DESC = {
+        flag: "The place’s flag on a pole inside a small scene, with the current status badge and the lowering’s details.",
+        text: "A plain-text card with the current status badge, listing the current lowerings, each one a link to its record."
+      };
+      var wDesc = document.getElementById("w-layout-desc");
+      function syncLayoutDesc() { if (wDesc) wDesc.textContent = W_LAYOUT_DESC[wLayout]; }
       document.querySelectorAll("[data-layout]").forEach(function (b) {
         b.addEventListener("click", function () {
-          wLayout = b.getAttribute("data-layout"); syncSeg("layout", wLayout);
+          wLayout = b.getAttribute("data-layout"); syncSeg("layout", wLayout); syncLayoutDesc();
           if (!wSizeTouched) { wSize = W_LAYOUT_SIZE[wLayout]; syncSizeRadios(); }
           if (F) applySelection();
         });
@@ -201,6 +218,7 @@
       syncSeg("layout", wLayout);
       syncThemeRadios();
       syncSizeRadios();
+      syncLayoutDesc();
 
       /* ---- previews: ONE preview, of the selected place
          itself (Bill, 2026-12-11). A state/territory selection

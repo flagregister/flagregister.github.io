@@ -202,6 +202,17 @@ a.stat:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 }
 .control .radio-opt input { width: 17px; height: 17px; accent-color: var(--navy); margin: 0; padding: 0; border: none; min-height: 0; flex: none; }
 
+/* Widget page panel (rework, Bill, 2026-12-11): the single
+   "Layout, theme, and size" panel below the snippet carries
+   labeled groups whose TOPS align. The shared .controls row
+   aligns control bottoms (align-items:end), which left a tall
+   group shoving its neighbours' labels upward so the columns
+   read as interleaved (Bill's screenshots). Here the groups
+   sit side by side on wide screens with their labels on one
+   line; the mobile block below stacks them into one column. */
+.w-panel { align-items: flex-start; gap: 12px 36px; }
+.w-panel .control { gap: 6px; }
+
 /* Filter tabs — exactly one tab's filter set is active at a time.
    The active tab is filled navy so the governing view is unmistakable;
    a red dot on an inactive tab means it holds saved selections that
@@ -626,6 +637,13 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   .scope-switch button { flex: 1; }
   .control:not(.nat-toggle) { flex: 1 1 130px; }
   .control select, .control input { max-width: 100%; }
+  /* Widget page panels stack into a single column (rework,
+     2026-12-11): one labeled group per row, nothing side by
+     side to interleave. The scope-switch's row rule above is
+     neutralized inside the column so it sizes to its content. */
+  .w-panel { flex-direction: column; align-items: stretch; gap: 14px; }
+  .w-panel .control:not(.nat-toggle) { flex: 0 0 auto; }
+  .w-panel .scope-switch { flex: 0 0 auto; }
   /* 16px control text: below it, iOS Safari zooms on focus. */
   .control select, .control input, #w-snippet { font-size: 16px; }
   /* Calendar tables: tighten, and let the flag-position label wrap,
