@@ -87,7 +87,7 @@
       <div class="control">
         <label>Layout</label>
         <div class="scope-switch" role="group" aria-label="Widget layout">
-          <button type="button" data-layout="flag" aria-pressed="true">Scene</button>
+          <button type="button" data-layout="flag" aria-pressed="true">Flag</button>
           <button type="button" data-layout="text" aria-pressed="false">Text</button>
         </div>
       </div>
@@ -148,8 +148,9 @@
          is a real radio group (still scheme-initialized,
          ?theme= still wins), and a Size radio group drives the
          preview frame and the snippet's width/height. Rework
-         (Bill, later 2026-12-11): the Flag layout is LABELED
-         "Scene" (the layout value stays "flag"), each
+         (Bill, later 2026-12-11): the Flag layout's label was
+         tried as "Flag scene", "Illustrated", and "Scene" and
+         settled back on plain "Flag" the same evening; each
          layout gets ONE description sentence and only the
          selected layout's shows (under the place picker), and
          ALL THREE option groups — layout, theme, size — sit
@@ -189,7 +190,7 @@
       /* One-sentence layout descriptions (rework, Bill,
          2026-12-11): only the SELECTED layout's sentence shows,
          swapped on every layout change; the baked paragraph
-         carries the Scene sentence, matching the default. */
+         carries the Flag sentence, matching the default. */
       var W_LAYOUT_DESC = {
         flag: "The place’s flag on a pole inside a small scene, with the current status badge and the lowering’s details.",
         text: "A plain-text card with the current status badge, listing the current lowerings, each one a link to its record."
