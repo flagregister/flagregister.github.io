@@ -9,7 +9,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/mark-c.svg">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF3DE">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#100D2B">
-<link rel="stylesheet" href="assets/style.css?v=8f7597cf96">
+<link rel="stylesheet" href="assets/style.css?v=81df02221e">
 <link rel="alternate" type="application/rss+xml" title="Flag Register — United States" href="feeds/us.xml">
 <link rel="alternate" type="application/rss+xml" title="Flag Register — International (incl. United States)" href="feeds/international.xml">
 <link rel="alternate" type="application/rss+xml" title="Flag Register — Nationwide" href="feeds/nationwide.xml">
@@ -111,6 +111,44 @@
       <p class="view-summary" id="view-summary"></p>
     </div>
 
+    <div class="day-banner" id="day-banner" role="status" hidden></div>
+
+    <section class="block reg-head" aria-labelledby="h-flagstatus">
+      <div class="reg-head-row">
+        <div id="flag-scene"><div class="rs-scene">
+<p class="rs-ftitle">Flag status — United States</p>
+<div class="rs-spill rs-spill-half"><span>HALF-STAFF</span></div>
+<div class="rs-pole" aria-hidden="true"></div>
+<div class="rs-finial" aria-hidden="true"></div>
+<div class="rs-details"><a class="rs-devent" href="event/evan-sands-2026-2026-12-05"><b>Evan Sands</b> — Dec 5, 2026 – Dec 16, 2026 Why?</a><p class="rs-dmore">+2 more lowerings — listed below</p></div>
+<div class="rs-flagwrap rs-flag-half"><img src="https://flagcdn.com/w320/us.png" alt="Flag of the United States flying at half-staff" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="rs-flagfb" role="img" aria-label="Flag of the United States flying at half-staff">United States</div></div>
+
+<div class="rs-ground" aria-hidden="true"></div>
+</div></div>
+        <div class="reg-head-side">
+          <h2 id="h-flagstatus">Flag status</h2>
+          <p class="scene-status" id="scene-status"></p>
+          <div class="day-tools">
+            <p class="day-tools-label">Or view a single day — back to the register&rsquo;s earliest records, or up to a week ahead:</p>
+            <div class="day-controls">
+              <button type="button" class="mini-btn" id="day-prev" aria-label="Previous day">&larr; Prev day</button>
+              <label class="day-date-label" for="day-date">Date</label>
+              <input type="date" id="day-date" min="2025-06-04" max="2026-12-19">
+              <button type="button" class="mini-btn" id="day-next" aria-label="Next day">Next day &rarr;</button>
+              <button type="button" class="mini-btn" id="day-today" hidden>Back to today</button>
+            </div>
+            <p class="day-range-note">The register&rsquo;s records run from June 4, 2025; future days show lowerings as announced, and may change.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="dayview" hidden aria-labelledby="h-day">
+      <h2 id="h-day">On this day <span class="count" id="list-day-count"></span></h2>
+      <p class="section-note" id="day-note"></p>
+      <div id="list-day"></div>
+    </section>
+
     <section class="block" id="current" aria-labelledby="h-current">
       <h2 id="h-current">Current <span class="count" id="list-current-count"></span></h2>
       <p class="section-note">Flags at half-staff today based on active orders.</p>
@@ -158,9 +196,9 @@
   </div>
 </footer>
 
-<script src="assets/data.js?v=aacc976234"></script>
+<script src="assets/data.js?v=f4ae19ad02"></script>
 <script src="assets/prefs.js?v=e8676d04b6"></script>
 <script src="assets/placefilter.js?v=a19d89d4d2"></script>
-<script src="assets/app.js?v=1452a1bce1"></script>
+<script src="assets/app.js?v=939b5f04d2"></script>
 </body>
 </html>

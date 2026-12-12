@@ -26,6 +26,19 @@
  * script supplies the register's places, its initial state
  * (URL / deep-link / cookie resolution below), and the rendering
  * (lists, rollups, subscribe feeds) each state change selects.
+ *
+ * Header scene + day view (Bill, 2026-12-12): the register opens
+ * with the selected place's flag scene — the widget scene's
+ * visual language, rendered natively here (renderScene) — over
+ * the full, uncapped list of active lowerings. A `date` URL
+ * parameter (YYYY-MM-DD, from the register's oldest record to a
+ * week ahead) switches the page to that single day: the scene
+ * shows the day's flag state, the day's lowerings list in full,
+ * and the Upcoming / Recent / Past Year sections hide. The date
+ * is URL state ONLY — it is never written to the preference
+ * cookie or any saved state (savePrefs never sees it), so
+ * leaving the page and returning without the parameter always
+ * lands on the live view of today.
  */
 (function () {
   "use strict";
@@ -39,6 +52,44 @@
     category: "", q: "", includeNational: true };
   var F = null; // the FRPlace.createFilter instance, built in the init block
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  /* Day view state (Bill, 2026-12-12): the viewed day as an ISO
+     date string, or null for the live view of today. Parsed from
+     the URL in the init block; dayClampedFrom holds the requested
+     date when it fell outside the covered range and the view was
+     clamped to the nearest covered day, so the banner can say so. */
+  var dayDate = null;
+  var dayClampedFrom = "";
+  var WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  var MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July",
+    "August", "September", "October", "November", "December"];
+  function parseIso(iso) {
+    var p = String(iso).split("-");
+    return Date.UTC(+p[0], +p[1] - 1, +p[2]);
+  }
+  function toIso(t) {
+    var dt = new Date(t);
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    return dt.getUTCFullYear() + "-" + pad(dt.getUTCMonth() + 1) + "-" + pad(dt.getUTCDate());
+  }
+  function addDaysIso(iso, n) { return toIso(parseIso(iso) + n * 86400000); }
+  function validIso(iso) {
+    return /^\d{4}-\d{2}-\d{2}$/.test(iso || "") && toIso(parseIso(iso)) === iso;
+  }
+  function fmtDateLong(iso) {
+    var dt = new Date(parseIso(iso));
+    return WEEKDAYS[dt.getUTCDay()] + ", " + MONTHS_LONG[dt.getUTCMonth()] + " " +
+      dt.getUTCDate() + ", " + dt.getUTCFullYear();
+  }
+  /* A record covers a day when its window — start (or, for an
+     unstated start, the recorded date) through its effective end —
+     includes it. Mirrors the generator's section classification. */
+  function coversDate(ev, iso) {
+    var s = ev.start || ev.startRecorded;
+    if (!s) return false;
+    var e = ev.effEnd || ev.end || s;
+    return s <= iso && iso <= e;
+  }
 
   function fmtDate(iso) {
     if (!iso) return "";
@@ -288,6 +339,165 @@
     } else {
       el.innerHTML = '<p class="empty">No events in this view.</p>';
     }
+  }
+
+  /* The header flag scene (Bill, 2026-12-12): the widget scene's
+     markup and visual language (see generate.py's
+     register_scene_html, which pre-renders this same structure
+     for the default view) re-rendered for the active filter and
+     day from the same filtered list the page lists below it —
+     uncapped: the scene shows the top lowering, and its "+N
+     more" line points at the full list under the header. The
+     flag is the selected place's NATION's flag (the widget
+     pattern): the United States for U.S. scope, the selected
+     country in international scope; a view with no single nation
+     (international, no country picked) flies no flag image and
+     shows the labeled block instead. All of the scene's
+     information is real text: the heading, the status pill, the
+     top lowering's link, and the status sentence beside the
+     scene (#scene-status) restate it outside the graphic. */
+  function sceneHeading() {
+    if (state.scope === "intl") {
+      if (state.territory) return state.territory + ", " + state.country;
+      return state.country || "International";
+    }
+    return state.place ? placeName(state.place) : "United States";
+  }
+  function sceneNation(list) {
+    if (state.scope === "us") return { nation: "United States", code: "us" };
+    if (!state.country) return { nation: "", code: "" };
+    var code = (DATA.meta.flagCodes || {})[state.country] || "";
+    if (!code) {
+      for (var i = 0; i < list.length; i++) {
+        if (list[i].countryCode) { code = String(list[i].countryCode).toLowerCase(); break; }
+      }
+    }
+    return { nation: state.country, code: code };
+  }
+  function sceneDatesText(ev) {
+    var start = ev.start ? fmtDate(ev.start) : "";
+    var through = ev.effEnd ? fmtDate(ev.effEnd) : "date unconfirmed";
+    if (start && ev.effEnd && ev.start !== ev.effEnd) return start + " – " + through;
+    return "through " + through;
+  }
+  function renderScene(list) {
+    var heading = sceneHeading();
+    var nat = sceneNation(list);
+    var term = viewTerm();
+    var full = term === "half-mast" ? "full mast" : "full staff";
+    var half = list.length > 0;
+    var inPlace = heading === "United States" ? "the United States" : heading;
+    var flagName = nat.nation
+      ? "Flag of " + (nat.nation === "United States" ? "the United States" : nat.nation) : "";
+    var alt = nat.nation ? flagName + " flying at " + (half ? term : full)
+      : "Flag status for " + heading;
+    var pill = '<div class="rs-spill' + (half ? " rs-spill-half" : " rs-spill-full") + '"><span>' +
+      esc((half ? term : full).toUpperCase()) + "</span></div>";
+    var details = "", notice = "";
+    if (half) {
+      var ev = list[0];
+      var more = "";
+      if (list.length > 1) {
+        more = '<p class="rs-dmore">+' + (list.length - 1) + " more lowering" +
+          (list.length > 2 ? "s" : "") + " — listed below</p>";
+      }
+      details = '<div class="rs-details"><a class="rs-devent" href="event/' + esc(ev.slug) + '"><b>' +
+        esc(ev.title || ev.name) + "</b> — " + esc(sceneDatesText(ev)) + " Why?</a>" + more + "</div>";
+    } else if (!dayDate) {
+      notice = '<div class="rs-fnotice"><p>No lowerings in effect in ' + esc(inPlace) +
+        " — flags fly at <b>" + full + "</b>.</p></div>";
+    } else if (dayDate < DATA.meta.today) {
+      notice = '<div class="rs-fnotice"><p>No lowerings recorded in ' + esc(inPlace) +
+        " on this date — flags flew at <b>" + full + "</b>.</p></div>";
+    } else {
+      notice = '<div class="rs-fnotice"><p>No lowerings announced in ' + esc(inPlace) +
+        " for this date — flags are expected to fly at <b>" + full + "</b>.</p></div>";
+    }
+    var flagImg = nat.code
+      ? '<img src="https://flagcdn.com/w320/' + esc(nat.code) + '.png" alt="' + esc(alt) +
+        '" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">'
+      : "";
+    var flagFb = '<div class="rs-flagfb" role="img" aria-label="' + esc(alt) + '"' +
+      (nat.code ? "" : ' style="display:flex"') + ">" + esc(nat.nation || heading) + "</div>";
+    document.getElementById("flag-scene").innerHTML =
+      '<div class="rs-scene">' +
+      '<p class="rs-ftitle">Flag status — ' + esc(heading) + "</p>" + pill +
+      '<div class="rs-pole" aria-hidden="true"></div>' +
+      '<div class="rs-finial" aria-hidden="true"></div>' + details +
+      '<div class="rs-flagwrap ' + (half ? "rs-flag-half" : "rs-flag-full") + '">' +
+      flagImg + flagFb + "</div>" + notice +
+      '<div class="rs-ground" aria-hidden="true"></div></div>';
+    document.getElementById("h-flagstatus").textContent =
+      "Flag status — " + heading + (dayDate ? " — " + fmtDateLong(dayDate) : "");
+    var n = list.length;
+    var countText = n === 0 ? "No lowerings" : n + (n === 1 ? " lowering" : " lowerings");
+    var sentence;
+    if (!dayDate) {
+      sentence = half
+        ? countText + " in effect in " + viewPlaceName() + " as of " + DATA.meta.generated + "."
+        : "No lowerings in effect in " + viewPlaceName() + " as of " + DATA.meta.generated +
+          " — flags fly at " + full + ".";
+    } else if (dayDate < DATA.meta.today) {
+      sentence = half
+        ? "On " + fmtDateLong(dayDate) + ", " + countText.toLowerCase() +
+          (n === 1 ? " was" : " were") + " in effect in " + viewPlaceName() + "."
+        : "On " + fmtDateLong(dayDate) + ", no lowerings were in effect in " +
+          viewPlaceName() + " — flags flew at " + full + ".";
+    } else {
+      sentence = half
+        ? "For " + fmtDateLong(dayDate) + ", " + countText.toLowerCase() +
+          (n === 1 ? " is" : " are") + " announced in " + viewPlaceName() + "."
+        : "For " + fmtDateLong(dayDate) + ", no lowerings are announced in " +
+          viewPlaceName() + " — flags are expected to fly at " + full + ".";
+    }
+    document.getElementById("scene-status").textContent = sentence;
+  }
+
+  /* Day view chrome (Bill, 2026-12-12): the banner above the
+     data naming the viewed day — plainly "not today" for a past
+     day, "as announced; may change" for a future one, plus the
+     clamp notice when the requested date fell outside the
+     register's records — and the day controls' state (the input
+     mirrors the URL's date; steppers stop at the covered range;
+     Back to today shows only in day mode). */
+  function renderDayChrome() {
+    var banner = document.getElementById("day-banner");
+    var input = document.getElementById("day-date");
+    input.min = DATA.meta.dayMin;
+    input.max = DATA.meta.dayMax;
+    input.value = dayDate || "";
+    var base = dayDate || DATA.meta.today;
+    document.getElementById("day-prev").disabled = base <= DATA.meta.dayMin;
+    document.getElementById("day-next").disabled = base >= DATA.meta.dayMax;
+    document.getElementById("day-today").hidden = !dayDate;
+    if (!dayDate) { banner.hidden = true; banner.innerHTML = ""; return; }
+    var long = fmtDateLong(dayDate);
+    var msg;
+    if (dayDate < DATA.meta.today) {
+      msg = "You&rsquo;re viewing <b>" + esc(long) + "</b> — this is not today. " +
+        "The register below shows the lowerings in effect on that date.";
+    } else {
+      msg = "You&rsquo;re viewing <b>" + esc(long) + "</b> — a future date. " +
+        "These lowerings are as announced; events may change before then.";
+    }
+    if (dayClampedFrom) {
+      msg = "The date " + esc(fmtDateLong(dayClampedFrom)) + " is outside the register&rsquo;s " +
+        "records, which run from " + esc(fmtDateLong(DATA.meta.dayMin)) + " to " +
+        esc(fmtDateLong(DATA.meta.dayMax)) + " — showing the nearest covered day instead. " + msg;
+    }
+    banner.innerHTML = "<p>" + msg + "</p>";
+    banner.hidden = false;
+  }
+
+  function renderDayList(list) {
+    var el = document.getElementById("list-day");
+    document.querySelector("#list-day-count").textContent =
+      list.length ? "(" + list.length + ")" : "";
+    document.getElementById("day-note").textContent =
+      "Lowerings in effect in " + viewPlaceName() + " on " + fmtDateLong(dayDate) + ".";
+    el.innerHTML = list.length
+      ? list.map(function (e) { return eventCard(e, "day"); }).join("")
+      : '<p class="empty">No lowerings recorded for ' + esc(viewPlaceName()) + " on this date.</p>";
   }
 
   function drillEvents(events) {
@@ -618,13 +828,19 @@
     if (state.category) p.set("category", state.category);
     if (state.q) p.set("q", state.q);
     if (!state.includeNational) p.set("nat", "0");
+    /* The viewed day rides in the URL beside the filters (Bill,
+       2026-12-12) — and ONLY there: syncUrl is the one place it is
+       written, and savePrefs never carries it. */
+    if (dayDate) p.set("date", dayDate);
     var qs = p.toString();
     if (!first && window.history && window.history.replaceState) {
       window.history.replaceState(null, "", qs ? "?" + qs : window.location.pathname);
     }
     var view = viewPlaceName();
     var isDefault = !anyFilterActive();
-    document.title = isDefault ? BASE_TITLE : "Flag Register — " + view;
+    document.title = dayDate
+      ? "Flag Register — " + view + " on " + fmtDateLong(dayDate)
+      : (isDefault ? BASE_TITLE : "Flag Register — " + view);
     var meta = document.querySelector('meta[name="description"]');
     if (meta) {
       meta.setAttribute("content", isDefault
@@ -674,11 +890,33 @@
   function render(first) {
     state.place = state.scope === "us" ? state.usPlace : "";
     savePrefs();
-    var py = pastYearRows();
-    renderSection("list-current", DATA.sections.current, "current");
-    renderSection("list-upcoming", DATA.sections.upcoming, "upcoming");
-    renderSection("list-recent", DATA.sections.recent, "recent");
-    renderPastYear(py);
+    /* Day mode (Bill, 2026-12-12): the drill-down sections hide
+       and the day's full list takes their place; the header scene
+       renders from the same filtered list either way — today's
+       active lowerings in the live view (the Current section's
+       own semantics, uncapped), the day's covering records in
+       day mode. */
+    var dayMode = !!dayDate;
+    document.getElementById("dayview").hidden = !dayMode;
+    document.getElementById("current").hidden = dayMode;
+    document.getElementById("upcoming").hidden = dayMode;
+    document.getElementById("recent").hidden = dayMode;
+    document.getElementById("past-year").hidden = dayMode;
+    var active;
+    if (dayMode) {
+      active = (DATA.dayEvents || []).filter(function (ev) {
+        return matches(ev) && coversDate(ev, dayDate);
+      });
+      renderDayList(active);
+    } else {
+      active = DATA.sections.current.filter(matches);
+      renderSection("list-current", DATA.sections.current, "current");
+      renderSection("list-upcoming", DATA.sections.upcoming, "upcoming");
+      renderSection("list-recent", DATA.sections.recent, "recent");
+      renderPastYear(pastYearRows());
+    }
+    renderScene(active);
+    renderDayChrome();
     renderSubscribe();
     syncUrl(first);
   }
@@ -687,7 +925,8 @@
      delegation so the pre-rendered cards work before any
      re-render. */
   function findEvent(id) {
-    var pools = [DATA.sections.current, DATA.sections.upcoming, DATA.sections.recent];
+    var pools = [DATA.sections.current, DATA.sections.upcoming, DATA.sections.recent,
+      DATA.dayEvents || []];
     var i, j, t;
     for (i = 0; i < pools.length; i++)
       for (j = 0; j < pools[i].length; j++)
@@ -864,9 +1103,21 @@
   var hadFilterParams = false;
   try {
     var params = new URLSearchParams(window.location.search || "");
-    ["scope", "state", "country", "territory", "category", "q", "nat"].forEach(function (k) {
+    ["scope", "state", "country", "territory", "category", "q", "nat", "date"].forEach(function (k) {
       if (params.get(k) !== null) hadFilterParams = true;
     });
+    /* The day view's date (Bill, 2026-12-12): a shared link's
+       date reproduces its day exactly; a date naming today is
+       just the live view; a date outside the covered range
+       clamps to the nearest covered day and the banner says so.
+       The date is read here and written only by syncUrl — it
+       never enters the preference cookie. */
+    var rawDate = params.get("date");
+    if (rawDate && validIso(rawDate)) {
+      if (rawDate < DATA.meta.dayMin) { dayDate = DATA.meta.dayMin; dayClampedFrom = rawDate; }
+      else if (rawDate > DATA.meta.dayMax) { dayDate = DATA.meta.dayMax; dayClampedFrom = rawDate; }
+      else if (rawDate !== DATA.meta.today) { dayDate = rawDate; }
+    }
     if (params.get("scope") === "intl") state.scope = "intl";
     if (params.get("state")) state.usPlace = params.get("state");
     if (params.get("country")) state.country = params.get("country");
@@ -959,6 +1210,39 @@
       }
     }
   });
+  /* Day controls (Bill, 2026-12-12): the date input and the
+     day steppers live beside the header scene, on the register
+     page only — never in the shared filter panel. Every path
+     funnels through setDay/stepDay, which only change dayDate
+     and re-render; syncUrl then mirrors the date into the URL
+     (and out of it, for today). */
+  function setDay(iso) {
+    dayClampedFrom = "";
+    dayDate = iso && iso !== DATA.meta.today ? iso : null;
+    render();
+  }
+  function stepDay(n) {
+    var t = addDaysIso(dayDate || DATA.meta.today, n);
+    dayClampedFrom = "";
+    if (t <= DATA.meta.dayMin) dayDate = DATA.meta.dayMin;
+    else if (t >= DATA.meta.dayMax) dayDate = DATA.meta.dayMax;
+    else if (t === DATA.meta.today) dayDate = null;
+    else dayDate = t;
+    render();
+  }
+  var dayInput = document.getElementById("day-date");
+  dayInput.addEventListener("change", function () {
+    var v = dayInput.value;
+    if (!v) { setDay(null); return; }
+    if (!validIso(v)) { renderDayChrome(); return; }
+    if (v < DATA.meta.dayMin) { dayClampedFrom = v; dayDate = DATA.meta.dayMin; render(); return; }
+    if (v > DATA.meta.dayMax) { dayClampedFrom = v; dayDate = DATA.meta.dayMax; render(); return; }
+    setDay(v);
+  });
+  document.getElementById("day-prev").addEventListener("click", function () { stepDay(-1); });
+  document.getElementById("day-next").addEventListener("click", function () { stepDay(1); });
+  document.getElementById("day-today").addEventListener("click", function () { setDay(null); });
+
   render(true);
   /* Location bootstrap (amended Change 4): when the shared
      bootstrap resolves a first-visit location, apply it here —

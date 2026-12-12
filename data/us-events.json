@@ -11267,5 +11267,26 @@
         "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2025/12/honoring-the-memory-of-specialist-sarah-beckstrom-west-virginia-army-national-guard/?query-11-page=4"
       }
     ]
+  },
+  {
+    "id": "obs-us-patriot-day-2025-09-11",
+    "title": "Patriot Day",
+    "subtitle": "Annual observance — September 11",
+    "authority": "36 U.S.C. § 144 — by statute",
+    "jurisdiction": "US",
+    "level": "national",
+    "category": "observance",
+    "startDate": "2025-09-11",
+    "startTime": null,
+    "endDate": "2025-09-11",
+    "endTime": null,
+    "effectiveEndDate": "2025-09-11",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "",
+    "notes": "Recurring annual observance, entered from the standing rule (36 U.S.C. § 144 — by statute) rather than from a single year's announcement. When an announced order for this observance is on record covering this date, that record is the one the register shows instead.",
+    "sourceUrl": "http://uscode.house.gov/us/usc/t36/s144/",
+    "announcements": []
   }
 ]

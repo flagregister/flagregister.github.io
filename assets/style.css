@@ -763,6 +763,66 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   }
 }
 
+/* ---- Register header scene + day view (Bill, 2026-12-12) ----
+   The flag scene at the top of the register: the widget scene's
+   visual language (sky, grass, pole, gold finial, the nation's
+   flag at half- or full-staff, the status pill in a fixed spot)
+   rendered natively in the page — a fluid canvas keeping the
+   widget canvas's 320x360 proportions, its elements placed in
+   percent so the composition scales whole at any width. The
+   scene's information (place, status, the top lowering, the
+   no-lowerings notice) is real text, as in the widget. The day
+   tools beside it pick a single day to view; the date lives only
+   in the page URL and is never saved. Dark-scheme counterparts
+   are in the dark block below. */
+.reg-head-row { display: flex; gap: 22px; flex-wrap: wrap; align-items: flex-start; }
+#flag-scene { flex: 0 1 340px; min-width: 260px; }
+.reg-head-side { flex: 1 1 260px; min-width: 240px; }
+.reg-head-side > h2 { margin-top: 0; }
+.scene-status { font-size: 15px; margin: 4px 0 14px; }
+.rs-scene { position: relative; width: 100%; aspect-ratio: 320 / 360;
+  background: linear-gradient(#BFD9F2, #EAF3FC); overflow: hidden;
+  border: 1px solid var(--line); border-radius: 8px; }
+.rs-ftitle { position: absolute; top: 2.8%; left: 3%; right: 3%; margin: 0;
+  text-align: center; font-size: 15px; letter-spacing: .02em; color: #19155D; z-index: 4; }
+.rs-spill { position: absolute; top: 10.3%; left: 0; right: 0; text-align: center; z-index: 4; }
+.rs-spill span { display: inline-block; padding: 3px 11px; border-radius: 999px;
+  font-size: 11px; font-weight: bold; letter-spacing: .07em; background: #E1EBD4; color: #2F4A1E; }
+.rs-spill-half span { background: #AE4045; color: #FAF3DE; }
+.rs-pole { position: absolute; left: 11.25%; top: 20.5%; bottom: 13.3%; width: 5px;
+  background: linear-gradient(90deg, #878C94, #D9DDE2, #878C94); border-radius: 2px; }
+.rs-finial { position: absolute; left: 10%; top: 18%; width: 13px; height: 13px;
+  border-radius: 50%; background: radial-gradient(circle at 35% 35%, #F6D67C, #C9962E); }
+.rs-ground { position: absolute; left: 0; right: 0; bottom: 0; height: 14.4%;
+  background: #7A9A5B; border-top: 2px solid #5F7F43; }
+.rs-flagwrap { position: absolute; left: 12.8%; width: 46.25%; z-index: 2; }
+.rs-flagwrap img { display: block; width: 100%; height: auto; border: 1px solid rgba(25,21,93,.25); }
+.rs-flagfb { display: none; width: 100%; height: 96px; background: #19155D; color: #FAF3DE;
+  align-items: center; justify-content: center; text-align: center; font-size: 12px;
+  padding: 4px; box-sizing: border-box; }
+.rs-flag-full { top: 21.7%; }
+.rs-flag-half { top: 56.7%; }
+.rs-details { position: absolute; left: 16.25%; right: 2.5%; top: 17.2%;
+  font-size: 12.5px; line-height: 1.4; z-index: 3; color: #232038; }
+.rs-details p { margin: 0 0 4px; }
+.rs-details .rs-devent { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  overflow: hidden; min-height: 44px; margin: 0 0 4px; color: inherit; text-decoration: none; }
+.rs-fnotice { position: absolute; left: 12.8%; top: 63.9%; width: 46.25%;
+  text-align: center; font-size: 12.5px; line-height: 1.4; z-index: 3; color: #232038; }
+.rs-fnotice p { margin: 0; }
+.day-banner { margin-top: 22px; padding: 10px 14px; border: 1px solid var(--red-text);
+  border-left: 6px solid var(--red-text); background: var(--card);
+  border-radius: 6px; font-size: 15px; }
+.day-banner p { margin: 0; }
+.day-tools-label { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
+.day-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.day-date-label { font-size: 14px; font-weight: 600; color: var(--navy); }
+.day-controls input[type="date"] { font: inherit; font-size: 15px; padding: 4px 8px;
+  border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); }
+.day-range-note { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+.day-controls .mini-btn[disabled] { opacity: .45; cursor: default; }
+.day-controls .mini-btn[disabled]:hover { background: var(--card); color: var(--navy); }
+
 /* ---- Dark mode (Bill, 2026-12-11): follows the visitor's OS /
    browser preference via prefers-color-scheme — no toggle, no
    script, no cookie change (the fr_prefs schema is untouched).
@@ -873,4 +933,16 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
      The URL is stylesheet-relative — this file lives in
      assets/, beside the SVGs. */
   .brand-fig img { content: url("mark-c-reversed.svg"); }
+
+  /* Register header scene (2026-12-12): the widget flag scene's
+     dark palette — night sky, deep grass, cream title — with the
+     status pill's dark steps; the half-staff pill keeps its red
+     in both schemes. */
+  .rs-scene { background: linear-gradient(#17143C, #2A2566); }
+  .rs-ftitle { color: #FAF3DE; }
+  .rs-spill span { background: #3E5A34; color: #FAF3DE; }
+  .rs-spill-half span { background: #AE4045; color: #FAF3DE; }
+  .rs-ground { background: #3E5A34; border-top-color: #2F4727; }
+  .rs-flagwrap img { border-color: rgba(250,243,222,.35); }
+  .rs-details, .rs-fnotice { color: #FAF3DE; }
 }
