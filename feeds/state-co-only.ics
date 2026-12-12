@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CO Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-lakewood-police-agent-nick-graham-governor-2026-11-12@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Nick Graham — Governor of Colorado
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/nick-graham-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-former-colorado-supreme-court-justice-melissa-hart-governor-2026-11-20@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Melissa Hart — Governor of Colorado
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/melissa-hart-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President

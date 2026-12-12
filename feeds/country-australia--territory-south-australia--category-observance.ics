@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Australia · South Australia · Annual observance Half-mast Events
 BEGIN:VEVENT
 UID:obs-au-anzac-day-2027-04-25@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART:20270425T000000
 DTEND:20270425T120000
 SUMMARY:ANZAC Day — Standing rule
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/anzac-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-au-remembrance-day-2027-11-11@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART:20271111T103000
 DTEND:20271111T110200
 SUMMARY:Remembrance Day — Standing rule

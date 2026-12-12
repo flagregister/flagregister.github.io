@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Remembrance day Half-Staff Events
 BEGIN:VEVENT
 UID:ca-2026-11-11-remembrance-day@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Remembrance Day — Canadian Heritage
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART:20261111T103000
 DTEND:20261111T110200
 SUMMARY:Remembrance Day — Commonwealth Flag Officer
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11-b8c18a
 END:VEVENT
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Naval Air Station Pensacola Remembrance Day — Governor of Florida
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/naval-air-station-pensacola-remembrance-day-2
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Canadian Heritage
@@ -42,7 +42,7 @@ URL:https://flagregister.com/event/national-day-of-remembrance-and-action-on-vio
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -51,7 +51,7 @@ URL:https://flagregister.com/event/national-pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-victims-of-the-sandy-hook-elementary-school-tragedy-the-twenty-children-and-six-adults-killed-in-newtown-anniversary-obs@flagregister.com
-DTSTAMP:20261212T015038Z
+DTSTAMP:20261212T015049Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Victims of the Sandy Hook Elementary School tragedy — Governor of Connecticut
