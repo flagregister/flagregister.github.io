@@ -5,17 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Canada · Nova Scotia · Remembrance day Half-mast Events
 BEGIN:VEVENT
-UID:ca-2026-11-11-remembrance-day@flagregister.com
-DTSTAMP:20261212T015049Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:Remembrance Day — Canadian Heritage
-DESCRIPTION:Half-mast: 2026-11-11 to 2026-11-11. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html?sfnsn=mo
-URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11
-END:VEVENT
-BEGIN:VEVENT
 UID:ca-2026-12-06-violence-against-women@flagregister.com
-DTSTAMP:20261212T015049Z
+DTSTAMP:20261212T121055Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Day of Remembrance and Action on Violence Against Women — Canadian Heritage

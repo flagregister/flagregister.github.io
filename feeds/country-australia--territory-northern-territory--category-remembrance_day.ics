@@ -4,13 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Australia · Northern Territory · Remembrance day Half-mast Events
-BEGIN:VEVENT
-UID:intl-remembrance-day-2026-commemoration-of-australians-who-died-or-suffered-in-wars-conflicts-and-peace-operations-2026-11-11@flagregister.com
-DTSTAMP:20261212T015049Z
-DTSTART:20261111T103000
-DTEND:20261111T110200
-SUMMARY:Remembrance Day — Commonwealth Flag Officer
-DESCRIPTION:commemoration of Australians who died or suffered in wars\, conflicts and peace operations. Half-mast: 2026-11-11 to 2026-11-11. Ordered by Commonwealth Flag Officer\, Department of the Prime Minister and Cabinet (Australian Government Flag Network). Event: https://flagregister.com/event/remembrance-day-2026-2026-11-11-b8c18a Official proclamation: https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-flag/flag-network/2026-11-11
-URL:https://flagregister.com/event/remembrance-day-2026-2026-11-11-b8c18a
-END:VEVENT
 END:VCALENDAR

@@ -9047,21 +9047,21 @@
     "category": "service_member",
     "startDate": "2026-03-14",
     "startTime": null,
-    "endDate": "2026-03-14",
-    "endTime": null,
-    "effectiveEndDate": "2026-03-20",
+    "endDate": "2026-04-10",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-04-10",
     "endAssumed": false,
-    "endUnconfirmed": true,
-    "endOpenEnded": true,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
     "honoree": "Three Ohio Air National Guard airmen killed during Operation Epic Fury",
-    "notes": "Order runs until sunset on the day of their funerals; no end date stated in the order.",
+    "notes": "End resolved this run: the Ohio Statehouse news page (opened and read) carries an April 7, 2026 update stating U.S. and Ohio flags may return to full-staff at sunset on Friday, April 10, 2026, following the funerals of Capt. Seth Koval, Capt. Curtis Angst, and Master Sgt. Tyler Simmons. The original March 14, 2026 order ran until sunset on the day of their funerals; April 10 was the last funeral day (Simmons). Closing notice: https://ohiostatehouse.org/news?page=4",
     "sourceUrl": "https://content.govdelivery.com/accounts/OHIOGOVERNOR/bulletins/40e283a",
     "announcements": [
       {
         "authority": "Governor of Ohio",
         "jurisdiction": "OH",
         "startDate": "2026-03-14",
-        "endDate": "2026-03-20",
+        "endDate": "2026-04-10",
         "sourceUrl": "https://content.govdelivery.com/accounts/OHIOGOVERNOR/bulletins/40e283a"
       }
     ]
