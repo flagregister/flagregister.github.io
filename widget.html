@@ -125,13 +125,26 @@
          wear the shared filter component's own scope-switch
          styling; every change re-renders the previews and the
          snippet, exactly like a place change. This page also
-         honors ?layout= / ?theme= in its own address. ---- */
+         honors ?layout= / ?theme= in its own address. The theme
+         OPENS on the visitor's own color scheme (Bill,
+         2026-12-11): the same prefers-color-scheme signal that
+         drives the site's automatic dark mode picks the default,
+         so the selector, the previews, and the snippet start on
+         the variant that matches how this page itself renders.
+         An explicit ?theme= in the address still wins, and the
+         embedder can always switch by hand. ---- */
       var wLayout = "horizontal", wTheme = "light";
+      try {
+        if (window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches)
+          wTheme = "dark";
+      } catch (e) { }
       try {
         var qp2 = new URLSearchParams(window.location.search || "");
         var ql = qp2.get("layout");
         if (ql === "vertical" || ql === "flag") wLayout = ql;
-        if (qp2.get("theme") === "dark") wTheme = "dark";
+        var qt = qp2.get("theme");
+        if (qt === "dark" || qt === "light") wTheme = qt;
       } catch (e) { }
       /* [frame width, preview height, snippet height] per layout */
       var W_DIMS = { horizontal: [360, 190, 200], vertical: [300, 340, 340], flag: [320, 360, 360] };
