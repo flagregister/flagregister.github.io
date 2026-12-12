@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — FL · Remembrance day Half-Staff Events
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.com
-DTSTAMP:20261211T205900Z
+DTSTAMP:20261212T014050Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Naval Air Station Pensacola Remembrance Day — Governor of Florida
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/naval-air-station-pensacola-remembrance-day-2
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261211T205900Z
+DTSTAMP:20261212T014050Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
