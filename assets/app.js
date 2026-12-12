@@ -31,14 +31,21 @@
  * with the selected place's flag scene — the widget scene's
  * visual language, rendered natively here (renderScene) — over
  * the full, uncapped list of active lowerings. A `date` URL
- * parameter (YYYY-MM-DD, from the register's oldest record to a
- * week ahead) switches the page to that single day: the scene
- * shows the day's flag state, the day's lowerings list in full,
- * and the Upcoming / Recent / Past Year sections hide. The date
- * is URL state ONLY — it is never written to the preference
- * cookie or any saved state (savePrefs never sees it), so
- * leaving the page and returning without the parameter always
- * lands on the live view of today.
+ * parameter (YYYY-MM-DD) switches the page to that single day:
+ * the scene shows the day's flag state, the day's lowerings
+ * list in full, and the Upcoming / Recent / Past Year sections
+ * hide. The parameter is FULL-RANGE — any day the register's
+ * records cover, from the oldest record through the occurrence
+ * horizon, so the blog and the About stats can link specific
+ * historical days — while the page's own day chooser is
+ * deliberately tiny: Prev/Next steppers roaming today ± 7 days
+ * only, the viewed day shown as text, no free-form date entry
+ * (Bill, 2026-12-12: a really simple UI, and no random scrolling
+ * through old dates by users or bots). The date is URL state
+ * ONLY — it is never written to the preference cookie or any
+ * saved state (savePrefs never sees it), so leaving the page
+ * and returning without the parameter always lands on the live
+ * view of today.
  */
 (function () {
   "use strict";
@@ -345,17 +352,25 @@
      markup and visual language (see generate.py's
      register_scene_html, which pre-renders this same structure
      for the default view) re-rendered for the active filter and
-     day from the same filtered list the page lists below it —
-     uncapped: the scene shows the top lowering, and its "+N
-     more" line points at the full list under the header. The
-     flag is the selected place's NATION's flag (the widget
-     pattern): the United States for U.S. scope, the selected
-     country in international scope; a view with no single nation
+     day. The scene is the VISUAL only — flag, status pill, and
+     the no-lowerings notice when the filtered set is empty. It
+     never features a single lowering: the header's list is the
+     full filtered set, rendered as individual event cards in
+     the list inside this header section (the Current section in
+     the live view, On this day in day view) through the same
+     matches() path as every other section — no cap, no
+     collapse, no "+N more" (that summary presentation belongs
+     to the embed widgets only; Bill's correction, 2026-12-12:
+     a collapsed scene summary showed one New Jersey local
+     lowering as the header's event even in views it did not
+     belong to, and hid the rest behind a count). The flag is
+     the selected place's NATION's flag (the widget pattern):
+     the United States for U.S. scope, the selected country in
+     international scope; a view with no single nation
      (international, no country picked) flies no flag image and
-     shows the labeled block instead. All of the scene's
-     information is real text: the heading, the status pill, the
-     top lowering's link, and the status sentence beside the
-     scene (#scene-status) restate it outside the graphic. */
+     shows the labeled block instead. The scene's information is
+     real text: the heading, the status pill, the notice, and
+     the status sentence beside the scene (#scene-status). */
   function sceneHeading() {
     if (state.scope === "intl") {
       if (state.territory) return state.territory + ", " + state.country;
@@ -374,12 +389,6 @@
     }
     return { nation: state.country, code: code };
   }
-  function sceneDatesText(ev) {
-    var start = ev.start ? fmtDate(ev.start) : "";
-    var through = ev.effEnd ? fmtDate(ev.effEnd) : "date unconfirmed";
-    if (start && ev.effEnd && ev.start !== ev.effEnd) return start + " – " + through;
-    return "through " + through;
-  }
   function renderScene(list) {
     var heading = sceneHeading();
     var nat = sceneNation(list);
@@ -393,23 +402,14 @@
       : "Flag status for " + heading;
     var pill = '<div class="rs-spill' + (half ? " rs-spill-half" : " rs-spill-full") + '"><span>' +
       esc((half ? term : full).toUpperCase()) + "</span></div>";
-    var details = "", notice = "";
-    if (half) {
-      var ev = list[0];
-      var more = "";
-      if (list.length > 1) {
-        more = '<p class="rs-dmore">+' + (list.length - 1) + " more lowering" +
-          (list.length > 2 ? "s" : "") + " — listed below</p>";
-      }
-      details = '<div class="rs-details"><a class="rs-devent" href="event/' + esc(ev.slug) + '"><b>' +
-        esc(ev.title || ev.name) + "</b> — " + esc(sceneDatesText(ev)) + " Why?</a>" + more + "</div>";
-    } else if (!dayDate) {
+    var notice = "";
+    if (!half && !dayDate) {
       notice = '<div class="rs-fnotice"><p>No lowerings in effect in ' + esc(inPlace) +
         " — flags fly at <b>" + full + "</b>.</p></div>";
-    } else if (dayDate < DATA.meta.today) {
+    } else if (!half && dayDate < DATA.meta.today) {
       notice = '<div class="rs-fnotice"><p>No lowerings recorded in ' + esc(inPlace) +
         " on this date — flags flew at <b>" + full + "</b>.</p></div>";
-    } else {
+    } else if (!half) {
       notice = '<div class="rs-fnotice"><p>No lowerings announced in ' + esc(inPlace) +
         " for this date — flags are expected to fly at <b>" + full + "</b>.</p></div>";
     }
@@ -423,7 +423,7 @@
       '<div class="rs-scene">' +
       '<p class="rs-ftitle">Flag status — ' + esc(heading) + "</p>" + pill +
       '<div class="rs-pole" aria-hidden="true"></div>' +
-      '<div class="rs-finial" aria-hidden="true"></div>' + details +
+      '<div class="rs-finial" aria-hidden="true"></div>' +
       '<div class="rs-flagwrap ' + (half ? "rs-flag-half" : "rs-flag-full") + '">' +
       flagImg + flagFb + "</div>" + notice +
       '<div class="rs-ground" aria-hidden="true"></div></div>';
@@ -453,22 +453,33 @@
     document.getElementById("scene-status").textContent = sentence;
   }
 
+  /* The on-page chooser's window (Bill, 2026-12-12): today ± 7
+     days. It binds ONLY the Prev/Next steppers — a ?date= link
+     may land on any covered day, and on such a day the steppers
+     simply disable (the viewed day is outside the chooser's
+     window); Back to today is the way back into it. */
+  function chooserMin() { return addDaysIso(DATA.meta.today, -7); }
+  function chooserMax() { return addDaysIso(DATA.meta.today, 7); }
+  function coverageMax() { return DATA.meta.dayCoverageMax || DATA.meta.dayMax; }
+
   /* Day view chrome (Bill, 2026-12-12): the banner above the
      data naming the viewed day — plainly "not today" for a past
      day, "as announced; may change" for a future one, plus the
      clamp notice when the requested date fell outside the
-     register's records — and the day controls' state (the input
-     mirrors the URL's date; steppers stop at the covered range;
-     Back to today shows only in day mode). */
+     register's records — and the day controls' state (the
+     viewed day as text beside the steppers; the steppers stop
+     at the chooser window's edges and disable outside it; Back
+     to today shows only in day mode). */
   function renderDayChrome() {
     var banner = document.getElementById("day-banner");
-    var input = document.getElementById("day-date");
-    input.min = DATA.meta.dayMin;
-    input.max = DATA.meta.dayMax;
-    input.value = dayDate || "";
     var base = dayDate || DATA.meta.today;
-    document.getElementById("day-prev").disabled = base <= DATA.meta.dayMin;
-    document.getElementById("day-next").disabled = base >= DATA.meta.dayMax;
+    var cur = document.getElementById("day-current");
+    if (cur) {
+      cur.textContent = dayDate ? fmtDateLong(dayDate) : "Today — " + fmtDateLong(DATA.meta.today);
+    }
+    var outside = base < chooserMin() || base > chooserMax();
+    document.getElementById("day-prev").disabled = outside || base <= chooserMin();
+    document.getElementById("day-next").disabled = outside || base >= chooserMax();
     document.getElementById("day-today").hidden = !dayDate;
     if (!dayDate) { banner.hidden = true; banner.innerHTML = ""; return; }
     var long = fmtDateLong(dayDate);
@@ -483,7 +494,7 @@
     if (dayClampedFrom) {
       msg = "The date " + esc(fmtDateLong(dayClampedFrom)) + " is outside the register&rsquo;s " +
         "records, which run from " + esc(fmtDateLong(DATA.meta.dayMin)) + " to " +
-        esc(fmtDateLong(DATA.meta.dayMax)) + " — showing the nearest covered day instead. " + msg;
+        esc(fmtDateLong(coverageMax())) + " — showing the nearest covered day instead. " + msg;
     }
     banner.innerHTML = "<p>" + msg + "</p>";
     banner.hidden = false;
@@ -1107,15 +1118,20 @@
       if (params.get(k) !== null) hadFilterParams = true;
     });
     /* The day view's date (Bill, 2026-12-12): a shared link's
-       date reproduces its day exactly; a date naming today is
-       just the live view; a date outside the covered range
-       clamps to the nearest covered day and the banner says so.
-       The date is read here and written only by syncUrl — it
-       never enters the preference cookie. */
+       date reproduces its day exactly — the parameter is
+       full-range across the register's coverage, the oldest
+       record through the occurrence horizon, so historical
+       days stay linkable from the blog and the stats; a date
+       naming today is just the live view; a date outside the
+       covered range clamps to the nearest covered day and the
+       banner says so. The ± 7 chooser window binds only the
+       on-page steppers, never this parameter. The date is read
+       here and written only by syncUrl — it never enters the
+       preference cookie. */
     var rawDate = params.get("date");
     if (rawDate && validIso(rawDate)) {
       if (rawDate < DATA.meta.dayMin) { dayDate = DATA.meta.dayMin; dayClampedFrom = rawDate; }
-      else if (rawDate > DATA.meta.dayMax) { dayDate = DATA.meta.dayMax; dayClampedFrom = rawDate; }
+      else if (rawDate > coverageMax()) { dayDate = coverageMax(); dayClampedFrom = rawDate; }
       else if (rawDate !== DATA.meta.today) { dayDate = rawDate; }
     }
     if (params.get("scope") === "intl") state.scope = "intl";
@@ -1210,35 +1226,29 @@
       }
     }
   });
-  /* Day controls (Bill, 2026-12-12): the date input and the
-     day steppers live beside the header scene, on the register
-     page only — never in the shared filter panel. Every path
-     funnels through setDay/stepDay, which only change dayDate
-     and re-render; syncUrl then mirrors the date into the URL
-     (and out of it, for today). */
+  /* Day controls (Bill, 2026-12-12): the Prev/Next steppers
+     and Back to today live beside the header scene, on the
+     register page only — never in the shared filter panel.
+     There is no free-form date entry: the steppers roam only
+     the ± 7 chooser window around today (renderDayChrome
+     disables them at its edges and outside it), and reaching
+     any other covered day takes a ?date= link. Stepping only
+     changes dayDate and re-renders; syncUrl then mirrors the
+     date into the URL (and out of it, for today). */
   function setDay(iso) {
     dayClampedFrom = "";
     dayDate = iso && iso !== DATA.meta.today ? iso : null;
     render();
   }
   function stepDay(n) {
-    var t = addDaysIso(dayDate || DATA.meta.today, n);
+    var base = dayDate || DATA.meta.today;
+    if (base < chooserMin() || base > chooserMax()) return;
+    var t = addDaysIso(base, n);
+    if (t < chooserMin() || t > chooserMax()) return;
     dayClampedFrom = "";
-    if (t <= DATA.meta.dayMin) dayDate = DATA.meta.dayMin;
-    else if (t >= DATA.meta.dayMax) dayDate = DATA.meta.dayMax;
-    else if (t === DATA.meta.today) dayDate = null;
-    else dayDate = t;
+    dayDate = t === DATA.meta.today ? null : t;
     render();
   }
-  var dayInput = document.getElementById("day-date");
-  dayInput.addEventListener("change", function () {
-    var v = dayInput.value;
-    if (!v) { setDay(null); return; }
-    if (!validIso(v)) { renderDayChrome(); return; }
-    if (v < DATA.meta.dayMin) { dayClampedFrom = v; dayDate = DATA.meta.dayMin; render(); return; }
-    if (v > DATA.meta.dayMax) { dayClampedFrom = v; dayDate = DATA.meta.dayMax; render(); return; }
-    setDay(v);
-  });
   document.getElementById("day-prev").addEventListener("click", function () { stepDay(-1); });
   document.getElementById("day-next").addEventListener("click", function () { stepDay(1); });
   document.getElementById("day-today").addEventListener("click", function () { setDay(null); });
