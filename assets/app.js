@@ -120,6 +120,15 @@
   }
   function territoryMatches(ev) {
     if (ev.country !== state.country) return false;
+    /* The Territory list's None entry (Bill, 2026-12-12): the
+       value "none" (the shared vocabulary in placefilter.js)
+       names the country/national-level records only — for the
+       United States, the nationwide records; for any other
+       country, the records carrying no territory. */
+    if (state.territory === "none") {
+      if (ev.scope === "us") return ev.place === "US";
+      return !(ev.territories || []).length;
+    }
     if (ev.scope === "us") {
       if (ev.place === state.territory) return true;
       if (ev.place === "US") return true;
@@ -305,7 +314,7 @@
 
   function viewPlaceName() {
     if (state.scope === "intl") {
-      if (state.territory) return state.territory + ", " + state.country;
+      if (state.territory && state.territory !== "none") return state.territory + ", " + state.country;
       return state.country || "this view";
     }
     /* The aggregate reads "all U.S. states" (see sceneHeading):
@@ -381,7 +390,7 @@
      beside the scene (#scene-status). */
   function sceneHeading() {
     if (state.scope === "intl") {
-      if (state.territory) return state.territory + ", " + state.country;
+      if (state.territory && state.territory !== "none") return state.territory + ", " + state.country;
       return state.country || "International";
     }
     /* The U.S. aggregate (no place picked) names itself "all
@@ -404,8 +413,36 @@
     }
     return { nation: state.country, code: code };
   }
+  /* Within-group record order — the announcements standard
+     (Bill, 2026-12-11) at record granularity: highest
+     authority first (the record's rank), then authority A–Z,
+     then start date, then slug. Mirrors _scene_record_key()
+     in generate.py. */
+  function sceneRecordCompare(a, b) {
+    var ra = a.rank != null ? a.rank : 4, rb = b.rank != null ? b.rank : 4;
+    if (ra !== rb) return ra - rb;
+    var na = (a.authority || "").toLowerCase(), nb = (b.authority || "").toLowerCase();
+    if (na !== nb) return na < nb ? -1 : 1;
+    var da = a.start || "", db = b.start || "";
+    if (da !== db) return da < db ? -1 : 1;
+    var sa = a.slug || "", sb = b.slug || "";
+    return sa < sb ? -1 : sa > sb ? 1 : 0;
+  }
+  /* How the register's cards name a record's authority: the
+     institution, with the officeholder after an em dash when
+     the record names one. */
+  function sceneWho(ev) {
+    return (ev.authority || "") + (ev.authorityName ? " — " + ev.authorityName : "");
+  }
+  function scenePlace(ev) {
+    if (ev.scope === "us") return placeName(ev.place);
+    return ev.country + (ev.territory ? " · " + ev.territory : "");
+  }
+
   /* One in-scene detail block (the widget's .devent pattern):
-     the honoree/title as a block link to the event's page, its
+     the honoree/title as a block link to the event's page, an
+     authority line naming the record's highest authority the
+     way the register's cards name it (Bill, 2026-12-12), its
      date line exactly as the register's cards print it
      (windowText — assumed-end markers, open-ended notes, and
      time notes such as "12:00 (noon)" included), plus the
@@ -419,7 +456,53 @@
     }
     return '<a class="rs-devent" data-ev="' + esc(ev.id) + '" href="event/' +
       esc(ev.slug) + '"><b>' + esc(ev.title || ev.name) +
-      '</b><span class="rs-ddates">' + dates + "</span>" + noon + "</a>";
+      '</b><span class="rs-dauth">' + esc(sceneWho(ev)) +
+      '</span><span class="rs-ddates">' + dates + "</span>" + noon + "</a>";
+  }
+
+  /* A grouped in-scene card (Bill, 2026-12-12): records in
+     one list that share a display title are ONE named event
+     at different scopes, so they collapse into a single card —
+     the shared name, the highest authority across the group,
+     and a record count with a chevron. The toggle is a real
+     button (aria-expanded); expanding it reveals each record
+     as its own choice — authority, place, dates — linking to
+     that record's own event page. Mirrors
+     _register_scene_group() in generate.py. */
+  function sceneGroup(title, members, idx) {
+    var sorted = members.slice().sort(sceneRecordCompare);
+    var items = sorted.map(function (m) {
+      return '<a class="rs-gitem" data-ev="' + esc(m.id) + '" href="event/' +
+        esc(m.slug) + '"><span class="rs-gwho">' + esc(sceneWho(m)) +
+        '</span><span class="rs-gplace">' + esc(scenePlace(m)) +
+        '</span><span class="rs-ddates">' + windowText(m) + "</span></a>";
+    }).join("");
+    return '<div class="rs-devent rs-group">' +
+      '<button type="button" class="rs-gtoggle" aria-expanded="false" aria-controls="rsg-' +
+      idx + '"><b>' + esc(title) + '</b><span class="rs-dauth">' +
+      esc(sceneWho(sorted[0])) + '</span><span class="rs-gcount">' + sorted.length +
+      ' records <span class="rs-chev" aria-hidden="true">▾</span></span></button>' +
+      '<div class="rs-glist" id="rsg-' + idx + '" hidden>' + items + "</div></div>";
+  }
+
+  /* The scene's detail blocks for one list: records grouped
+     by display title (title, falling back to name), groups in
+     the list's own order (first appearance). A one-record
+     group is the plain block link; a multi-record group is a
+     grouped card. Grouping is presentation only — every
+     record in the list stays reachable. */
+  function sceneDetails(list) {
+    var order = [], byKey = {};
+    list.forEach(function (e) {
+      var k = e.title || e.name;
+      if (!byKey[k]) { byKey[k] = []; order.push(k); }
+      byKey[k].push(e);
+    });
+    var gi = 0;
+    return order.map(function (k) {
+      return byKey[k].length === 1 ? sceneDetail(byKey[k][0])
+        : sceneGroup(k, byKey[k], ++gi);
+    }).join("");
   }
 
   function renderScene(list) {
@@ -455,8 +538,7 @@
       (nat.code ? "" : ' style="display:flex"') + ">" + esc(nat.nation || heading) + "</div>";
     var details = "";
     if (half) {
-      details = '<div class="rs-details">' +
-        list.map(function (e) { return sceneDetail(e); }).join("") + "</div>";
+      details = '<div class="rs-details">' + sceneDetails(list) + "</div>";
     }
     /* Flag-box fit (Bill, 2026-12-12): a flag taller than the
        standard 3:2 box (Nepal's portrait pennon, Belgium's
@@ -798,11 +880,21 @@
     var F = DATA.feeds;
     if (!F) return null;
     if (state.scope === "intl") {
-      if (state.country === "United States" && state.territory) {
+      if (state.territory === "none") {
+        /* The Territory list's None entry: national-level
+           records only. The United States' version of that
+           view has its own feed (the nationwide one); other
+           countries fall through to their country feed. */
+        if (state.country === "United States") {
+          var nonef = stateFeed("US", true);
+          if (nonef) return { rss: nonef.rss, ics: nonef.ics, calname: nonef.calname, label: "United States · Nationwide" };
+        }
+      }
+      if (state.country === "United States" && state.territory && state.territory !== "none") {
         var usf = stateFeed(state.territory, true);
         if (usf) return { rss: usf.rss, ics: usf.ics, calname: usf.calname, label: "United States · " + placeName(state.territory) };
       }
-      if (state.country && state.territory) {
+      if (state.country && state.territory && state.territory !== "none") {
         var tf = comboFeed("T|" + state.country + "|" + state.territory + "|",
           state.country + " · " + state.territory);
         if (tf) return tf;
@@ -1296,6 +1388,19 @@
   document.getElementById("day-prev").addEventListener("click", function () { stepDay(-1); });
   document.getElementById("day-next").addEventListener("click", function () { stepDay(1); });
   document.getElementById("day-today").addEventListener("click", function () { setDay(null); });
+  /* Grouped-card expanders (Bill, 2026-12-12): one delegated
+     listener on the scene container, which is stable —
+     renderScene replaces only its innerHTML — so the same
+     wiring serves the generator's baked markup and every
+     client re-render. */
+  document.getElementById("flag-scene").addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest(".rs-gtoggle") : null;
+    if (!btn) return;
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
+    var open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", open ? "false" : "true");
+    if (panel) panel.hidden = open;
+  });
 
   render(true);
   /* Location bootstrap (amended Change 4): when the shared
@@ -1314,7 +1419,17 @@
     if (nodes && nodes.length) {
       var el = nodes[0];
       var p = el.parentElement;
-      while (p) { if (p.tagName === "DETAILS") p.open = true; p = p.parentElement; }
+      while (p) {
+        if (p.tagName === "DETAILS") p.open = true;
+        /* A deep-linked record inside a collapsed grouped card:
+           expand its group so the record is actually visible. */
+        if (p.classList && p.classList.contains("rs-glist") && p.hidden) {
+          p.hidden = false;
+          var gb = p.previousElementSibling;
+          if (gb && gb.classList.contains("rs-gtoggle")) gb.setAttribute("aria-expanded", "true");
+        }
+        p = p.parentElement;
+      }
       if (el.classList) el.classList.add("deep-linked");
       if (el.scrollIntoView) el.scrollIntoView({ block: "center" });
     }

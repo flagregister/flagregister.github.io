@@ -505,6 +505,11 @@ dl.record dd { margin: 0; font-size: 15px; }
 .notes-block p { white-space: pre-wrap; }
 .ann-list { max-width: 72ch; }
 .ann-list li { margin: 5px 0; }
+/* The event page's sibling-records list (Bill, 2026-12-12):
+   the announcements list's measure and rhythm, its own class
+   so the two lists never read as one. */
+.sib-list { max-width: 72ch; }
+.sib-list li { margin: 5px 0; }
 .record-links { margin-top: 22px; font-size: 14.5px; }
 
 /* Calendar */
@@ -801,6 +806,32 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
 .rs-ddates { display: block; margin-top: 2px; font-size: 12.5px; opacity: .85; }
 .rs-ddates .marker { font-weight: 600; color: #AE4045; }
 .rs-dscope { display: block; margin-top: 2px; font-size: 12.5px; font-style: italic; }
+/* Authority line on every in-scene listing and the grouped
+   card for same-named records (Bill, 2026-12-12): the group
+   card's header is a real toggle button; its choices are
+   block links stacked under a divider. */
+.rs-dauth { display: block; margin-top: 2px; font-size: 12.5px; opacity: .85; }
+.rs-group { padding: 0; overflow: hidden; }
+.rs-gtoggle { display: block; width: 100%; min-height: 44px; padding: 8px 10px;
+  background: none; border: 0; color: inherit; font: inherit;
+  text-align: left; cursor: pointer; }
+.rs-gtoggle b { display: block; font-size: 14px; line-height: 1.3; }
+.rs-gtoggle:hover b, .rs-gtoggle:focus-visible b { text-decoration: underline; }
+.rs-gtoggle:focus-visible { outline: 2px solid #19155D; outline-offset: -2px; }
+.rs-gcount { display: block; margin-top: 2px; font-size: 12.5px; font-weight: 600; }
+.rs-chev { display: inline-block; transition: transform .15s ease; }
+.rs-gtoggle[aria-expanded="true"] .rs-chev { transform: rotate(180deg); }
+.rs-glist { border-top: 1px solid var(--line); padding: 6px;
+  display: flex; flex-direction: column; gap: 6px; }
+.rs-glist[hidden] { display: none; }
+.rs-gitem { display: block; padding: 6px 8px; border-radius: 6px;
+  color: inherit; text-decoration: none; }
+.rs-gitem:hover, .rs-gitem:focus-visible { background: rgba(25,21,93,.06); }
+.rs-gitem:focus-visible { outline: 2px solid #19155D; outline-offset: 2px; }
+.rs-gitem.deep-linked { outline: 3px solid #BF4A4F; outline-offset: 2px; }
+.rs-gwho { display: block; font-size: 13px; font-weight: 600; }
+.rs-gplace { display: block; font-size: 12.5px; opacity: .85; }
+.rs-gitem .rs-ddates { margin-top: 1px; }
 .rs-ftitle { position: absolute; top: 2.8%; left: 3%; right: 3%; margin: 0;
   text-align: center; font-size: 15px; letter-spacing: .02em; color: #19155D; z-index: 4; }
 .rs-spill { position: absolute; top: 10.3%; left: 0; right: 0; text-align: center; z-index: 4; }
@@ -953,6 +984,10 @@ input:focus-visible, textarea:focus-visible, summary:focus-visible,
   .rs-details { background: #241F52; }
   .rs-devent { background: #2C2766; border-color: #4A4490; color: #FAF3DE; }
   .rs-devent:focus-visible { outline-color: #FAF3DE; }
+  .rs-gtoggle:focus-visible { outline-color: #FAF3DE; }
+  .rs-glist { border-top-color: #4A4490; }
+  .rs-gitem:hover, .rs-gitem:focus-visible { background: rgba(250,243,222,.08); }
+  .rs-gitem:focus-visible { outline-color: #FAF3DE; }
   .rs-ddates .marker { color: #F2A0A5; }
   .rs-ftitle { color: #FAF3DE; }
   .rs-spill span { background: #3E5A34; color: #FAF3DE; }

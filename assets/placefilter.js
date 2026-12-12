@@ -29,12 +29,24 @@
  *
  * Selection state lives in ONE vocabulary everywhere:
  *   scope     "us" | "intl"
- *   usPlace   U.S. jurisdiction code ("IL", "US" = nationwide,
- *             "" = all states — register only; the widget page
- *             always names one place, its default is "US")
+ *   usPlace   U.S. jurisdiction code ("IL"); the two U.S.-level
+ *             values lead the Place list as explicit entries on
+ *             every surface (Bill, 2026-12-12): "US" = "None —
+ *             no state events" (the nationwide place, national-
+ *             scope records only) and "" = "All — all state
+ *             events" (the all-states aggregate). The widget
+ *             page's default is "US"; an "" pick there resolves
+ *             to its national widget, the one card it can show
+ *             for a U.S.-level selection.
  *   country   a country name ("Canada"), "" = all (register)
- *   territory a territory name within the country, "" = the
- *             country's national / all-territories view
+ *   territory within the country: "" = "All — all territory
+ *             events" (the all-territories aggregate — the
+ *             value it has always carried), "none" = "None —
+ *             no territory events" (the country/national-level
+ *             records only), or a territory name. The two
+ *             explicit entries lead the Territory list just as
+ *             None / All lead the U.S. state list (Bill,
+ *             2026-12-12).
  *
  * THE GOVERNING RECONCILIATION RULE (Bill, 2026-12-10) is
  * implemented here and in FRPrefs.setLocation, nowhere else:
@@ -229,13 +241,17 @@
    *             territoriesByCountry: { name: [names] } }
    *   features: { nat, more, subscribe } — which of the
    *     register's list controls this page's panel carries
-   *   allowAllUs / allowAllIntl — offer the "" all-places
-   *     option (register) or always name one place (widget)
+   *   allowAllUs / allowAllIntl — how fill() reconciles a
+   *     place value outside the surface's own list: the register
+   *     (true) appends an unknown U.S. jurisdiction so it can be
+   *     shown selected, and offers the "" "All countries" option
+   *     under International; the widget page (false) falls back
+   *     to its default U.S. place and always names one country.
+   *     (The U.S. "" value — "All — all state events" — is one
+   *     of the component's two top entries on every surface
+   *     since 2026-12-12; it is not gated by this flag.)
    *   defaultUsPlace — the U.S. place a reset / a country-level
    *     location lands on ("" register, "US" widget)
-   *   territoryNationalLabel — optional fn(country) naming the
-   *     "" territory option (widget: "<Country> — national";
-   *     register default: "All territories" and its kin)
    *   initial — the state object to adopt (the page resolves
    *     URL / cookie / deep-link precedence into it first)
    *   placeName(code), categoryLabel(key) — display lookups
@@ -295,18 +311,33 @@
           }).join("");
         placeSel.value = state.country;
       } else {
-        /* A jurisdiction with no records yet — reachable via
-           location or a shared link — is appended so it can
-           still be shown selected instead of leaving the
-           control stale. */
-        var codes = usCodes();
+        /* The two U.S.-level choices lead the list as explicit
+           entries, in Bill's terms (2026-12-12): "None — no
+           state events" is the nationwide place (value "US" —
+           national-scope records only) and "All — all state
+           events" is the all-states aggregate (value ""). The
+           bare "US" entry that used to sit in the code list was
+           genuinely ambiguous there — a state among states —
+           so "US" no longer appears as a list entry of its own;
+           the individual states follow below, unchanged. The
+           stored values are untouched ("US" still means None,
+           "" still means All), so saved cookies and ?state=
+           links resolve exactly as before. */
+        var codes = usCodes().filter(function (c) { return c !== "US"; });
         var cur = state.usPlace || "";
-        if (!config.allowAllUs && codes.indexOf(cur) === -1) {
-          cur = defaultUsPlace;
-          state.usPlace = cur;
+        if (cur && cur !== "US" && codes.indexOf(cur) === -1) {
+          /* A jurisdiction with no records yet — reachable via
+             location or a shared link: the register appends it
+             so it can still be shown selected instead of
+             leaving the control stale; the widget page, which
+             names one of its own places, falls back to its
+             default instead. */
+          if (config.allowAllUs) codes = codes.concat([cur]);
+          else { cur = defaultUsPlace; state.usPlace = cur; }
         }
-        if (cur && codes.indexOf(cur) === -1) codes = codes.concat([cur]);
-        placeSel.innerHTML = (config.allowAllUs ? '<option value="">All states</option>' : "") +
+        placeSel.innerHTML =
+          '<option value="US"' + (cur === "US" ? " selected" : "") + ">None — no state events</option>" +
+          '<option value=""' + (cur === "" ? " selected" : "") + ">All — all state events</option>" +
           codes.map(function (p) {
             return "<option" + (cur === p ? " selected" : "") +
               ' value="' + esc(p) + '">' + esc(p) + "</option>";
@@ -318,21 +349,35 @@
       if (state.scope === "intl") {
         terrWrap.hidden = false;
         var terrs = territoriesFor(state.country);
-        if (state.territory && terrs.indexOf(state.territory) === -1) state.territory = "";
-        if (config.territoryNationalLabel) {
-          terrSel.disabled = false;
+        /* "none" is the None entry's value, not a territory
+           name, so it is exempt from this reconciliation. */
+        if (state.territory && state.territory !== "none" &&
+            terrs.indexOf(state.territory) === -1) state.territory = "";
+        if (!terrs.length) {
+          /* No territories in the record for this country (or
+             no country picked yet): there is no territory
+             choice to offer — None and All would be the same
+             set — so the select says so and disables, as
+             before. */
+          terrSel.disabled = true;
           terrSel.innerHTML = '<option value="">' +
-            esc(config.territoryNationalLabel(state.country)) + "</option>" +
-            terrs.map(function (t) {
-              return "<option" + (state.territory === t ? " selected" : "") +
-                ' value="' + esc(t) + '">' + esc(t) + "</option>";
-            }).join("");
+            (state.country ? "No territories in the record" : "Select a country first") +
+            "</option>";
         } else {
-          terrSel.disabled = !terrs.length;
-          terrSel.innerHTML = '<option value="">' +
-            (terrs.length ? "All territories"
-              : (state.country ? "No territories in the record" : "Select a country first")) +
-            "</option>" +
+          /* The Territory list leads with the same two
+             explicit entries as the U.S. state list (Bill,
+             2026-12-12): "None — no territory events" (value
+             "none" — the country/national-level records only)
+             and "All — all territory events" (value "" — the
+             all-territories aggregate, the value it has always
+             carried), then the individual territories. One
+             rendering for both pages — the widget page's old
+             "<Country> — national" label for the "" option is
+             retired with the rest of the ambiguous naming. */
+          terrSel.disabled = false;
+          terrSel.innerHTML =
+            '<option value="none"' + (state.territory === "none" ? " selected" : "") + ">None — no territory events</option>" +
+            '<option value=""' + (state.territory === "" ? " selected" : "") + ">All — all territory events</option>" +
             terrs.map(function (t) {
               return "<option" + (state.territory === t ? " selected" : "") +
                 ' value="' + esc(t) + '">' + esc(t) + "</option>";
@@ -358,7 +403,7 @@
 
     function anyFilterActive() {
       return state.scope !== "us" ||
-        !!(state.usPlace && state.usPlace !== defaultUsPlace) ||
+        state.usPlace !== defaultUsPlace ||
         !!state.country || !!state.territory ||
         (features.more && (!!state.category || !!state.q)) ||
         (features.nat && !state.includeNational);
@@ -373,12 +418,15 @@
          shows every state's records, so the summary says "all
          states" rather than letting the view pass as the
          national-level one — Nationwide is the national view
-         (Bill's report, 2026-12-12). The widget picker never
-         carries "" here (it always names a place), so this bit
-         is the register's alone in practice. */
+         (Bill's report, 2026-12-12). The widget picker can
+         carry "" too since the None/All entries landed
+         (2026-12-12); its summary names the aggregate the
+         same way. */
       if (state.scope === "us" && !state.usPlace) bits.push("all states");
       if (state.scope === "intl" && state.country) bits.push(esc(state.country));
-      if (state.scope === "intl" && state.territory) bits.push(esc(state.territory));
+      if (state.scope === "intl" && state.territory) {
+        bits.push(state.territory === "none" ? "no territory events" : esc(state.territory));
+      }
       if (state.scope === "us" && state.usPlace) {
         bits.push(state.usPlace === "US" ? "nationwide"
           : esc(config.placeName(state.usPlace)) +
