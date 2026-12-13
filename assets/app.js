@@ -505,20 +505,31 @@
     }).join("");
   }
 
-  /* The scene list's order (Bill, 2026-12-12): by authority
-     level first — national events, then state-level, then
-     local (the record's rank) — and within each level, start
-     date newest to oldest, then name A–Z, then place A–Z.
-     This orders only the in-scene listing — today's header
-     scene and the day view alike; the register sections below
-     keep their own date-first order. (The list previously
-     inherited the sections' start-date-oldest-first order,
-     which inside a single day put a months-old lowering on
-     top and read as no order at all.) Mirrors
-     _scene_list_sorted() in generate.py. */
+  /* The scene list's order (Bill, 2026-12-12): TWO groups —
+     national events first, then all other events, with NO
+     authority ordering among the others — and within each
+     group, start date newest to oldest, then name A–Z, then
+     place A–Z. This orders only the in-scene listing —
+     today's header scene and the day view alike; the register
+     sections below keep their own date-first order. (The list
+     previously inherited the sections' start-date-oldest-first
+     order, which inside a single day put a months-old lowering
+     on top and read as no order at all.) "National" is the
+     register's own nationwide test: a U.S. record placed at
+     the nation itself or announced under the nationwide
+     jurisdiction; an international record carrying no
+     territory. Mirrors _scene_list_sorted() in generate.py. */
+  function sceneIsNational(ev) {
+    if (ev.scope === "us") {
+      return ev.place === "US" || (ev.announcements || []).some(function (a) {
+        return a.jurisdiction === "US";
+      });
+    }
+    return !ev.territory;
+  }
   function sceneListCompare(a, b) {
-    var ra = a.rank != null ? a.rank : 4, rb = b.rank != null ? b.rank : 4;
-    if (ra !== rb) return ra - rb;
+    var na = sceneIsNational(a) ? 0 : 1, nb = sceneIsNational(b) ? 0 : 1;
+    if (na !== nb) return na - nb;
     var da = a.start || "", db = b.start || "";
     if (da !== db) return da < db ? 1 : -1;
     var ta = (a.title || a.name || "").toLowerCase(),
