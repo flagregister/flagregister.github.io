@@ -314,6 +314,10 @@ section.block > h2 .count { color: var(--red); }
 .rollup .r-sub { color: var(--muted); font-size: 13.5px; }
 .rollup .r-nums { margin-left: auto; font-size: 13.5px; color: var(--ink); white-space: nowrap; }
 .rollup .drill { border-top: 1px solid var(--line); padding: 10px 16px 4px; }
+/* Authority groups nested under their place (Bill, 2026-12-12):
+   indented, one step smaller than the place row they sit under. */
+.rollup-auth { margin: 0 0 6px 14px; }
+.rollup-auth .r-name { font-size: 15px; }
 .country-head {
   display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline;
   margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--red);

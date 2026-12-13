@@ -724,7 +724,8 @@
          counted in a filtered tally and never fabricate one. */
       if (ev.kind === "observance") return;
       var anns = (ev.announcements && ev.announcements.length) ? ev.announcements : [{
-        authority: ev.authority, jurisdiction: ev.place,
+        authority: ev.authority, authorityName: ev.authorityName,
+        authorityKind: ev.authorityKind, jurisdiction: ev.place,
         start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end
       }];
       anns.forEach(function (a) {
@@ -732,19 +733,48 @@
         var key = a.jurisdiction || "";
         var g = byPlace[key];
         if (!g) {
-          g = byPlace[key] = { place: key, records: 0, daySet: {}, events: {} };
+          g = byPlace[key] = { place: key, records: 0, daySet: {}, events: {}, auth: {} };
         }
         g.records++;
         addDaysToSet(g.daySet, a.start, a.end);
         g.events[ev.id] = ev;
+        /* Authorities nest under their place (Bill, 2026-12-12),
+           in the generator's order: kind rank, then name. */
+        var akey = a.authority || "";
+        var ag = g.auth[akey];
+        if (!ag) {
+          ag = g.auth[akey] = { authority: akey,
+            authorityName: a.authorityName || null,
+            kind: a.authorityKind || "", records: 0, daySet: {}, events: {} };
+        }
+        ag.records++;
+        addDaysToSet(ag.daySet, a.start, a.end);
+        ag.events[ev.id] = ev;
       });
     });
     return Object.keys(byPlace).map(function (k) {
       var g = byPlace[k];
+      var auths = Object.keys(g.auth).map(function (ak) {
+        var ag = g.auth[ak];
+        return { authority: ag.authority, authorityName: ag.authorityName,
+          kind: ag.kind, records: ag.records,
+          days: Object.keys(ag.daySet).length,
+          events: sortEventsDesc(Object.keys(ag.events).map(function (id) { return ag.events[id]; })) };
+      }).sort(function (x, y) {
+        var rx = ANNOUNCE_KIND_RANK[x.kind] != null ? ANNOUNCE_KIND_RANK[x.kind] : 4;
+        var ry = ANNOUNCE_KIND_RANK[y.kind] != null ? ANNOUNCE_KIND_RANK[y.kind] : 4;
+        return (rx - ry) ||
+          (x.authority.toLowerCase() < y.authority.toLowerCase() ? -1 : 1);
+      });
       return { place: g.place, records: g.records, days: Object.keys(g.daySet).length,
+        authorities: auths,
         events: sortEventsDesc(Object.keys(g.events).map(function (id) { return g.events[id]; })) };
     }).sort(function (a, b) {
-      return (b.records - a.records) || (a.place < b.place ? -1 : 1);
+      /* Nationwide first, then places A–Z (Bill, 2026-12-12). */
+      if ((a.place === "US") !== (b.place === "US")) return a.place === "US" ? -1 : 1;
+      var na = placeRowLabel(a.place).toLowerCase(),
+          nb = placeRowLabel(b.place).toLowerCase();
+      return na < nb ? -1 : na > nb ? 1 : 0;
     });
   }
 
@@ -767,12 +797,17 @@
       r.events.forEach(function (e) { if (!byId[e.id]) byId[e.id] = e; });
     });
     var countries = {};
-    function credit(country, territory, start, end, ev) {
+    /* Crediting is per (territory, authority): authorities nest
+       under their territory (Bill, 2026-12-12), so each group
+       keeps its own tally and event set. */
+    function credit(country, territory, authority, authorityName, kind, start, end, ev) {
       var c = countries[country];
       if (!c) c = countries[country] = { country: country, daySet: {}, groups: {} };
-      var g = c.groups[territory];
+      var gkey = territory + "||" + authority;
+      var g = c.groups[gkey];
       if (!g) {
-        g = c.groups[territory] = { territory: territory,
+        g = c.groups[gkey] = { territory: territory, authority: authority,
+          authorityName: authorityName || null, kind: kind || "",
           label: territory || "Nationwide", records: 0, daySet: {}, events: {} };
       }
       g.records++;
@@ -786,12 +821,15 @@
       if (!intlEventPasses(ev)) return;
       if (ev.scope === "us") {
         var anns = (ev.announcements && ev.announcements.length) ? ev.announcements : [{
-          jurisdiction: ev.place, start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end
+          authority: ev.authority, authorityName: ev.authorityName,
+          authorityKind: ev.authorityKind, jurisdiction: ev.place,
+          start: ev.start || ev.startRecorded, end: ev.effEnd || ev.end
         }];
         anns.forEach(function (a) {
           var terr = a.jurisdiction && a.jurisdiction !== "US" ? a.jurisdiction : "";
           if (state.territory && terr && terr !== state.territory) return;
-          credit("United States", terr,
+          credit("United States", terr, a.authority || "",
+            a.authorityName, a.authorityKind,
             a.start || ev.start || ev.startRecorded, a.end || ev.effEnd || ev.end, ev);
         });
       } else {
@@ -799,23 +837,54 @@
         if (state.territory && (ev.territories || []).indexOf(state.territory) !== -1) {
           terr = state.territory;
         }
-        credit(ev.country, terr, ev.start || ev.startRecorded, ev.effEnd || ev.end, ev);
+        credit(ev.country, terr, ev.authority || "", ev.authorityName, "",
+          ev.start || ev.startRecorded, ev.effEnd || ev.end, ev);
       }
     });
     return Object.keys(countries).map(function (name) {
       var c = countries[name];
-      var groups = Object.keys(c.groups).map(function (k) {
-        var g = c.groups[k];
-        return { territory: g.territory, label: g.label, count: g.records,
+      var terrMap = {};
+      Object.keys(c.groups).forEach(function (gk) {
+        var g = c.groups[gk];
+        var t = terrMap[g.territory];
+        if (!t) {
+          t = terrMap[g.territory] = { territory: g.territory,
+            label: g.label, daySet: {}, auth: [] };
+        }
+        Object.keys(g.daySet).forEach(function (d) { t.daySet[d] = 1; });
+        t.auth.push({ authority: g.authority,
+          authorityName: g.authorityName, kind: g.kind, count: g.records,
           days: Object.keys(g.daySet).length,
-          events: sortEventsDesc(Object.keys(g.events).map(function (i) { return g.events[i]; })) };
+          events: sortEventsDesc(Object.keys(g.events).map(function (i) { return g.events[i]; })) });
+      });
+      var groups = Object.keys(terrMap).map(function (tk) {
+        var t = terrMap[tk];
+        var auths = t.auth.sort(function (x, y) {
+          var rx = ANNOUNCE_KIND_RANK[x.kind] != null ? ANNOUNCE_KIND_RANK[x.kind] : 4;
+          var ry = ANNOUNCE_KIND_RANK[y.kind] != null ? ANNOUNCE_KIND_RANK[y.kind] : 4;
+          return (rx - ry) ||
+            (x.authority.toLowerCase() < y.authority.toLowerCase() ? -1 : 1);
+        });
+        var evById = {};
+        auths.forEach(function (a) {
+          a.events.forEach(function (e) { evById[e.id] = e; });
+        });
+        return { territory: t.territory, label: t.label,
+          count: auths.reduce(function (n, a) { return n + a.count; }, 0),
+          days: Object.keys(t.daySet).length,
+          authorities: auths,
+          events: sortEventsDesc(Object.keys(evById).map(function (i) { return evById[i]; })) };
       }).sort(function (a, b) {
+        /* Nationwide first, then territories A–Z (Bill, 2026-12-12). */
         return ((a.territory ? 1 : 0) - (b.territory ? 1 : 0)) ||
-          (b.count - a.count) || (a.territory < b.territory ? -1 : 1);
+          (a.territory.toLowerCase() < b.territory.toLowerCase() ? -1 :
+           a.territory.toLowerCase() > b.territory.toLowerCase() ? 1 : 0);
       });
       return { country: c.country, days: Object.keys(c.daySet).length, territories: groups,
         count: groups.reduce(function (n, g) { return n + g.count; }, 0) };
-    }).sort(function (a, b) { return (b.count - a.count) || (a.country < b.country ? -1 : 1); });
+    }).sort(function (a, b) {
+      return a.country.toLowerCase() < b.country.toLowerCase() ? -1 : 1;
+    });
   }
 
   function singleUSPlace(rows) {
@@ -837,21 +906,52 @@
     return !place || place === "US" ? "Nationwide" : placeName(place);
   }
 
+  /* An authority group nested under its place (Bill, 2026-12-12):
+     the authority's name (with the officeholder, as the cards
+     name it), its own tally line, and its credited events. An
+     uncounted group — standing observances, which are never
+     tallied — prints its name alone. */
+  function authGroupHTML(a, count, unit, term, open) {
+    var who = a.authority + (a.authorityName ? " — " + a.authorityName : "");
+    var nums = a.uncounted ? "" :
+      '<span class="r-nums">' + count + (count === 1 ? " " + unit[0] : " " + unit[1]) +
+      " · " + a.days + " days at " + term + "</span>";
+    return '<details class="rollup rollup-auth"' + (open ? " open" : "") + '><summary>' +
+      '<span class="r-name">' + esc(who) + "</span>" + nums +
+      '</summary><div class="drill">' + drillEvents(a.events) + "</div></details>";
+  }
+
   function usRollupHTML(r, openPlace) {
     var open = openPlace !== null && (r.place || "") === openPlace;
+    /* The authorities nest under the place when the payload
+       carries them; a payload without them (an older cached
+       copy paired with this newer script) falls back to the
+       flat event list rather than rendering an empty drill. */
+    var drill = (r.authorities && r.authorities.length)
+      ? r.authorities.map(function (a) {
+          return authGroupHTML(a, a.records, ["announcement", "announcements"],
+            termFor("United States"), open);
+        }).join("")
+      : drillEvents(r.events);
     return '<details class="rollup"' + (open ? " open" : "") + '><summary>' +
       '<span class="r-name">' + esc(placeRowLabel(r.place)) + "</span>" +
       '<span class="r-nums">' + r.records + (r.records === 1 ? " announcement" : " announcements") + " · " + r.days + " days at " + termFor("United States") + "</span>" +
-      "</summary>" + '<div class="drill">' + drillEvents(r.events) + "</div></details>";
+      "</summary>" + '<div class="drill">' + drill + "</div></details>";
   }
 
   function intlRollupHTML(c, openKey) {
     var groups = c.territories.map(function (t) {
       var open = openKey !== null && openKey === (c.country + "|" + (t.territory || ""));
+      var drill = (t.authorities && t.authorities.length)
+        ? t.authorities.map(function (a) {
+            return authGroupHTML(a, a.count, ["event", "events"],
+              termFor(c.country), open);
+          }).join("")
+        : drillEvents(t.events);
       return '<details class="rollup"' + (open ? " open" : "") + '><summary>' +
         '<span class="r-name">' + esc(t.label || t.territory || "Nationwide") + "</span>" +
         '<span class="r-nums">' + t.count + (t.count === 1 ? " event" : " events") + " · " + t.days + " days at " + termFor(c.country) + "</span>" +
-        "</summary>" + '<div class="drill">' + drillEvents(t.events) + "</div></details>";
+        "</summary>" + '<div class="drill">' + drill + "</div></details>";
     }).join("");
     return '<div class="country-head"><h3>' + esc(c.country) + '</h3>' +
       '<span class="r-nums">' + c.count + (c.count === 1 ? " event" : " events") + " · " + c.days + " days at " + termFor(c.country) + "</span></div>" + groups;
