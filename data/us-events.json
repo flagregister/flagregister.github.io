@@ -5836,6 +5836,35 @@
     ]
   },
   {
+    "id": "watch-marked-tree-police-officers-trevor-howard-deceased-and-anthony-johnson-injured-governor-",
+    "title": "Marked Tree Police Officers Trevor Howard (deceased) and Anthony Johnson",
+    "subtitle": "Arkansas Half-Staff Notice in honor of Marked Tree Police Officers Howard and Johnson",
+    "authority": "Governor of Arkansas",
+    "jurisdiction": "AR",
+    "level": "state_provincial",
+    "category": "law_enforcement",
+    "startDate": "2026-07-07",
+    "startTime": "sunrise",
+    "endDate": "2026-07-07",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-07-07",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Marked Tree Police Officers Trevor Howard (deceased) and Anthony Johnson (injured)",
+    "notes": "Order (issued June 29, 2026) tied the observance to sunrise-to-sunset on the day of interment, date not stated in the notice. End now RESOLVED: Officer Trevor Howard's funeral was held Tuesday, July 7, 2026, at Central Baptist Church in Jonesboro, with burial at Pine Log Cemetery the same day — the interment date — as reported from his obituary (Bryan Funeral Home, Hoxie) on the Law Officer memorial page opened and read this run (lawofficer.com/remembering-officer-trevor-howard). The order therefore ran through sunset on July 7, 2026; end verified, no longer open-ended. Original proclamation sourceUrl retained.",
+    "sourceUrl": "https://mailchi.mp/flagandbanner.com/ar-half-staff-notice-for-marked-tree-6292026",
+    "announcements": [
+      {
+        "authority": "Governor of Arkansas",
+        "jurisdiction": "AR",
+        "startDate": null,
+        "endDate": "2026-07-07",
+        "sourceUrl": "https://mailchi.mp/flagandbanner.com/ar-half-staff-notice-for-marked-tree-6292026"
+      }
+    ]
+  },
+  {
     "id": "watch-rittman-police-department-sergeant-scott-ries-governor-2026-07-06",
     "title": "Scott Ries",
     "subtitle": "Rittman Police Department Sergeant",
@@ -6006,35 +6035,6 @@
         "startDate": "2026-06-30",
         "endDate": "2026-06-30",
         "sourceUrl": "https://az.gov/government/half-staff/archive"
-      }
-    ]
-  },
-  {
-    "id": "watch-marked-tree-police-officers-trevor-howard-deceased-and-anthony-johnson-injured-governor-",
-    "title": "Marked Tree Police Officers Trevor Howard (deceased) and Anthony Johnson",
-    "subtitle": "Arkansas Half-Staff Notice in honor of Marked Tree Police Officers Howard and Johnson",
-    "authority": "Governor of Arkansas",
-    "jurisdiction": "AR",
-    "level": "state_provincial",
-    "category": "law_enforcement",
-    "startDate": null,
-    "startTime": "sunrise",
-    "endDate": null,
-    "endTime": "sunset on the day of interment",
-    "effectiveEndDate": "2026-07-20",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": true,
-    "honoree": "Marked Tree Police Officers Trevor Howard (deceased) and Anthony Johnson (injured)",
-    "notes": "Order ties observance to day of interment; date not stated in notice.",
-    "sourceUrl": "https://mailchi.mp/flagandbanner.com/ar-half-staff-notice-for-marked-tree-6292026",
-    "announcements": [
-      {
-        "authority": "Governor of Arkansas",
-        "jurisdiction": "AR",
-        "startDate": null,
-        "endDate": "2026-07-20",
-        "sourceUrl": "https://mailchi.mp/flagandbanner.com/ar-half-staff-notice-for-marked-tree-6292026"
       }
     ]
   },
