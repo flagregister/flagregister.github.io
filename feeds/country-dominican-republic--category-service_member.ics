@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Dominican Republic · Service member Half-staff Events
+BEGIN:VEVENT
+UID:intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition@flagregister.com
+DTSTAMP:20261213T205843Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261128
+SUMMARY:Delio Gómez Ochoa — President of the Dominican Republic
+DESCRIPTION:Presidente Luis Abinader dispone tres días de duelo por fallecimiento del héroe nacional Delio Gómez Ochoa. Half-staff: 2026-11-25 to 2026-11-27. Ordered by President of the Dominican Republic. Event: https://flagregister.com/event/delio-g-mez-ochoa-2026 Official proclamation: https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional
+URL:https://flagregister.com/event/delio-g-mez-ochoa-2026
+END:VEVENT
+END:VCALENDAR

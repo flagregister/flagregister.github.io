@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — United States · Service member Half-staff Events
+BEGIN:VEVENT
+UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.com
+DTSTAMP:20261213T205843Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261128
+SUMMARY:Sarah Beckstrom and Andrew Wolfe — Governor of West Virginia
+DESCRIPTION:Governor Morrisey Orders Flags to Half-Staff in Honor of Sarah Beckstrom and Andrew Wolfe. Half-staff: 2026-11-26 to 2026-11-27. Ordered by Governor of West Virginia. Event: https://flagregister.com/event/sarah-beckstrom-and-andrew-wolfe-2026 Official proclamation: https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
+URL:https://flagregister.com/event/sarah-beckstrom-and-andrew-wolfe-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:wi-2026-kenneth-gift@flagregister.com
+DTSTAMP:20261213T205843Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Kenneth Mace Gift — Governor of Wisconsin
+DESCRIPTION:Executive Order #307 – Flags to Half-Staff in Honor of Navy Boatswain’s Mate Second Class Kenneth Mace Gift Who Lost His Life in World War II. Half-staff: 2026-12-01 to 2026-12-01. Ordered by Governor of Wisconsin. Event: https://flagregister.com/event/kenneth-mace-gift-2026 Official proclamation: https://dma.wi.gov/executive-order-307-flags-to-half-staff-in-honor-of-navy-boatswains-mate-second-class-kenneth-mace-gift-who-lost-his-life-in-world-war-ii/
+URL:https://flagregister.com/event/kenneth-mace-gift-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1@flagregister.com
+DTSTAMP:20261213T205843Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:William A. Gervais Jr. — Governor of Massachusetts
+DESCRIPTION:PFC\, U.S. Army\, WWII Ranger\, MIA December 7\, 1944\; laid to rest December 7\, 2026\, in Bourne. Half-staff: 2026-12-07 to 2026-12-07. Ordered by Governor of Massachusetts. Event: https://flagregister.com/event/william-a-gervais-jr-2026 Official proclamation: http://www.westfordma.gov/m/newsflash/Home/Detail/2811
+URL:https://flagregister.com/event/william-a-gervais-jr-2026
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — MI · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:watch-former-state-representative-john-reilly-governor-2026-11-19@flagregister.com
+DTSTAMP:20261213T205843Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:John Reilly — Governor of Michigan
+DESCRIPTION:RELEASE: Governor Whitmer Lowers Flags to Honor Former State Representative John Reilly. Half-staff: 2026-11-19 to 2026-11-19. Ordered by Governor of Michigan. Event: https://flagregister.com/event/john-reilly-2026 Official proclamation: https://content.govdelivery.com/accounts/MIEOG/bulletins/4332c5c
+URL:https://flagregister.com/event/john-reilly-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.com
+DTSTAMP:20261213T205843Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:David Hollister — Governor of Michigan
+DESCRIPTION:RELEASE: Gov. Whitmer Lowers Flags to Honor Former State Representative and Lansing Mayor David Hollister. Half-staff: 2026-11-23 to 2026-11-23. Ordered by Governor of Michigan. Event: https://flagregister.com/event/david-hollister-2026 Official proclamation: https://politicalemails.org/messages/2522716
+URL:https://flagregister.com/event/david-hollister-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.com
+DTSTAMP:20261213T205843Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Glenn Anderson — Governor of Michigan
+DESCRIPTION:former state Senator and Wayne County Commissioner. Half-staff: 2026-12-08 to 2026-12-08. Ordered by Governor of Michigan. Event: https://flagregister.com/event/glenn-anderson-2026 Official proclamation: https://mi.thestatepage.com/briefing/2026-12-07/midday
+URL:https://flagregister.com/event/glenn-anderson-2026
+END:VEVENT
+END:VCALENDAR

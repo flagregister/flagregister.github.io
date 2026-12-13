@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — MN · Law enforcement Half-Staff Events
+BEGIN:VEVENT
+UID:mn-2026-craig-bell@flagregister.com
+DTSTAMP:20261213T205843Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261210
+SUMMARY:Craig Bell — Governor of Minnesota
+DESCRIPTION:Governor Walz Orders Flags at Half-Staff to Honor Elko New Market Police Chief Craig Bell. Half-staff: 2026-12-04 to 2026-12-09. Ordered by Governor of Minnesota. Event: https://flagregister.com/event/craig-bell-2026 Official proclamation: https://content.govdelivery.com/accounts/MNGOV/bulletins/4352d27
+URL:https://flagregister.com/event/craig-bell-2026
+END:VEVENT
+END:VCALENDAR
