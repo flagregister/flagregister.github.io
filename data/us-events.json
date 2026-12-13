@@ -5052,21 +5052,21 @@
     "category": "public_official",
     "startDate": "2026-07-28",
     "startTime": null,
-    "endDate": "2026-07-28",
-    "endTime": "sunset on day of interment",
-    "effectiveEndDate": "2026-08-18",
+    "endDate": "2026-08-04",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-08-04",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "Dr. Isadore Ramos — former Mayor of East Providence",
-    "notes": "Rhode Island state flags only. Search summaries indicated interment Aug 4, 2026; not stated in the opened release, so the end is left open.",
+    "notes": "Rhode Island state flags only. End resolved this run from the matching Perry-McStay Funeral Home obituary (opened and read at https://www.perrymcstay.com/obituaries/Dr-Isadore-Izzy-Ramos?obId=49131988): Dr. Ramos died July 27, 2026; visitation August 3, 2026 and Mass of Christian Burial Tuesday, August 4, 2026 at St. Francis Xavier Church, East Providence, with burial following in Gate of Heaven Cemetery. The obituary announcing those August 3–4 services was published within the 14-day window after the July 28, 2026 proclamation (window July 28–August 11, 2026), so August 4, 2026 is the verified day of interment and the order ends at sunset that day.",
     "sourceUrl": "https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-memory-dr-isadore-ramos",
     "announcements": [
       {
         "authority": "Governor of Rhode Island",
         "jurisdiction": "RI",
         "startDate": "2026-07-28",
-        "endDate": "2026-08-18",
+        "endDate": "2026-08-04",
         "sourceUrl": "https://governor.ri.gov/press-releases/governor-mckee-directs-flags-lowered-memory-dr-isadore-ramos"
       }
     ]
