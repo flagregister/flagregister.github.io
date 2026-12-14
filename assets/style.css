@@ -273,6 +273,8 @@ section.block > h2 {
 }
 section.block > h2 .count { color: var(--red); }
 .section-note { color: var(--muted); font-size: 14px; margin: 4px 0 14px; }
+.pending-head { font-size: 19px; margin: 26px 0 2px; }
+.pending-head .count { color: var(--muted); font-size: 15px; font-weight: normal; }
 .empty { color: var(--muted); font-style: italic; padding: 10px 0; }
 
 /* Event cards */

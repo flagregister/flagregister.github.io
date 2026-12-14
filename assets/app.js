@@ -163,6 +163,16 @@
   }
 
   function windowText(ev) {
+    if (ev.pendingDate) {
+      /* Date-pending (Bill, 2026-12-14): no fabricated dates — the
+         announcement state plus the order's own time-of-day
+         phrasing. Mirrors pending_window_text() in generate.py. */
+      var phrase = "";
+      if (ev.startTime && ev.endTime) phrase = ev.startTime + " to " + ev.endTime;
+      else if (ev.endTime) phrase = ev.endTime;
+      else if (ev.startTime) phrase = ev.startTime;
+      return "Date to be announced" + (phrase ? " — half-staff " + esc(phrase) : "");
+    }
     var start;
     if (ev.startUnstated) {
       start = "Start date not stated in the announcement (recorded " + fmtDate(ev.startRecorded) + ")";
@@ -199,6 +209,7 @@
      presented as verified — and the issuer's level. Mirrors the
      generator's certainty_of / level_of. */
   function certaintyOf(ev) {
+    if (ev.pendingDate) return "Date to be announced";
     if (ev.endInterment) return "Until interment";
     if (ev.endAssumed) return "Assumed";
     if (ev.endUnconfirmed) return "Unconfirmed";
@@ -301,8 +312,12 @@
     var source = ev.sourceUrl ? '<div class="source">Source (' + esc(ev.sourceType || "official") + '): <a href="' + esc(ev.sourceUrl) + '" rel="noopener" aria-label="' + esc(srcLabel.charAt(0).toUpperCase() + srcLabel.slice(1) + " for " + (ev.title || ev.name)) + '">' + srcLabel + "</a></div>" : "";
     var actions = '<div class="card-actions">' +
       '<button type="button" class="mini-btn" data-act="copy" data-ev="' + esc(ev.id) + '">Copy notice</button>' +
-      '<button type="button" class="mini-btn" data-act="cal" data-ev="' + esc(ev.id) + '" aria-expanded="false">Add to calendar</button>' +
-      '<span class="cal-menu" hidden></span></div>';
+      /* No Add to calendar for a date-pending record: there is no
+         date to put on a calendar yet (Bill, 2026-12-14). */
+      (ev.pendingDate ? "" :
+        '<button type="button" class="mini-btn" data-act="cal" data-ev="' + esc(ev.id) + '" aria-expanded="false">Add to calendar</button>' +
+        '<span class="cal-menu" hidden></span>') +
+      '</div>';
     return '<article class="event' + (section === "current" ? " current" : "") + '" data-ev="' + esc(ev.id) + '">' +
       '<h3><a class="ev-link" href="event/' + esc(ev.slug) + '">' + esc(ev.title || ev.name) + "</a></h3>" +
       (ev.subtitle ? '<div class="event-sub">' + esc(ev.subtitle) + "</div>" : "") +
@@ -357,6 +372,23 @@
       el.innerHTML = emptyCard(section);
     } else {
       el.innerHTML = '<p class="empty">No events in this view.</p>';
+    }
+  }
+
+  /* The date-pending block under Upcoming (Bill, 2026-12-14):
+     announced lowerings whose day has not been set yet. The whole
+     block hides when nothing pending matches the active filter,
+     and in day mode (a pending record belongs to no day). */
+  function renderPending(dayMode) {
+    var block = document.getElementById("pending-block");
+    if (!block) return;
+    var list = dayMode ? [] : (DATA.sections.pending || []).filter(matches);
+    document.getElementById("list-pending-count").textContent =
+      list.length ? "(" + list.length + ")" : "";
+    block.hidden = !list.length;
+    if (list.length) {
+      document.getElementById("list-pending").innerHTML =
+        list.map(function (e) { return eventCard(e, "pending"); }).join("");
     }
   }
 
@@ -1183,10 +1215,12 @@
       active = (DATA.dayEvents || []).filter(function (ev) {
         return matches(ev) && coversDate(ev, dayDate);
       });
+      renderPending(true);
     } else {
       active = DATA.sections.current.filter(matches);
       renderSection("list-upcoming", DATA.sections.upcoming, "upcoming");
       renderSection("list-recent", DATA.sections.recent, "recent");
+      renderPending(false);
       renderPastYear(pastYearRows());
     }
     renderScene(active);
@@ -1200,7 +1234,7 @@
      re-render. */
   function findEvent(id) {
     var pools = [DATA.sections.current, DATA.sections.upcoming, DATA.sections.recent,
-      DATA.dayEvents || []];
+      DATA.sections.pending || [], DATA.dayEvents || []];
     var i, j, t;
     for (i = 0; i < pools.length; i++)
       for (j = 0; j < pools[i].length; j++)

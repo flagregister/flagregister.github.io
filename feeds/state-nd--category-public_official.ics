@@ -4,13 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — ND · Public official Half-Staff Events
-BEGIN:VEVENT
-UID:watch-jared-hendrix-state-representative-governor-@flagregister.com
-DTSTAMP:20261214T125438Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Jared Hendrix — Governor of North Dakota
-DESCRIPTION:State Representative. Half-staff: 2026-12-13 to open-ended (no end date announced). Ordered by Governor of North Dakota. Event: https://flagregister.com/event/jared-hendrix-2026 Official proclamation: https://www.governor.nd.gov/news/armstrong-issues-statement-passing-rep-jared-hendrix-flags-fly-half-staff-day-interment
-URL:https://flagregister.com/event/jared-hendrix-2026
-END:VEVENT
 END:VCALENDAR
