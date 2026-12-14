@@ -150,6 +150,35 @@
     ]
   },
   {
+    "id": "watch-jared-hendrix-state-representative-governor-",
+    "title": "Jared Hendrix",
+    "subtitle": "State Representative",
+    "authority": "Governor of North Dakota",
+    "jurisdiction": "ND",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": null,
+    "startTime": "dawn",
+    "endDate": null,
+    "endTime": "dusk on the day of interment",
+    "effectiveEndDate": "2026-12-13",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": true,
+    "honoree": "Jared Hendrix — State Representative",
+    "notes": "Release dated Sunday, December 13, 2026, 10:35 p.m. (after the last check at 7:28 p.m. CT that day). Gov. Kelly Armstrong directed all U.S. and North Dakota flags to be flown at half-staff from dawn to dusk on the day of Rep. Jared Hendrix of Fargo's interment; Hendrix represented District 10 in the North Dakota House since 2025. Interment date not yet announced in the release; an updated flag advisory will be sent when funeral arrangements are announced, so the end is event-anchored and open-ended.",
+    "sourceUrl": "https://www.governor.nd.gov/news/armstrong-issues-statement-passing-rep-jared-hendrix-flags-fly-half-staff-day-interment",
+    "announcements": [
+      {
+        "authority": "Governor of North Dakota",
+        "jurisdiction": "ND",
+        "startDate": null,
+        "endDate": null,
+        "sourceUrl": "https://www.governor.nd.gov/news/armstrong-issues-statement-passing-rep-jared-hendrix-flags-fly-half-staff-day-interment"
+      }
+    ]
+  },
+  {
     "id": "watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-local-2026-12-10",
     "title": "Evan Sands",
     "subtitle": "Barnegat Township Police Officer; killed in the line of duty December 2, 2026",
