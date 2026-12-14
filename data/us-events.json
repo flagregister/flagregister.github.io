@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-william-bill-hayes-former-state-representative-governor-2026-12-16",
+    "title": "William \"Bill\" Hayes",
+    "subtitle": "former State Representative",
+    "authority": "Governor of Ohio",
+    "jurisdiction": "OH",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": "2026-12-16",
+    "startTime": "sunrise",
+    "endDate": "2026-12-16",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-12-16",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "William \"Bill\" Hayes — former State Representative",
+    "notes": "Gov. Mike DeWine ordered flags at half-staff Dec. 16, 2026, the day of Hayes' funeral, per the opened Dec. 14, 2026 Newark Advocate report. Hayes, a former state representative and former Licking County prosecutor, died Dec. 9, 2026 at age 82; his celebration of life service is Dec. 16 at Tri-Village Christian Church, Pataskala. The governor's announcement text as reproduced Dec. 14 specifies flags of the United States and the State of Ohio. No matching official governor.ohio.gov posting was surfaced in search this run.",
+    "sourceUrl": "https://www.newarkadvocate.com/story/news/local/2026/12/14/dewine-orders-ohio-flags-lowered-to-honor-william-bill-hayes/93233783007/",
+    "announcements": [
+      {
+        "authority": "Governor of Ohio",
+        "jurisdiction": "OH",
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-16",
+        "sourceUrl": "https://www.newarkadvocate.com/story/news/local/2026/12/14/dewine-orders-ohio-flags-lowered-to-honor-william-bill-hayes/93233783007/"
+      }
+    ]
+  },
+  {
     "id": "watch-barnegat-township-police-officer-evan-sands-killed-in-the-line-of-duty-december-2-2026-governor-2026-12-16",
     "title": "Evan Sands",
     "subtitle": "Governor Sherrill Announces Flags Will Fly at Half-Staff in Honor of Officer Evan Sands",
