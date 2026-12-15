@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Taiwan Half-mast Events
+BEGIN:VEVENT
+UID:obs-tw-peace-memorial-day-2027-02-28@flagregister.com
+DTSTAMP:20261215T165451Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Peace Memorial Day — Standing rule
+DESCRIPTION:Annual observance — February 28. Half-mast: 2027-02-28 to 2027-02-28. Ordered by Standing rule — Half-mast Implementation Regulations\, Article 3. Event: https://flagregister.com/event/peace-memorial-day-2027 Official proclamation: https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=D0020061
+URL:https://flagregister.com/event/peace-memorial-day-2027
+END:VEVENT
+END:VCALENDAR

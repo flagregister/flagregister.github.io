@@ -6,7 +6,7 @@
  * Flag Calendar, Flag Code, widget landing). Schema (v2):
  *
  *   country         country code: the covered set (us | ca | au |
- *                   gb | nz | nl | de | ie | in | ph | za | sg) plus,
+ *                   gb | nz | nl | de | ie | in | ph | za | sg | tw | kr) plus,
  *                   since 2026-12-11, every other country with
  *                   register records (the generated extension
  *                   below)
@@ -59,17 +59,18 @@
   var COUNTRY_NAMES = { us: "United States", ca: "Canada", au: "Australia",
     gb: "United Kingdom", nz: "New Zealand", nl: "Netherlands", de: "Germany",
     ie: "Ireland", in: "India", ph: "Philippines", za: "South Africa",
-    sg: "Singapore" };
+    sg: "Singapore", tw: "Taiwan", kr: "South Korea" };
   var NAME_TO_CODE = { "United States": "us", "Canada": "ca", "Australia": "au",
     "United Kingdom": "gb", "New Zealand": "nz", "Netherlands": "nl",
     "Germany": "de", "Ireland": "ie", "India": "in", "Philippines": "ph",
-    "South Africa": "za", "Singapore": "sg" };
+    "South Africa": "za", "Singapore": "sg", "Taiwan": "tw",
+    "South Korea": "kr" };
   var WIDGET_NATIONAL = { us: "us", ca: "canada", au: "australia",
     gb: "united-kingdom", nz: "new-zealand", nl: "netherlands", de: "germany",
     ie: "ireland", "in": "india", ph: "philippines", za: "south-africa",
-    sg: "singapore" };
+    sg: "singapore", tw: "taiwan", kr: "south-korea" };
   var COUNTRY_CODES = ["us", "ca", "au", "gb", "nz", "nl", "de", "ie", "in",
-    "ph", "za", "sg"];
+    "ph", "za", "sg", "tw", "kr"];
   /* The four tables above carry the covered countries statically.
      generate.py replaces the marker below with Object.assign /
      push statements extending all four tables to every further
@@ -211,6 +212,8 @@
     if (tz === "Asia/Manila") return "ph";
     if (tz === "Africa/Johannesburg") return "za";
     if (tz === "Asia/Singapore") return "sg";
+    if (tz === "Asia/Taipei") return "tw";
+    if (tz === "Asia/Seoul") return "kr";
     return "us";
   }
 

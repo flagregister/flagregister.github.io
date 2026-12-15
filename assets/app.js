@@ -344,7 +344,7 @@
      term_for(). */
   var HALF_MAST_COUNTRIES = ["Canada", "Australia", "United Kingdom", "New Zealand",
     "Netherlands", "Germany", "Ireland", "India", "Philippines", "South Africa",
-    "Singapore"];
+    "Singapore", "Taiwan", "South Korea"];
   function termFor(country) {
     return HALF_MAST_COUNTRIES.indexOf(country || "") !== -1 ? "half-mast" : "half-staff";
   }
