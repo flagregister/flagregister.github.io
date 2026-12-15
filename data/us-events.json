@@ -179,6 +179,64 @@
     ]
   },
   {
+    "id": "watch-jos-e-serrano-former-congressman-territorial-governor-",
+    "title": "José E. Serrano",
+    "subtitle": "Former Congressman",
+    "authority": "Governor of Puerto Rico",
+    "jurisdiction": "PR",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": null,
+    "startTime": null,
+    "endDate": null,
+    "endTime": "two days of mourning to be decreed once the family announces funeral arrangements",
+    "effectiveEndDate": "2026-12-14",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": true,
+    "honoree": "José E. Serrano — former congressman",
+    "notes": "Encanto News report dated December 15, 2026, compiled from news.pr: Governor Jenniffer González Colón announced on Monday, December 14, 2026 two days of official mourning following the death of former congressman José E. Serrano, with flags across the island to fly at half-mast. Spanish-language reports (El Vocero/El Nuevo Día via aqui.pr, opened) confirm the decree will take effect once the family reports funeral details; memorial/funeral arrangements had not yet been announced, so the mourning days are date-pending like the Hendrix interment order.",
+    "sourceUrl": "https://www.encanto.news/news/puerto-rico-governor-declares-two-days-of-mourning-for-jos-e-serrano",
+    "announcements": [
+      {
+        "authority": "Governor of Puerto Rico",
+        "jurisdiction": "PR",
+        "startDate": null,
+        "endDate": null,
+        "sourceUrl": "https://www.encanto.news/news/puerto-rico-governor-declares-two-days-of-mourning-for-jos-e-serrano"
+      }
+    ]
+  },
+  {
+    "id": "watch-charles-booker-plainfield-civil-rights-activist-mayor-2026-12-14",
+    "title": "Charles Booker",
+    "subtitle": "Plainfield civil rights activist",
+    "authority": "Mayor of Plainfield, New Jersey",
+    "jurisdiction": "NJ",
+    "level": "local",
+    "category": "cultural_figure",
+    "startDate": "2026-12-14",
+    "startTime": null,
+    "endDate": "2026-12-21",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-21",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Charles Booker — Plainfield civil rights activist",
+    "notes": "MyCentralJersey article published December 15, 2026: Mayor Adrian Mapp announced Charles F. Booker's death on Monday, Dec. 14 in a Facebook post and said all city flags would fly at half-staff from Dec. 14-21 in honor of Booker's life and contributions. Booker, 103, was a civil rights activist and Army veteran whose name graces Plainfield's Charles and Anna Booker Elementary School.",
+    "sourceUrl": "https://www.mycentraljersey.com/story/news/local/union-county/2026/12/15/charles-booker-plainfield-civil-rights-activist-dies/93237848007/",
+    "announcements": [
+      {
+        "authority": "Mayor of Plainfield, New Jersey",
+        "jurisdiction": "NJ",
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-21",
+        "sourceUrl": "https://www.mycentraljersey.com/story/news/local/union-county/2026/12/15/charles-booker-plainfield-civil-rights-activist-dies/93237848007/"
+      }
+    ]
+  },
+  {
     "id": "watch-jared-hendrix-state-representative-governor-",
     "title": "Jared Hendrix",
     "subtitle": "State Representative",
@@ -750,6 +808,13 @@
     "notes": "Borough notice posted Dec. 5, 2026, 2:36 p.m. said Fair Haven flags would remain at half-staff until Officer Sands is laid to rest. His funeral was subsequently set for Wednesday, December 16, 2026 (visitation 10 a.m.-2 p.m. and funeral Mass 2 p.m. at St. Mary of the Pines, Stafford, per Wood Funeral Home obituary reported by Asbury Park Press and NorthJersey.com on Dec. 7, 2026), so Dec. 16, 2026 is the verified laid-to-rest end date, through sunset that day.",
     "sourceUrl": "https://www.fairhavennj.org/home/news/flags-lowered-line-duty-death-barnegat-officer-evan-sands",
     "announcements": [
+      {
+        "authority": "Township of Clark, New Jersey",
+        "jurisdiction": "NJ",
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-16",
+        "sourceUrl": "http://www.ourclark.com/m/newsflash/Home/Detail/643"
+      },
       {
         "authority": "Borough of Fair Haven, New Jersey",
         "jurisdiction": "NJ",
