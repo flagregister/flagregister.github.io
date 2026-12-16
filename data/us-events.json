@@ -117,6 +117,13 @@
         "startDate": "2026-12-16",
         "endDate": "2026-12-16",
         "sourceUrl": "https://www.nj.gov/governor/news/2026/approved/20261207e.shtml"
+      },
+      {
+        "authority": "Governor of New Jersey",
+        "jurisdiction": "NJ",
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-16",
+        "sourceUrl": "https://www.nj.gov/governor/news/2026/20261215a.shtml"
       }
     ]
   },
@@ -262,6 +269,35 @@
         "startDate": null,
         "endDate": null,
         "sourceUrl": "https://www.governor.nd.gov/news/armstrong-issues-statement-passing-rep-jared-hendrix-flags-fly-half-staff-day-interment"
+      }
+    ]
+  },
+  {
+    "id": "watch-edwin-aghasian-fire-captain-san-jos-fire-department-died-december-12-2026-following-an-off-duty-medical-event-local-2026",
+    "title": "Edwin Aghasian",
+    "subtitle": "Fire Captain; San José Fire Department, died December 12, 2026 following an off-duty medical event",
+    "authority": "City of San José Fire Department, California",
+    "jurisdiction": "CA",
+    "level": "local",
+    "category": "firefighters",
+    "startDate": "2026-12-13",
+    "startTime": null,
+    "endDate": "2026-12-13",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-13",
+    "endAssumed": true,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Edwin Aghasian — Fire Captain; San José Fire Department, died December 12, 2026 following an off-duty medical event",
+    "notes": "City of San José news release dated December 13, 2026: in honor of Captain Aghasian, flags at San José fire stations will be flown at half-staff. No end date stated in the release and no open-ended language, so end is treated as assumed per policy.",
+    "sourceUrl": "https://www.sanjoseca.gov/Home/Components/News/News/7716/4699?backlist",
+    "announcements": [
+      {
+        "authority": "City of San José Fire Department, California",
+        "jurisdiction": "CA",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "sourceUrl": "https://www.sanjoseca.gov/Home/Components/News/News/7716/4699?backlist"
       }
     ]
   },
