@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — AZ · Service member Half-Staff Events
+BEGIN:VEVENT
+UID:watch-thomas-h-begay-private-first-class-navajo-code-talker-memorial-service-governor-2026-12-16@flagregister.com
+DTSTAMP:20261216T121152Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Thomas H. Begay — Governor of Arizona
+DESCRIPTION:Private First Class\; Navajo Code Talker\, memorial service. Half-staff: 2026-12-16 to 2026-12-16. Ordered by Governor of Arizona. Event: https://flagregister.com/event/thomas-h-begay-2026 Official proclamation: https://az.gov/government/half-staff/2026-12/gov-hobbs-orders-flags-half-staff-navajo-code-talker-thomas-h-begay
+URL:https://flagregister.com/event/thomas-h-begay-2026
+END:VEVENT
 END:VCALENDAR
