@@ -63,14 +63,14 @@
     "announcements": []
   },
   {
-    "id": "watch-jos-e-serrano-former-congressman-territorial-governor-2026-12-22",
+    "id": "watch-jos-e-serrano-former-congressman-territorial-governor-",
     "title": "José E. Serrano",
     "subtitle": "Former Congressman",
     "authority": "Governor of Puerto Rico",
     "jurisdiction": "PR",
     "level": "state_provincial",
     "category": "public_official",
-    "startDate": "2026-12-22",
+    "startDate": "2026-12-21",
     "startTime": null,
     "endDate": "2026-12-22",
     "endTime": null,
@@ -79,13 +79,20 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "José E. Serrano — former congressman",
-    "notes": "RESOLVED 2026-12-17: El Nuevo Día report published 2026-12-17 (opened and read), quoting the governor's press release, states Gov. Jenniffer González Colón decreed on Thursday Dec 17 two days of official mourning — Monday Dec 21 and Tuesday Dec 22, 2026 — with U.S. and Puerto Rico flags at half-staff in all government dependencies both days. Wake Dec 21; funeral Mass Dec 22 at St. Jerome church, Bronx, NY. This decrees the two mourning days left pending in the Dec 14 announcement, so the order now has a verified end of Dec 22, 2026 (endOpenEnded=false). Original Dec 14 issuedDate retained for dedupe with the stored record.",
-    "sourceUrl": "https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-decreta-dos-dias-de-duelo-por-el-fallecimiento-de-jose-serrano/",
+    "notes": "Encanto News report dated December 15, 2026, compiled from news.pr: Governor Jenniffer González Colón announced on Monday, December 14, 2026 two days of official mourning following the death of former congressman José E. Serrano, with flags across the island to fly at half-mast. Spanish-language reports (El Vocero/El Nuevo Día via aqui.pr, opened) confirm the decree will take effect once the family reports funeral details; memorial/funeral arrangements had not yet been announced, so the mourning days are date-pending like the Hendrix interment order.",
+    "sourceUrl": "https://www.encanto.news/news/puerto-rico-governor-declares-two-days-of-mourning-for-jos-e-serrano",
     "announcements": [
       {
         "authority": "Governor of Puerto Rico",
         "jurisdiction": "PR",
         "startDate": null,
+        "endDate": null,
+        "sourceUrl": "https://www.encanto.news/news/puerto-rico-governor-declares-two-days-of-mourning-for-jos-e-serrano"
+      },
+      {
+        "authority": "Governor of Puerto Rico",
+        "jurisdiction": "PR",
+        "startDate": "2026-12-21",
         "endDate": "2026-12-22",
         "sourceUrl": "https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-decreta-dos-dias-de-duelo-por-el-fallecimiento-de-jose-serrano/"
       }
@@ -305,35 +312,6 @@
         "startDate": "2026-12-14",
         "endDate": "2026-12-14",
         "sourceUrl": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-the-anniversary-of-the-tragedy-in-sandy-hook"
-      }
-    ]
-  },
-  {
-    "id": "watch-jos-e-serrano-former-congressman-territorial-governor-",
-    "title": "José E. Serrano",
-    "subtitle": "Former Congressman",
-    "authority": "Governor of Puerto Rico",
-    "jurisdiction": "PR",
-    "level": "state_provincial",
-    "category": "public_official",
-    "startDate": null,
-    "startTime": null,
-    "endDate": null,
-    "endTime": "two days of mourning to be decreed once the family announces funeral arrangements",
-    "effectiveEndDate": "2026-12-14",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": true,
-    "honoree": "José E. Serrano — former congressman",
-    "notes": "Encanto News report dated December 15, 2026, compiled from news.pr: Governor Jenniffer González Colón announced on Monday, December 14, 2026 two days of official mourning following the death of former congressman José E. Serrano, with flags across the island to fly at half-mast. Spanish-language reports (El Vocero/El Nuevo Día via aqui.pr, opened) confirm the decree will take effect once the family reports funeral details; memorial/funeral arrangements had not yet been announced, so the mourning days are date-pending like the Hendrix interment order.",
-    "sourceUrl": "https://www.encanto.news/news/puerto-rico-governor-declares-two-days-of-mourning-for-jos-e-serrano",
-    "announcements": [
-      {
-        "authority": "Governor of Puerto Rico",
-        "jurisdiction": "PR",
-        "startDate": null,
-        "endDate": null,
-        "sourceUrl": "https://www.encanto.news/news/puerto-rico-governor-declares-two-days-of-mourning-for-jos-e-serrano"
       }
     ]
   },
