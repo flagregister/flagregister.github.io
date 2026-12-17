@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-mary-kramer-ambassador-governor-2026-12-18",
+    "title": "Mary Kramer",
+    "subtitle": "Ambassador",
+    "authority": "Governor of Iowa",
+    "jurisdiction": "IA",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": "2026-12-18",
+    "startTime": "sunrise",
+    "endDate": "2026-12-18",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-12-18",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Mary Kramer — Ambassador",
+    "notes": "Ordered in honor and remembrance of Ambassador Mary Kramer on the day of her funeral; funeral services begin 10:30 a.m. Fri Dec 18 at North Point Church, Johnston, Iowa. Kramer was a former Iowa State Senator and the first woman to serve as president of the Iowa Senate. Release published 2026-12-16T06:00-06:00; not present in the store at this check.",
+    "sourceUrl": "https://governor.iowa.gov/press-release/2026-12-16/gov-reynolds-orders-flags-half-staff-friday-honor-and-remembrance-ambassador-mary-kramer",
+    "announcements": [
+      {
+        "authority": "Governor of Iowa",
+        "jurisdiction": "IA",
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-18",
+        "sourceUrl": "https://governor.iowa.gov/press-release/2026-12-16/gov-reynolds-orders-flags-half-staff-friday-honor-and-remembrance-ambassador-mary-kramer"
+      }
+    ]
+  },
+  {
     "id": "watch-william-bill-hayes-former-state-representative-governor-2026-12-16",
     "title": "William \"Bill\" Hayes",
     "subtitle": "former State Representative",
@@ -117,6 +146,35 @@
         "startDate": "2026-12-16",
         "endDate": "2026-12-16",
         "sourceUrl": "https://az.gov/government/half-staff/2026-12/gov-hobbs-orders-flags-half-staff-navajo-code-talker-thomas-h-begay"
+      }
+    ]
+  },
+  {
+    "id": "watch-thomas-begay-navajo-code-talker-governor-2026-12-16",
+    "title": "Thomas Begay",
+    "subtitle": "Navajo Code Talker",
+    "authority": "Governor of New Mexico",
+    "jurisdiction": "NM",
+    "level": "state_provincial",
+    "category": "service_member",
+    "startDate": "2026-12-16",
+    "startTime": null,
+    "endDate": "2026-12-19",
+    "endTime": "sundown",
+    "effectiveEndDate": "2026-12-19",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Thomas Begay — Navajo Code Talker",
+    "notes": "Executive Order 2026-161, 'Order Lowering Flags to Half-Staff in Memorial of Navajo Code Talker Thomas Begay.' Order directs all State flags be flown at half-staff on December 16, 2026, lasting through sundown of December 19, 2026. Begay, a New Mexico-born U.S. Marine who used the Navajo language as the foundation of the Code Talkers' unbreakable military code, died December 6, 2026. State flags only per order text. Official PDF URL resolved via the governor.state.nm.us link; EO text read in full.",
+    "sourceUrl": "https://www.governor.state.nm.us/assets/executive-orders/2026/executive-order-2026-161.pdf",
+    "announcements": [
+      {
+        "authority": "Governor of New Mexico",
+        "jurisdiction": "NM",
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-19",
+        "sourceUrl": "https://www.governor.state.nm.us/assets/executive-orders/2026/executive-order-2026-161.pdf"
       }
     ]
   },
