@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — TN Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-don-embry-former-superintendent-of-bedford-county-schools-local-2026-12-17@flagregister.com
+DTSTAMP:20261217T174239Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Don Embry — Bedford County Mayor\, Tennessee
+DESCRIPTION:former superintendent of Bedford County Schools. Half-staff: 2026-12-17 to 2026-12-17. Ordered by Bedford County Mayor\, Tennessee. Event: https://flagregister.com/event/don-embry-2026 Official proclamation: https://bedfordcountynews.com/articles/don-embry-proclamation-2026
+URL:https://flagregister.com/event/don-embry-2026
+END:VEVENT
 END:VCALENDAR

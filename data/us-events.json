@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-jos-e-serrano-former-congressman-territorial-governor-2026-12-22",
+    "title": "José E. Serrano",
+    "subtitle": "Former Congressman",
+    "authority": "Governor of Puerto Rico",
+    "jurisdiction": "PR",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": "2026-12-22",
+    "startTime": null,
+    "endDate": "2026-12-22",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-22",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "José E. Serrano — former congressman",
+    "notes": "RESOLVED 2026-12-17: El Nuevo Día report published 2026-12-17 (opened and read), quoting the governor's press release, states Gov. Jenniffer González Colón decreed on Thursday Dec 17 two days of official mourning — Monday Dec 21 and Tuesday Dec 22, 2026 — with U.S. and Puerto Rico flags at half-staff in all government dependencies both days. Wake Dec 21; funeral Mass Dec 22 at St. Jerome church, Bronx, NY. This decrees the two mourning days left pending in the Dec 14 announcement, so the order now has a verified end of Dec 22, 2026 (endOpenEnded=false). Original Dec 14 issuedDate retained for dedupe with the stored record.",
+    "sourceUrl": "https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-decreta-dos-dias-de-duelo-por-el-fallecimiento-de-jose-serrano/",
+    "announcements": [
+      {
+        "authority": "Governor of Puerto Rico",
+        "jurisdiction": "PR",
+        "startDate": null,
+        "endDate": "2026-12-22",
+        "sourceUrl": "https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-decreta-dos-dias-de-duelo-por-el-fallecimiento-de-jose-serrano/"
+      }
+    ]
+  },
+  {
     "id": "watch-mary-kramer-ambassador-governor-2026-12-18",
     "title": "Mary Kramer",
     "subtitle": "Ambassador",
@@ -88,6 +117,35 @@
         "startDate": "2026-12-18",
         "endDate": "2026-12-18",
         "sourceUrl": "https://governor.iowa.gov/press-release/2026-12-16/gov-reynolds-orders-flags-half-staff-friday-honor-and-remembrance-ambassador-mary-kramer"
+      }
+    ]
+  },
+  {
+    "id": "watch-don-embry-former-superintendent-of-bedford-county-schools-local-2026-12-17",
+    "title": "Don Embry",
+    "subtitle": "former superintendent of Bedford County Schools",
+    "authority": "Bedford County Mayor, Tennessee",
+    "jurisdiction": "TN",
+    "level": "local",
+    "category": "state_employee",
+    "startDate": "2026-12-17",
+    "startTime": null,
+    "endDate": "2026-12-17",
+    "endTime": "sunset on the day of his interment",
+    "effectiveEndDate": "2026-12-17",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": true,
+    "honoree": "Don Embry — former superintendent of Bedford County Schools",
+    "notes": "Bedford County News article dated Dec. 17, 2026 (opened and read; attributed 'Source: Bedford County Government'): Mayor Curt Cobb issued a proclamation Thursday Dec 17, 2026 honoring Don Embry, former superintendent of Bedford County Schools (40-year career in public education); flags at Bedford County government buildings are at half-staff and will stay lowered until sunset on the day of his interment — event-anchored end, no interment date stated.",
+    "sourceUrl": "https://bedfordcountynews.com/articles/don-embry-proclamation-2026",
+    "announcements": [
+      {
+        "authority": "Bedford County Mayor, Tennessee",
+        "jurisdiction": "TN",
+        "startDate": "2026-12-17",
+        "endDate": null,
+        "sourceUrl": "https://bedfordcountynews.com/articles/don-embry-proclamation-2026"
       }
     ]
   },

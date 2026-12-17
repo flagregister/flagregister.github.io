@@ -6,11 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — PR Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.com
-DTSTAMP:20261217T144645Z
+DTSTAMP:20261217T174239Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico
 DESCRIPTION:Former World Boxing Champion. Half-staff: 2026-12-07 to 2026-12-07. Ordered by Governor of Puerto Rico. Event: https://flagregister.com/event/alfredo-el-salsero-escalera-2026 Official proclamation: https://news.pr/story/f149ade23a0bf7f82519ca0657e2c349
 URL:https://flagregister.com/event/alfredo-el-salsero-escalera-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-jos-e-serrano-former-congressman-territorial-governor-2026-12-22@flagregister.com
+DTSTAMP:20261217T174239Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:José E. Serrano — Governor of Puerto Rico
+DESCRIPTION:Former Congressman. Half-staff: 2026-12-22 to 2026-12-22. Ordered by Governor of Puerto Rico. Event: https://flagregister.com/event/jos-e-serrano-2026-2026-12-22 Official proclamation: https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-decreta-dos-dias-de-duelo-por-el-fallecimiento-de-jose-serrano/
+URL:https://flagregister.com/event/jos-e-serrano-2026-2026-12-22
 END:VEVENT
 END:VCALENDAR

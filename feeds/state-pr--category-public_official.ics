@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — PR · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:watch-jos-e-serrano-former-congressman-territorial-governor-2026-12-22@flagregister.com
+DTSTAMP:20261217T174239Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:José E. Serrano — Governor of Puerto Rico
+DESCRIPTION:Former Congressman. Half-staff: 2026-12-22 to 2026-12-22. Ordered by Governor of Puerto Rico. Event: https://flagregister.com/event/jos-e-serrano-2026-2026-12-22 Official proclamation: https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-decreta-dos-dias-de-duelo-por-el-fallecimiento-de-jose-serrano/
+URL:https://flagregister.com/event/jos-e-serrano-2026-2026-12-22
+END:VEVENT
 END:VCALENDAR
