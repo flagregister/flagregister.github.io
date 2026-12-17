@@ -121,35 +121,6 @@
     ]
   },
   {
-    "id": "watch-thomas-h-begay-private-first-class-navajo-code-talker-memorial-service-governor-2026-12-16",
-    "title": "Thomas H. Begay",
-    "subtitle": "Private First Class; Navajo Code Talker, memorial service",
-    "authority": "Governor of Arizona",
-    "jurisdiction": "AZ",
-    "level": "state_provincial",
-    "category": "service_member",
-    "startDate": "2026-12-16",
-    "startTime": "sunrise",
-    "endDate": "2026-12-16",
-    "endTime": "sunset",
-    "effectiveEndDate": "2026-12-16",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": false,
-    "honoree": "Thomas H. Begay — Private First Class; Navajo Code Talker, memorial service",
-    "notes": "Governor Katie Hobbs ordered flags at all state buildings lowered to half-staff from sunrise to sunset on Dec. 16, 2026, in honor of the memorial service for Private First Class Thomas H. Begay, one of the last Navajo Code Talkers, who died Dec. 6, 2026 at age 101. Begay transmitted messages during the Battle of Iwo Jima and also served in the Korean War. The az.gov notice page itself carries no publication timestamp; the Arizona Department of Administration release of the same notice is dated December 15, 2026, used as the issued date. Not present in the store at the last check (2026-12-16T01:27Z).",
-    "sourceUrl": "https://az.gov/government/half-staff/2026-12/gov-hobbs-orders-flags-half-staff-navajo-code-talker-thomas-h-begay",
-    "announcements": [
-      {
-        "authority": "Governor of Arizona",
-        "jurisdiction": "AZ",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-16",
-        "sourceUrl": "https://az.gov/government/half-staff/2026-12/gov-hobbs-orders-flags-half-staff-navajo-code-talker-thomas-h-begay"
-      }
-    ]
-  },
-  {
     "id": "watch-thomas-begay-navajo-code-talker-governor-2026-12-16",
     "title": "Thomas Begay",
     "subtitle": "Navajo Code Talker",
@@ -169,6 +140,13 @@
     "notes": "Executive Order 2026-161, 'Order Lowering Flags to Half-Staff in Memorial of Navajo Code Talker Thomas Begay.' Order directs all State flags be flown at half-staff on December 16, 2026, lasting through sundown of December 19, 2026. Begay, a New Mexico-born U.S. Marine who used the Navajo language as the foundation of the Code Talkers' unbreakable military code, died December 6, 2026. State flags only per order text. Official PDF URL resolved via the governor.state.nm.us link; EO text read in full.",
     "sourceUrl": "https://www.governor.state.nm.us/assets/executive-orders/2026/executive-order-2026-161.pdf",
     "announcements": [
+      {
+        "authority": "Governor of Arizona",
+        "jurisdiction": "AZ",
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-16",
+        "sourceUrl": "https://az.gov/government/half-staff/2026-12/gov-hobbs-orders-flags-half-staff-navajo-code-talker-thomas-h-begay"
+      },
       {
         "authority": "Governor of New Mexico",
         "jurisdiction": "NM",
@@ -5644,35 +5622,6 @@
     ]
   },
   {
-    "id": "watch-u-s-senator-lindsey-o-graham-governor-2026-07-12",
-    "title": "Lindsey O. Graham",
-    "subtitle": "Graham made the United States a safer country despite repeated threats from America’s",
-    "authority": "Governor of South Carolina",
-    "jurisdiction": "SC",
-    "level": "state_provincial",
-    "category": "public_official",
-    "startDate": "2026-07-12",
-    "startTime": null,
-    "endDate": "2026-07-29",
-    "endTime": "sunset",
-    "effectiveEndDate": "2026-07-29",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": false,
-    "honoree": "U.S. Senator Lindsey O. Graham",
-    "notes": "Executive Order 2026-15, effective immediately Jul 12, 2026, until interment. The interment date was later verified: the U.S. Senate funeral schedule announcement (lgraham.senate.gov) placed the Columbia funeral service on Wednesday, July 29, 2026, followed by a private family burial in Pickens County, and a local report (pumpkintownsc.com, citing FOX Carolina) confirms Graham was buried beside his parents at Mount Zion Cemetery in Central, SC on July 29, 2026. July 29, 2026 is therefore the verified end (through sunset that day).",
-    "sourceUrl": "https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-07-12%20FINAL%20Executive%20Order%20No.%202026-15%20-%20Lowering%20Flags%20for%20Senator%20Graham.pdf",
-    "announcements": [
-      {
-        "authority": "Governor of South Carolina",
-        "jurisdiction": "SC",
-        "startDate": "2026-07-12",
-        "endDate": "2026-07-29",
-        "sourceUrl": "https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-07-12%20FINAL%20Executive%20Order%20No.%202026-15%20-%20Lowering%20Flags%20for%20Senator%20Graham.pdf"
-      }
-    ]
-  },
-  {
     "id": "watch-u-s-sen-lindsey-graham-nebraska-governor-s-order-governor-2026-07-12",
     "title": "Lindsey Graham",
     "subtitle": "Flags to Fly at Half-Staff in Nebraska Honoring U.S. Sen. Graham",
@@ -5790,9 +5739,9 @@
     "category": "public_official",
     "startDate": "2026-07-11",
     "startTime": "upon issuance",
-    "endDate": "2026-07-18",
+    "endDate": "2026-07-29",
     "endTime": "18:00",
-    "effectiveEndDate": "2026-07-18",
+    "effectiveEndDate": "2026-07-29",
     "endAssumed": false,
     "endUnconfirmed": false,
     "endOpenEnded": false,
@@ -5869,6 +5818,13 @@
         "startDate": "2026-07-13",
         "endDate": "2026-07-18",
         "sourceUrl": "https://www.doa.nc.gov/news/flag-alerts-listing?page=2"
+      },
+      {
+        "authority": "Governor of South Carolina",
+        "jurisdiction": "SC",
+        "startDate": "2026-07-12",
+        "endDate": "2026-07-29",
+        "sourceUrl": "https://governor.sc.gov/sites/governor/files/Documents/Executive-Orders/2026-07-12%20FINAL%20Executive%20Order%20No.%202026-15%20-%20Lowering%20Flags%20for%20Senator%20Graham.pdf"
       },
       {
         "authority": "Governor of Tennessee",
@@ -7383,35 +7339,6 @@
     ]
   },
   {
-    "id": "watch-peace-officers-memorial-day-police-week-governor-2026-05-15",
-    "title": "Peace Officers Memorial Day / Police Week",
-    "subtitle": "",
-    "authority": "Governor of Louisiana",
-    "jurisdiction": "LA",
-    "level": "state_provincial",
-    "category": "law_enforcement",
-    "startDate": "2026-05-15",
-    "startTime": "sunrise",
-    "endDate": "2026-05-15",
-    "endTime": "sunset",
-    "effectiveEndDate": "2026-05-15",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": false,
-    "honoree": "Peace Officers Memorial Day / Police Week",
-    "notes": "EO JML 26-039, listed on official DOA index; EO PDF not individually opened.",
-    "sourceUrl": "https://www.doa.louisiana.gov/doa/osr/executive-orders/",
-    "announcements": [
-      {
-        "authority": "Governor of Louisiana",
-        "jurisdiction": "LA",
-        "startDate": "2026-05-15",
-        "endDate": "2026-05-15",
-        "sourceUrl": "https://www.doa.louisiana.gov/doa/osr/executive-orders/"
-      }
-    ]
-  },
-  {
     "id": "us-2026-peace-officers-memorial-day",
     "title": "Peace Officers Memorial Day and Police Week",
     "subtitle": "Peace Officers Memorial Day and Police Week, 2026",
@@ -7486,6 +7413,13 @@
         "startDate": "2026-05-15",
         "endDate": "2026-05-15",
         "sourceUrl": "https://governor.iowa.gov/press-release/2026-05-14/gov-reynolds-orders-flags-half-staff-friday-may-15-national-peace-officers-memorial-day"
+      },
+      {
+        "authority": "Governor of Louisiana",
+        "jurisdiction": "LA",
+        "startDate": "2026-05-15",
+        "endDate": "2026-05-15",
+        "sourceUrl": "https://www.doa.louisiana.gov/doa/osr/executive-orders/"
       },
       {
         "authority": "Governor of Massachusetts",
@@ -9487,35 +9421,6 @@
     ]
   },
   {
-    "id": "watch-reverend-jesse-l-jackson-sr-governor-2026-03-07",
-    "title": "Jesse L. Jackson, Sr.",
-    "subtitle": "Governor’s Flag Order in Memory and Respect of Reverend Jesse L. Jackson, Sr.",
-    "authority": "Governor of Virginia",
-    "jurisdiction": "VA",
-    "level": "state_provincial",
-    "category": "cultural_figure",
-    "startDate": "2026-03-07",
-    "startTime": "sunrise",
-    "endDate": "2026-03-07",
-    "endTime": "sunset",
-    "effectiveEndDate": "2026-03-07",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": false,
-    "honoree": "Reverend Jesse L. Jackson, Sr.",
-    "notes": "Opened flag order page.",
-    "sourceUrl": "https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1114239-en.html",
-    "announcements": [
-      {
-        "authority": "Governor of Virginia",
-        "jurisdiction": "VA",
-        "startDate": "2026-03-07",
-        "endDate": "2026-03-07",
-        "sourceUrl": "https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1114239-en.html"
-      }
-    ]
-  },
-  {
     "id": "watch-reverend-jesse-jackson-civil-rights-leader-governor-2026-03-07",
     "title": "Jesse Jackson",
     "subtitle": "Governor Shapiro Orders U.S., Commonwealth Flags to Half-Staff on March 7th in Honor of Reverend Jesse Jackson",
@@ -9561,9 +9466,9 @@
     "category": "cultural_figure",
     "startDate": "2026-03-06",
     "startTime": null,
-    "endDate": "2026-03-06",
+    "endDate": "2026-03-07",
     "endTime": null,
-    "effectiveEndDate": "2026-03-06",
+    "effectiveEndDate": "2026-03-07",
     "endAssumed": false,
     "endUnconfirmed": false,
     "endOpenEnded": false,
@@ -9577,6 +9482,13 @@
         "startDate": "2026-03-06",
         "endDate": "2026-03-06",
         "sourceUrl": "https://klvg4oyd4j.execute-api.us-west-2.amazonaws.com/prod/PublicFiles/ee3072ab0d43456cb15a51f7d82c77a2/12577110-f39f-470b-8c24-82a84666e7ac/Executive%20Order%202026--009.pdf"
+      },
+      {
+        "authority": "Governor of Virginia",
+        "jurisdiction": "VA",
+        "startDate": "2026-03-07",
+        "endDate": "2026-03-07",
+        "sourceUrl": "https://www.governor.virginia.gov/constituent-services/flag-information/flag-orders/title-of-flag-order-1114239-en.html"
       }
     ]
   },
@@ -9784,6 +9696,35 @@
     ]
   },
   {
+    "id": "watch-rev-jesse-jackson-civil-rights-leader-governor-2026-02-28",
+    "title": "Jesse Jackson",
+    "subtitle": "Rev.; civil rights leader",
+    "authority": "Governor of Kentucky",
+    "jurisdiction": "KY",
+    "level": "state_provincial",
+    "category": "cultural_figure",
+    "startDate": "2026-02-28",
+    "startTime": "sunrise",
+    "endDate": "2026-02-28",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-02-28",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Rev. Jesse Jackson, civil rights leader",
+    "notes": "Release notes a second lowering on Mar 7, 2026 for Jackson's private service in Chicago; Jackson died Feb 17, age 84.",
+    "sourceUrl": "https://www.kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2697",
+    "announcements": [
+      {
+        "authority": "Governor of Kentucky",
+        "jurisdiction": "KY",
+        "startDate": "2026-02-28",
+        "endDate": "2026-02-28",
+        "sourceUrl": "https://www.kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2697"
+      }
+    ]
+  },
+  {
     "id": "watch-delegate-barry-knight-governor-2026-02-28",
     "title": "Barry Knight",
     "subtitle": "Delegate",
@@ -9833,35 +9774,6 @@
     "sourceUrl": "https://www.doa.nc.gov/news/press-releases/2026/02/27/us-and-nc-flags-remain-half-staff-honoring-rev-jesse-l-jackson-and-nc-master-trooper-stien-davis-jr",
     "announcements": [
       {
-        "authority": "Governor of North Carolina",
-        "jurisdiction": "NC",
-        "startDate": "2026-02-27",
-        "endDate": "2026-03-07",
-        "sourceUrl": "https://www.doa.nc.gov/news/press-releases/2026/02/27/us-and-nc-flags-remain-half-staff-honoring-rev-jesse-l-jackson-and-nc-master-trooper-stien-davis-jr"
-      }
-    ]
-  },
-  {
-    "id": "watch-rev-jesse-jackson-governor-2026-02-27",
-    "title": "Jesse Jackson",
-    "subtitle": "Gov. Reynolds orders flags at half-staff in honor, remembrance of Rev. Jesse Jackson",
-    "authority": "Governor of Iowa",
-    "jurisdiction": "IA",
-    "level": "state_provincial",
-    "category": "cultural_figure",
-    "startDate": "2026-02-27",
-    "startTime": "sunrise",
-    "endDate": "2026-02-28",
-    "endTime": "sunset",
-    "effectiveEndDate": "2026-02-28",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": false,
-    "honoree": "Rev. Jesse Jackson",
-    "notes": "Civil rights activist; died Feb 17, age 84.",
-    "sourceUrl": "https://governor.iowa.gov/press-release/2026-02-24/gov-reynolds-orders-flags-half-staff-honor-remembrance-rev-jesse-jackson",
-    "announcements": [
-      {
         "authority": "Governor of Iowa",
         "jurisdiction": "IA",
         "startDate": "2026-02-27",
@@ -9869,11 +9781,11 @@
         "sourceUrl": "https://governor.iowa.gov/press-release/2026-02-24/gov-reynolds-orders-flags-half-staff-honor-remembrance-rev-jesse-jackson"
       },
       {
-        "authority": "Governor of Kentucky",
-        "jurisdiction": "KY",
-        "startDate": "2026-02-28",
-        "endDate": "2026-02-28",
-        "sourceUrl": "https://www.kentucky.gov/Pages/Activity-stream.aspx?n=GovernorBeshear&prId=2697"
+        "authority": "Governor of North Carolina",
+        "jurisdiction": "NC",
+        "startDate": "2026-02-27",
+        "endDate": "2026-03-07",
+        "sourceUrl": "https://www.doa.nc.gov/news/press-releases/2026/02/27/us-and-nc-flags-remain-half-staff-honoring-rev-jesse-l-jackson-and-nc-master-trooper-stien-davis-jr"
       }
     ]
   },
@@ -10207,29 +10119,7 @@
         "startDate": "2026-02-10",
         "endDate": "2026-02-10",
         "sourceUrl": "https://www.nj.gov/state/dos-flag-status.shtml"
-      }
-    ]
-  },
-  {
-    "id": "nj-2026-sean-acker",
-    "title": "Sean William Acker",
-    "subtitle": "Governor Sherrill Directs the Lowering of U.S. and New Jersey Flags in Honor of New Jersey State Police Sergeant First Class Police Trooper Sean William Acker",
-    "authority": "Governor of New Jersey",
-    "jurisdiction": "NJ",
-    "level": "state_provincial",
-    "category": "law_enforcement",
-    "startDate": "2026-02-10",
-    "startTime": null,
-    "endDate": "2026-02-10",
-    "endTime": null,
-    "effectiveEndDate": "2026-02-10",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": false,
-    "honoree": "New Jersey State Police Sergeant First Class Trooper Sean William Acker",
-    "notes": "Executive Order No. 10.",
-    "sourceUrl": "https://www.nj.gov/governor/news/2026/20260209b.shtml",
-    "announcements": [
+      },
       {
         "authority": "Governor of New Jersey",
         "jurisdiction": "NJ",
@@ -11308,29 +11198,7 @@
         "startDate": "2025-12-13",
         "endDate": "2025-12-13",
         "sourceUrl": "https://content.govdelivery.com/accounts/KSOG/bulletins/3ff6ccb"
-      }
-    ]
-  },
-  {
-    "id": "ks-2025-bill-mccreary",
-    "title": "Billie Ray “Bill” McCreary",
-    "subtitle": "FLAG HONORS: Governor Kelly Directs Flags be Flown at Half-Staff in Harper and Sumner Counties in Honor of Former State Representative Bill McCreary",
-    "authority": "Governor of Kansas",
-    "jurisdiction": "KS",
-    "level": "state_provincial",
-    "category": "public_official",
-    "startDate": "2025-12-13",
-    "startTime": "sunup",
-    "endDate": "2025-12-13",
-    "endTime": "sundown",
-    "effectiveEndDate": "2025-12-13",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": false,
-    "honoree": "Former Kansas State Representative Billie Ray “Bill” McCreary",
-    "notes": "",
-    "sourceUrl": "https://content.govdelivery.com/accounts/KSOG/bulletins/3ff6ccb",
-    "announcements": [
+      },
       {
         "authority": "Governor of Kansas",
         "jurisdiction": "KS",
