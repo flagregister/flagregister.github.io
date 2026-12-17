@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NM · Service member Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-thomas-begay-navajo-code-talker-governor-2026-12-16@flagregister.com
-DTSTAMP:20261217T021713Z
+DTSTAMP:20261217T025254Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261220
-SUMMARY:Thomas Begay — Governor of New Mexico
-DESCRIPTION:Navajo Code Talker. Half-staff: 2026-12-16 to 2026-12-19. Ordered by Governor of New Mexico. Event: https://flagregister.com/event/thomas-begay-2026 Official proclamation: https://www.governor.state.nm.us/assets/executive-orders/2026/executive-order-2026-161.pdf
-URL:https://flagregister.com/event/thomas-begay-2026
+SUMMARY:Thomas H. Begay — Governor of New Mexico
+DESCRIPTION:Private First Class\; Navajo Code Talker\, memorial service. Half-staff: 2026-12-16 to 2026-12-19. Ordered by Governor of New Mexico. Event: https://flagregister.com/event/thomas-h-begay-2026 Official proclamation: https://www.governor.state.nm.us/assets/executive-orders/2026/executive-order-2026-161.pdf
+URL:https://flagregister.com/event/thomas-h-begay-2026
 END:VEVENT
 END:VCALENDAR
