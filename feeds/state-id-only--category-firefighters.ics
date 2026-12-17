@@ -4,13 +4,4 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — ID · Firefighters Half-Staff Events (state orders only)
-BEGIN:VEVENT
-UID:watch-raft-river-firefighter-joseph-wyatt-gates-died-in-the-line-of-duty-in-cassia-county-governor-2026-11-05@flagregister.com
-DTSTAMP:20261217T030250Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261117
-SUMMARY:Joseph Wyatt Gates — Governor of Idaho
-DESCRIPTION:UPDATE: Flags will return to full staff at sunrise on Tuesday\, November 17\, the day following Joseph Gates' memorial service. Half-staff: 2026-11-05 to 2026-11-16. Ordered by Governor of Idaho. Event: https://flagregister.com/event/joseph-wyatt-gates-2026 Official proclamation: https://content.govdelivery.com/accounts/IDITS/bulletins/432bfd5
-URL:https://flagregister.com/event/joseph-wyatt-gates-2026
-END:VEVENT
 END:VCALENDAR
