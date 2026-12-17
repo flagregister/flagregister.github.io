@@ -268,14 +268,16 @@
   }
 
   function eventCard(ev, section) {
-    var who = esc(ev.authority) + (ev.authorityName ? " — " + esc(ev.authorityName) : "");
+    var presented = placeAnnouncement(ev);
+    var v = presented ? announcementView(ev, presented) : ev;
+    var who = esc(v.authority) + (v.authorityName ? " — " + esc(v.authorityName) : "");
     var place;
     if (state.scope === "intl") {
       place = esc(ev.country) + (ev.scope === "us" && ev.place && ev.place !== "US" ? " · " + esc(placeName(ev.place)) : "");
     } else {
-      place = ev.scope === "us" ? esc(placeName(ev.place)) : esc(ev.country);
+      place = ev.scope === "us" ? esc(placeName(v.place)) : esc(ev.country);
     }
-    var cert = certaintyOf(ev);
+    var cert = certaintyOf(v);
     var chips = '<span class="chip">' + esc(DATA.meta.categories[ev.category] || ev.category) + "</span>" +
       /* Certainty badge display rule (Bill, 2026-12-10): shown only
          when the end date is not Verified, so the exceptions stand
@@ -283,18 +285,22 @@
       (cert !== "Verified" ? '<span class="pill certainty">' + esc(cert) + "</span>" : "") +
       '<span class="pill level">' + esc(levelOf(ev)) + "</span>" +
       (ev.kind === "observance" ? '<span class="pill observance">Annual observance</span>' : "");
-    var applies = ev.appliesTo ? '<div class="applies">Applies to ' + esc(ev.appliesTo) + "</div>" : "";
+    var applies = v.appliesTo ? '<div class="applies">Applies to ' + esc(v.appliesTo) + "</div>" : "";
     var also = "";
     var anns = sortedAnnouncements(ev);
-    if (anns.length > 1) {
+    /* With a per-place presentation, the "also" line lists every
+       OTHER announcement (the record's lead included); without
+       one it lists all but the lead, as before. */
+    var others = presented ? anns.filter(function (a) { return a !== presented; }) : anns.slice(1);
+    if (others.length) {
       var otherNames = [];
-      anns.slice(1).forEach(function (a) {
+      others.forEach(function (a) {
         if (otherNames.indexOf(a.authority) === -1) otherNames.push(a.authority);
       });
       also = '<div class="announce">Also announced by: ' + otherNames.map(esc).join("; ") + "</div>";
     }
     var via = [];
-    if (state.place && ev.place !== state.place) {
+    if (!presented && state.place && ev.place !== state.place) {
       via = via.concat(anns.filter(function (a) { return a.jurisdiction === state.place; }));
     }
     var viaLine = "";
@@ -307,9 +313,9 @@
       viaLine = '<div class="announce match-note">National order — applies nationwide, including ' + esc(placeName(state.place)) + "</div>";
     }
     var notes = ev.notes ? '<details><summary>Details &amp; notes</summary><div class="notes">' + esc(ev.notes) + "</div></details>" : "";
-    var scopeText = ev.scopeText ? '<div class="scope-text">' + esc(ev.scopeText) + "</div>" : "";
-    var srcLabel = sourceLinkLabel(ev.sourceType);
-    var source = ev.sourceUrl ? '<div class="source">Source (' + esc(ev.sourceType || "official") + '): <a href="' + esc(ev.sourceUrl) + '" rel="noopener" aria-label="' + esc(srcLabel.charAt(0).toUpperCase() + srcLabel.slice(1) + " for " + (ev.title || ev.name)) + '">' + srcLabel + "</a></div>" : "";
+    var scopeText = v.scopeText ? '<div class="scope-text">' + esc(v.scopeText) + "</div>" : "";
+    var srcLabel = sourceLinkLabel(v.sourceType);
+    var source = v.sourceUrl ? '<div class="source">Source (' + esc(v.sourceType || "official") + '): <a href="' + esc(v.sourceUrl) + '" rel="noopener" aria-label="' + esc(srcLabel.charAt(0).toUpperCase() + srcLabel.slice(1) + " for " + (ev.title || ev.name)) + '">' + srcLabel + "</a></div>" : "";
     var actions = '<div class="card-actions">' +
       '<button type="button" class="mini-btn" data-act="copy" data-ev="' + esc(ev.id) + '">Copy notice</button>' +
       /* No Add to calendar for a date-pending record: there is no
@@ -322,7 +328,7 @@
       '<h3><a class="ev-link" href="event/' + esc(ev.slug) + '">' + esc(ev.title || ev.name) + "</a></h3>" +
       (ev.subtitle ? '<div class="event-sub">' + esc(ev.subtitle) + "</div>" : "") +
       '<div class="meta"><span class="who">' + who + '</span> · ' + place + "</div>" +
-      '<div class="dates">' + windowText(ev) + "</div>" + applies +
+      '<div class="dates">' + windowText(v) + "</div>" + applies +
       scopeText + '<div class="chips">' + chips + "</div>" + viaLine + also + notes + source + actions +
       "</article>";
   }
@@ -471,6 +477,46 @@
     return ev.country + (ev.territory ? " · " + ev.territory : "");
   }
 
+  /* Per-place presentation (Bill, 2026-12-16): a consolidated
+     record credited to the selected state through a non-lead
+     announcement presents THAT state's order in this view — its
+     governor and its window — not the lead state's. (The merged
+     Begay event showed "Governor of New Mexico, Dec 16–19" in
+     the Arizona view, when Arizona's own order is Governor
+     Hobbs, Dec 16 only.) Nationwide records keep the lead
+     presentation everywhere: a presidential order is the
+     President's in every state. Mirrors place_announcement()
+     in generate.py. */
+  function placeAnnouncement(ev) {
+    if (!state || state.scope !== "us" || !state.place || state.place === "US") return null;
+    if (!ev || ev.scope !== "us" || !ev.place || ev.place === "US" || ev.place === state.place) return null;
+    var anns = ev.announcements || [];
+    for (var i = 0; i < anns.length; i++) {
+      if (anns[i].jurisdiction === state.place) return anns[i];
+    }
+    return null;
+  }
+  function announcementView(ev, a) {
+    var v = {};
+    for (var k in ev) v[k] = ev[k];
+    v.authority = a.authority || "";
+    v.authorityName = a.authorityName || null;
+    v.place = a.jurisdiction || ev.place;
+    v.start = a.start; v.effEnd = a.end; v.end = a.endRaw;
+    v.endAssumed = !!a.endAssumed; v.endUnconfirmed = !!a.endUnconfirmed;
+    v.endOpenEnded = !!a.endOpenEnded; v.endInterment = false;
+    v.startTime = a.startTime; v.endTime = a.endTime;
+    v.startRecorded = a.start || ev.startRecorded;
+    v.startUnstated = !a.start; v.pendingDate = false;
+    v.scopeText = ""; v.appliesTo = "";
+    v.sourceUrl = a.sourceUrl || ""; v.sourceType = a.sourceType || "";
+    return v;
+  }
+  function presentedEvent(ev) {
+    var a = placeAnnouncement(ev);
+    return a ? announcementView(ev, a) : ev;
+  }
+
   /* One in-scene detail block (the widget's .devent pattern):
      the honoree/title as a block link to the event's page, an
      authority line naming the record's highest authority the
@@ -480,15 +526,16 @@
      time notes such as "12:00 (noon)" included), plus the
      record's scope line when the noon note lives only there. */
   function sceneDetail(ev) {
-    var dates = windowText(ev);
+    var v = presentedEvent(ev);
+    var dates = windowText(v);
     var noon = "";
-    if (ev.scopeText && /noon/i.test(ev.scopeText) &&
+    if (v.scopeText && /noon/i.test(v.scopeText) &&
         !/noon/i.test(dates.replace(/<[^>]*>/g, ""))) {
-      noon = '<span class="rs-dscope">' + esc(ev.scopeText) + "</span>";
+      noon = '<span class="rs-dscope">' + esc(v.scopeText) + "</span>";
     }
     return '<a class="rs-devent" data-ev="' + esc(ev.id) + '" href="event/' +
       esc(ev.slug) + '"><b>' + esc(ev.title || ev.name) +
-      '</b><span class="rs-dauth">' + esc(sceneWho(ev)) +
+      '</b><span class="rs-dauth">' + esc(sceneWho(v)) +
       '</span><span class="rs-ddates">' + dates + "</span>" + noon + "</a>";
   }
 
@@ -504,15 +551,16 @@
   function sceneGroup(title, members, idx) {
     var sorted = members.slice().sort(sceneRecordCompare);
     var items = sorted.map(function (m) {
+      var v = presentedEvent(m);
       return '<a class="rs-gitem" data-ev="' + esc(m.id) + '" href="event/' +
-        esc(m.slug) + '"><span class="rs-gwho">' + esc(sceneWho(m)) +
-        '</span><span class="rs-gplace">' + esc(scenePlace(m)) +
-        '</span><span class="rs-ddates">' + windowText(m) + "</span></a>";
+        esc(m.slug) + '"><span class="rs-gwho">' + esc(sceneWho(v)) +
+        '</span><span class="rs-gplace">' + esc(scenePlace(v)) +
+        '</span><span class="rs-ddates">' + windowText(v) + "</span></a>";
     }).join("");
     return '<div class="rs-devent rs-group">' +
       '<button type="button" class="rs-gtoggle" aria-expanded="false" aria-controls="rsg-' +
       idx + '"><b>' + esc(title) + '</b><span class="rs-dauth">' +
-      esc(sceneWho(sorted[0])) + '</span><span class="rs-gcount">' + sorted.length +
+      esc(sceneWho(presentedEvent(sorted[0]))) + '</span><span class="rs-gcount">' + sorted.length +
       ' records <span class="rs-chev" aria-hidden="true">▾</span></span></button>' +
       '<div class="rs-glist" id="rsg-' + idx + '" hidden>' + items + "</div></div>";
   }
