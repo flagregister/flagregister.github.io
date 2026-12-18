@@ -166,21 +166,21 @@
     "category": "state_employee",
     "startDate": "2026-12-17",
     "startTime": null,
-    "endDate": "2026-12-17",
-    "endTime": "sunset on the day of his interment",
-    "effectiveEndDate": "2026-12-17",
+    "endDate": "2026-12-20",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-12-20",
     "endAssumed": false,
     "endUnconfirmed": false,
-    "endOpenEnded": true,
+    "endOpenEnded": false,
     "honoree": "Don Embry — former superintendent of Bedford County Schools",
-    "notes": "Bedford County News article dated Dec. 17, 2026 (opened and read; attributed 'Source: Bedford County Government'): Mayor Curt Cobb issued a proclamation Thursday Dec 17, 2026 honoring Don Embry, former superintendent of Bedford County Schools (40-year career in public education); flags at Bedford County government buildings are at half-staff and will stay lowered until sunset on the day of his interment — event-anchored end, no interment date stated.",
+    "notes": "Bedford County News article dated Dec. 17, 2026 (opened and read; attributed 'Source: Bedford County Government'): Mayor Curt Cobb issued a proclamation Thursday Dec 17, 2026 honoring Don Embry, former superintendent of Bedford County Schools (40-year career in public education); flags at Bedford County government buildings are at half-staff and will stay lowered until sunset on the day of his interment. End resolved 2026-12-17 run: the matching Doak Funeral Home & Cremation Services obituary for Donald Earl Embry Jr. of Shelbyville (opened and read at https://www.doakfh.com/obituaries/don-embry; obituary headed Dec 16, 2026, the date of his death, and found within the proclamation's obituary-check period) lists funeral services at 2 P.M. Sunday, December 20, 2026, in the funeral home chapel, with burial following in Hillcrest Memorial Gardens — so the day of interment is December 20, 2026, and this order's verified end is sunset that day.",
     "sourceUrl": "https://bedfordcountynews.com/articles/don-embry-proclamation-2026",
     "announcements": [
       {
         "authority": "Bedford County Mayor, Tennessee",
         "jurisdiction": "TN",
         "startDate": "2026-12-17",
-        "endDate": null,
+        "endDate": "2026-12-20",
         "sourceUrl": "https://bedfordcountynews.com/articles/don-embry-proclamation-2026"
       }
     ]
