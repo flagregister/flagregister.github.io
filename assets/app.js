@@ -273,15 +273,17 @@
     /* The card's display line is the PLACE the order applies
        to (Bill, 2026-12-18) — the record's place label — not
        the authority that issued it; the authority stays on the
-       event's own page. The pre-label place computation is the
-       fallback for any record that predates the field. */
+       event's own page. In the international view the label
+       names the country too ("Iowa, US", "Ontario, Canada").
+       The pre-label place computation is the fallback for any
+       record that predates the field. */
     var place;
     if (state.scope === "intl") {
-      place = esc(ev.country) + (ev.scope === "us" && ev.place && ev.place !== "US" ? " · " + esc(placeName(ev.place)) : "");
+      place = esc(scenePlaceIntl(ev));
     } else {
       place = ev.scope === "us" ? esc(placeName(v.place)) : esc(ev.country);
     }
-    var label = v.placeLabel ? esc(v.placeLabel) : place;
+    var label = esc(cardPlaceLabel(v)) || place;
     var cert = certaintyOf(v);
     var chips = '<span class="chip">' + esc(DATA.meta.categories[ev.category] || ev.category) + "</span>" +
       /* Certainty badge display rule (Bill, 2026-12-10): shown only
@@ -484,6 +486,27 @@
     if (ev.scope === "us") return placeName(ev.place);
     return ev.country + (ev.territory ? " · " + ev.territory : "");
   }
+  /* The place label for the INTERNATIONAL view (Bill,
+     2026-12-18): the same place the U.S.-view label names,
+     with its country after it — "Iowa, US", "Plainfield, NJ,
+     US", "Ontario, Canada" — or just the country for a
+     country-wide record abroad, never doubled. This fallback
+     mirrors place_label_intl() in generate.py; the records
+     themselves carry placeLabelIntl from that one derivation. */
+  function scenePlaceIntl(ev) {
+    if (ev.scope === "us") {
+      return (ev.place && ev.place !== "US" ? placeName(ev.place) : "Nationwide") + ", US";
+    }
+    var p = ev.territory || "";
+    return p && p !== ev.country ? p + ", " + ev.country : (ev.country || "");
+  }
+  /* The card's place line for the active view: the
+     international label in international scope, the U.S.-view
+     label otherwise, each with its computed-place fallback. */
+  function cardPlaceLabel(v) {
+    if (state.scope === "intl") return v.placeLabelIntl || scenePlaceIntl(v);
+    return v.placeLabel || scenePlace(v);
+  }
 
   /* Per-place presentation (Bill, 2026-12-16): a consolidated
      record credited to the selected state through a non-lead
@@ -511,6 +534,7 @@
     v.authorityName = a.authorityName || null;
     v.place = a.jurisdiction || ev.place;
     v.placeLabel = a.placeLabel || ev.placeLabel;
+    v.placeLabelIntl = a.placeLabelIntl || ev.placeLabelIntl;
     v.start = a.start; v.effEnd = a.end; v.end = a.endRaw;
     v.endAssumed = !!a.endAssumed; v.endUnconfirmed = !!a.endUnconfirmed;
     v.endOpenEnded = !!a.endOpenEnded; v.endInterment = false;
@@ -546,7 +570,7 @@
     }
     return '<a class="rs-devent" data-ev="' + esc(ev.id) + '" href="event/' +
       esc(ev.slug) + '"><b>' + esc(ev.title || ev.name) +
-      '</b><span class="rs-dauth">' + esc(v.placeLabel || scenePlace(v)) +
+      '</b><span class="rs-dauth">' + esc(cardPlaceLabel(v)) +
       '</span><span class="rs-ddates">' + dates + "</span>" + noon + "</a>";
   }
 
@@ -566,14 +590,14 @@
     var items = sorted.map(function (m) {
       var v = presentedEvent(m);
       return '<a class="rs-gitem" data-ev="' + esc(m.id) + '" href="event/' +
-        esc(m.slug) + '"><span class="rs-gwho">' + esc(v.placeLabel || scenePlace(v)) +
+        esc(m.slug) + '"><span class="rs-gwho">' + esc(cardPlaceLabel(v)) +
         '</span><span class="rs-ddates">' + windowText(v) + "</span></a>";
     }).join("");
     var head = presentedEvent(sorted[0]);
     return '<div class="rs-devent rs-group">' +
       '<button type="button" class="rs-gtoggle" aria-expanded="false" aria-controls="rsg-' +
       idx + '"><b>' + esc(title) + '</b><span class="rs-dauth">' +
-      esc(head.placeLabel || scenePlace(head)) + '</span><span class="rs-gcount">' + sorted.length +
+      esc(cardPlaceLabel(head)) + '</span><span class="rs-gcount">' + sorted.length +
       ' records <span class="rs-chev" aria-hidden="true">▾</span></span></button>' +
       '<div class="rs-glist" id="rsg-' + idx + '" hidden>' + items + "</div></div>";
   }
