@@ -391,7 +391,17 @@
         var f = p.filters || {};
         if (info.country === "us") {
           f.scope = "us";
-          f.place = info.sub ? code.toUpperCase() : "";
+          /* The register's own vocabulary for the U.S.-level
+             picks (bug fix, Bill's report, 2026-12-18): the
+             national widget is the "None — no state events"
+             place, "US" — writing "" here dropped a None pick
+             and the register reopened on "All — all state
+             events", the opposite view; and the all-states
+             aggregate is the "" (All) place — writing its code
+             uppercased here stored a bogus "US-ALL" place the
+             register could not resolve. A state/territory code
+             uppercases to its jurisdiction code, as before. */
+          f.place = code === "us" ? "US" : code === "us-all" ? "" : code.toUpperCase();
           f.country = "";
           f.territory = "";
         } else {

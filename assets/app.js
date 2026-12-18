@@ -270,13 +270,18 @@
   function eventCard(ev, section) {
     var presented = placeAnnouncement(ev);
     var v = presented ? announcementView(ev, presented) : ev;
-    var who = esc(v.authority) + (v.authorityName ? " — " + esc(v.authorityName) : "");
+    /* The card's display line is the PLACE the order applies
+       to (Bill, 2026-12-18) — the record's place label — not
+       the authority that issued it; the authority stays on the
+       event's own page. The pre-label place computation is the
+       fallback for any record that predates the field. */
     var place;
     if (state.scope === "intl") {
       place = esc(ev.country) + (ev.scope === "us" && ev.place && ev.place !== "US" ? " · " + esc(placeName(ev.place)) : "");
     } else {
       place = ev.scope === "us" ? esc(placeName(v.place)) : esc(ev.country);
     }
+    var label = v.placeLabel ? esc(v.placeLabel) : place;
     var cert = certaintyOf(v);
     var chips = '<span class="chip">' + esc(DATA.meta.categories[ev.category] || ev.category) + "</span>" +
       /* Certainty badge display rule (Bill, 2026-12-10): shown only
@@ -327,7 +332,7 @@
     return '<article class="event' + (section === "current" ? " current" : "") + '" data-ev="' + esc(ev.id) + '">' +
       '<h3><a class="ev-link" href="event/' + esc(ev.slug) + '">' + esc(ev.title || ev.name) + "</a></h3>" +
       (ev.subtitle ? '<div class="event-sub">' + esc(ev.subtitle) + "</div>" : "") +
-      '<div class="meta"><span class="who">' + who + '</span> · ' + place + "</div>" +
+      '<div class="meta"><span class="who">' + label + "</span></div>" +
       '<div class="dates">' + windowText(v) + "</div>" + applies +
       scopeText + '<div class="chips">' + chips + "</div>" + viaLine + also + notes + source + actions +
       "</article>";
@@ -466,9 +471,12 @@
     var sa = a.slug || "", sb = b.slug || "";
     return sa < sb ? -1 : sa > sb ? 1 : 0;
   }
-  /* How the register's cards name a record's authority: the
-     institution, with the officeholder after an em dash when
-     the record names one. */
+  /* How the register's cards used to name a record's
+     authority: the institution, with the officeholder after
+     an em dash when the record names one. Superseded on the
+     cards by the place label (Bill, 2026-12-18 — the cards
+     show the place the order applies to); retained because
+     the event pages still name authorities this way. */
   function sceneWho(ev) {
     return (ev.authority || "") + (ev.authorityName ? " — " + ev.authorityName : "");
   }
@@ -502,6 +510,7 @@
     v.authority = a.authority || "";
     v.authorityName = a.authorityName || null;
     v.place = a.jurisdiction || ev.place;
+    v.placeLabel = a.placeLabel || ev.placeLabel;
     v.start = a.start; v.effEnd = a.end; v.end = a.endRaw;
     v.endAssumed = !!a.endAssumed; v.endUnconfirmed = !!a.endUnconfirmed;
     v.endOpenEnded = !!a.endOpenEnded; v.endInterment = false;
@@ -518,9 +527,11 @@
   }
 
   /* One in-scene detail block (the widget's .devent pattern):
-     the honoree/title as a block link to the event's page, an
-     authority line naming the record's highest authority the
-     way the register's cards name it (Bill, 2026-12-12), its
+     the honoree/title as a block link to the event's page, a
+     place line naming the broadest place the order applies
+     to the way the register's cards name it (Bill,
+     2026-12-18; the authority line it replaces was Bill,
+     2026-12-12), its
      date line exactly as the register's cards print it
      (windowText — assumed-end markers, open-ended notes, and
      time notes such as "12:00 (noon)" included), plus the
@@ -535,32 +546,34 @@
     }
     return '<a class="rs-devent" data-ev="' + esc(ev.id) + '" href="event/' +
       esc(ev.slug) + '"><b>' + esc(ev.title || ev.name) +
-      '</b><span class="rs-dauth">' + esc(sceneWho(v)) +
+      '</b><span class="rs-dauth">' + esc(v.placeLabel || scenePlace(v)) +
       '</span><span class="rs-ddates">' + dates + "</span>" + noon + "</a>";
   }
 
   /* A grouped in-scene card (Bill, 2026-12-12): records in
      one list that share a display title are ONE named event
      at different scopes, so they collapse into a single card —
-     the shared name, the highest authority across the group,
-     and a record count with a chevron. The toggle is a real
-     button (aria-expanded); expanding it reveals each record
-     as its own choice — authority, place, dates — linking to
-     that record's own event page. Mirrors
-     _register_scene_group() in generate.py. */
+     the shared name, the place the group's lead record
+     applies to (Bill, 2026-12-18; the highest authority
+     across the group stood here before), and a record count
+     with a chevron. The toggle is a real button
+     (aria-expanded); expanding it reveals each record as its
+     own choice — place, dates — linking to that record's own
+     event page. Mirrors _register_scene_group() in
+     generate.py. */
   function sceneGroup(title, members, idx) {
     var sorted = members.slice().sort(sceneRecordCompare);
     var items = sorted.map(function (m) {
       var v = presentedEvent(m);
       return '<a class="rs-gitem" data-ev="' + esc(m.id) + '" href="event/' +
-        esc(m.slug) + '"><span class="rs-gwho">' + esc(sceneWho(v)) +
-        '</span><span class="rs-gplace">' + esc(scenePlace(v)) +
+        esc(m.slug) + '"><span class="rs-gwho">' + esc(v.placeLabel || scenePlace(v)) +
         '</span><span class="rs-ddates">' + windowText(v) + "</span></a>";
     }).join("");
+    var head = presentedEvent(sorted[0]);
     return '<div class="rs-devent rs-group">' +
       '<button type="button" class="rs-gtoggle" aria-expanded="false" aria-controls="rsg-' +
       idx + '"><b>' + esc(title) + '</b><span class="rs-dauth">' +
-      esc(sceneWho(presentedEvent(sorted[0]))) + '</span><span class="rs-gcount">' + sorted.length +
+      esc(head.placeLabel || scenePlace(head)) + '</span><span class="rs-gcount">' + sorted.length +
       ' records <span class="rs-chev" aria-hidden="true">▾</span></span></button>' +
       '<div class="rs-glist" id="rsg-' + idx + '" hidden>' + items + "</div></div>";
   }
@@ -1238,6 +1251,18 @@
     if (state.scope === "us") {
       window.FRPrefs.setLocation({ country: "us",
         usState: state.usPlace || null, source: "manual" });
+      /* The widget picker's saved place must carry this exact
+         U.S. selection (bug fix, Bill's report, 2026-12-18):
+         setLocation's own widget sync can only name a state or
+         the national widget, so a manual "All — all state
+         events" pick landed the widget page on the national
+         card ("None") — the opposite view. The widget page
+         writes its exact place the same way (writeSharedSel);
+         the register now does too: "US" (None) -> "us", a
+         state/territory -> its lowercase code, "" (All) ->
+         "us-all", the all-states aggregate widget. */
+      window.FRPrefs.set({ widget: state.usPlace === "US" ? "us"
+        : state.usPlace ? state.usPlace.toLowerCase() : "us-all" });
     } else if (state.country && window.FRGeo.nameToCode[state.country]) {
       window.FRPrefs.setLocation({
         country: window.FRGeo.nameToCode[state.country],
