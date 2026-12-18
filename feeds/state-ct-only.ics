@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CT Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261218T175128Z
+DTSTAMP:20261218T202542Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -15,11 +15,20 @@ URL:https://flagregister.com/event/pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-victims-of-the-sandy-hook-elementary-school-tragedy-the-twenty-children-and-six-adults-killed-in-newtown-anniversary-obs@flagregister.com
-DTSTAMP:20261218T175128Z
+DTSTAMP:20261218T202542Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Victims of the Sandy Hook Elementary School tragedy — Governor of Connecticut
 DESCRIPTION:the twenty children and six adults killed in Newtown (anniversary observance). Half-staff: 2026-12-14 to 2026-12-14. Ordered by Governor of Connecticut. Event: https://flagregister.com/event/victims-of-the-sandy-hook-elementary-school-tragedy-2026 Official proclamation: https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-for-the-anniversary-of-the-tragedy-in-sandy-hook
 URL:https://flagregister.com/event/victims-of-the-sandy-hook-elementary-school-tragedy-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-william-wick-haylon-firefighter-east-lyme-firefighter-who-died-in-the-line-of-duty-following-a-medical-emergency-governo@flagregister.com
+DTSTAMP:20261218T202542Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:William “Wick” Haylon — Governor of Connecticut
+DESCRIPTION:Firefighter\; East Lyme firefighter who died in the line of duty following a medical emergency. Half-staff: 2026-12-21 to 2026-12-21. Ordered by Governor of Connecticut. Event: https://flagregister.com/event/william-wick-haylon-2026 Official proclamation: https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-in-honor-of-east-lyme-firefighter
+URL:https://flagregister.com/event/william-wick-haylon-2026
 END:VEVENT
 END:VCALENDAR

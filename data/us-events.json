@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-william-wick-haylon-firefighter-east-lyme-firefighter-who-died-in-the-line-of-duty-following-a-medical-emergency-governo",
+    "title": "William “Wick” Haylon",
+    "subtitle": "Firefighter; East Lyme firefighter who died in the line of duty following a medical emergency",
+    "authority": "Governor of Connecticut",
+    "jurisdiction": "CT",
+    "level": "state_provincial",
+    "category": "firefighters",
+    "startDate": "2026-12-21",
+    "startTime": "sunrise",
+    "endDate": "2026-12-21",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-12-21",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "William “Wick” Haylon — Firefighter; East Lyme firefighter who died in the line of duty following a medical emergency",
+    "notes": "Governor Ned Lamont directed U.S. and state flags on all Connecticut state government buildings and properties to half-staff from sunrise to sunset on Monday, December 21, 2026, in honor of East Lyme Firefighter William “Wick” Haylon, who died in the line of duty following a medical emergency (he died Sunday, December 13, 2026). The lowering is coordinated with his funeral service, scheduled for Monday morning at Saint Agnes Church in Niantic. Announcement reported by WFSB on December 18, 2026.",
+    "sourceUrl": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-in-honor-of-east-lyme-firefighter",
+    "announcements": [
+      {
+        "authority": "Governor of Connecticut",
+        "jurisdiction": "CT",
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "sourceUrl": "https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-directs-flags-to-half-staff-monday-in-honor-of-east-lyme-firefighter"
+      }
+    ]
+  },
+  {
     "id": "watch-jos-e-serrano-former-congressman-territorial-governor-",
     "title": "José E. Serrano",
     "subtitle": "Former Congressman",
