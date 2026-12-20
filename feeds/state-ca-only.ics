@@ -6,11 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CA Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:watch-edwin-aghasian-fire-captain-san-jos-fire-department-died-december-12-2026-following-an-off-duty-medical-event-local-2026@flagregister.com
-DTSTAMP:20261220T175151Z
+DTSTAMP:20261220T202555Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Edwin Aghasian — City of San José Fire Department\, California
 DESCRIPTION:Fire Captain\; San José Fire Department\, died December 12\, 2026 following an off-duty medical event. Half-staff: 2026-12-13 to 2026-12-13 (end date assumed). Ordered by City of San José Fire Department\, California. Event: https://flagregister.com/event/edwin-aghasian-2026 Official proclamation: https://www.sanjoseca.gov/Home/Components/News/News/7716/4699?backlist
 URL:https://flagregister.com/event/edwin-aghasian-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-karson-wheeler-california-highway-patrol-officer-killed-december-20-2026-in-an-on-duty-collision-governor-2026-12-20@flagregister.com
+DTSTAMP:20261220T202555Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Karson Wheeler — Governor of California
+DESCRIPTION:California Highway Patrol Officer\; killed December 20\, 2026\, in an on-duty collision. Half-staff: 2026-12-20 to 2026-12-20. Ordered by Governor of California. Event: https://flagregister.com/event/karson-wheeler-2026 Official proclamation: https://www.gov.ca.gov/2026/12/20/governor-newsom-honors-fallen-california-highway-patrol-officer-karson-wheeler/
+URL:https://flagregister.com/event/karson-wheeler-2026
 END:VEVENT
 END:VCALENDAR

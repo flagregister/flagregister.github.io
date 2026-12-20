@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — CA · Law enforcement Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-karson-wheeler-california-highway-patrol-officer-killed-december-20-2026-in-an-on-duty-collision-governor-2026-12-20@flagregister.com
+DTSTAMP:20261220T202555Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Karson Wheeler — Governor of California
+DESCRIPTION:California Highway Patrol Officer\; killed December 20\, 2026\, in an on-duty collision. Half-staff: 2026-12-20 to 2026-12-20. Ordered by Governor of California. Event: https://flagregister.com/event/karson-wheeler-2026 Official proclamation: https://www.gov.ca.gov/2026/12/20/governor-newsom-honors-fallen-california-highway-patrol-officer-karson-wheeler/
+URL:https://flagregister.com/event/karson-wheeler-2026
+END:VEVENT
 END:VCALENDAR
