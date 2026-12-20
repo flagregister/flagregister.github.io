@@ -128,6 +128,35 @@
     ]
   },
   {
+    "id": "watch-robert-mabe-chief-training-officer-west-memphis-fire-department-mayor-2026-12-18",
+    "title": "Robert Mabe",
+    "subtitle": "Chief Training Officer; West Memphis Fire Department",
+    "authority": "Mayor of West Memphis, Arkansas",
+    "jurisdiction": "AR",
+    "level": "local",
+    "category": "firefighters",
+    "startDate": "2026-12-18",
+    "startTime": null,
+    "endDate": "2026-12-18",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-18",
+    "endAssumed": true,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Robert Mabe — Chief Training Officer; West Memphis Fire Department",
+    "notes": "Announced Friday, Dec. 18, 2026 by the city and fire department, per the opened page; Mayor McClendon ordered flags at half-staff at every city-owned flagpole. No timing or end date stated in the reports (Arkansas Radio, Dec. 19, also opened, says no further details about timing are known), so the end is treated as a one-day assumed end per policy. Funeral arrangements not announced yet per the opened page.",
+    "sourceUrl": "https://5ammemphistn.com/news/2026-12-20/west-memphis-mabe",
+    "announcements": [
+      {
+        "authority": "Mayor of West Memphis, Arkansas",
+        "jurisdiction": "AR",
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-18",
+        "sourceUrl": "https://5ammemphistn.com/news/2026-12-20/west-memphis-mabe"
+      }
+    ]
+  },
+  {
     "id": "watch-mary-kramer-ambassador-governor-2026-12-18",
     "title": "Mary Kramer",
     "subtitle": "Ambassador",
