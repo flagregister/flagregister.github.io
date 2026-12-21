@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — United States · Cultural figure Half-staff Events
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.com
-DTSTAMP:20261221T175133Z
+DTSTAMP:20261221T202548Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/alfredo-el-salsero-escalera-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-charles-booker-plainfield-civil-rights-activist-mayor-2026-12-14@flagregister.com
-DTSTAMP:20261221T175133Z
+DTSTAMP:20261221T202548Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261222
 SUMMARY:Charles Booker — Mayor of Plainfield\, New Jersey
