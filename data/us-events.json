@@ -95,7 +95,7 @@
     "id": "watch-jos-e-serrano-former-congressman-territorial-governor-",
     "title": "José E. Serrano",
     "subtitle": "Former Congressman",
-    "authority": "Governor of Puerto Rico",
+    "authority": "Governor of Puerto Rico (Jenniffer González Colón)",
     "jurisdiction": "PR",
     "level": "state_provincial",
     "category": "public_official",
@@ -108,22 +108,22 @@
     "endUnconfirmed": false,
     "endOpenEnded": false,
     "honoree": "José E. Serrano — former congressman",
-    "notes": "Encanto News report dated December 15, 2026, compiled from news.pr: Governor Jenniffer González Colón announced on Monday, December 14, 2026 two days of official mourning following the death of former congressman José E. Serrano, with flags across the island to fly at half-mast. Spanish-language reports (El Vocero/El Nuevo Día via aqui.pr, opened) confirm the decree will take effect once the family reports funeral details; memorial/funeral arrangements had not yet been announced, so the mourning days are date-pending like the Hendrix interment order.",
-    "sourceUrl": "https://www.encanto.news/news/puerto-rico-governor-declares-two-days-of-mourning-for-jos-e-serrano",
+    "notes": "End resolved this run. The original Dec 14, 2026 announcement was event-anchored: two days of mourning to be decreed once the family announced funeral arrangements. A La Fortaleza release dated Dec 17, 2026 (opened and read) decreed the two days of official mourning for Monday Dec 21 and Tuesday Dec 22, 2026, with flags at half-staff in all government agencies; the same release notes the viewing on Dec 21 and the funeral Mass on Dec 22 at St. Jerome Church, Bronx, New York. No start/end times were stated in the release. Corroborated on the official Fortaleza page (fortaleza.pr.gov/en-record), which shows flag status 'Media Asta' and repeats the Dec 21-22 decree.",
+    "sourceUrl": "https://mailchi.mp/42e2bb8f5f77/gobernadora-decreta-dos-das-de-duelo-oficiales-por-el-fallecimiento-de-jos-serrano",
     "announcements": [
-      {
-        "authority": "Governor of Puerto Rico",
-        "jurisdiction": "PR",
-        "startDate": null,
-        "endDate": null,
-        "sourceUrl": "https://www.encanto.news/news/puerto-rico-governor-declares-two-days-of-mourning-for-jos-e-serrano"
-      },
       {
         "authority": "Governor of Puerto Rico",
         "jurisdiction": "PR",
         "startDate": "2026-12-21",
         "endDate": "2026-12-22",
         "sourceUrl": "https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-decreta-dos-dias-de-duelo-por-el-fallecimiento-de-jose-serrano/"
+      },
+      {
+        "authority": "Governor of Puerto Rico (Jenniffer González Colón)",
+        "jurisdiction": "PR",
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-22",
+        "sourceUrl": "https://mailchi.mp/42e2bb8f5f77/gobernadora-decreta-dos-das-de-duelo-oficiales-por-el-fallecimiento-de-jos-serrano"
       }
     ]
   },
