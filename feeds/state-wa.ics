@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — WA Half-Staff Events (including national)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261222T175137Z
+DTSTAMP:20261222T202553Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-john-r-batiste-washington-state-patrol-chief-died-december-17-2026-following-a-battle-with-cancer-governor-2026-12-17@flagregister.com
-DTSTAMP:20261222T175137Z
+DTSTAMP:20261222T202553Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261219
 SUMMARY:John R. Batiste — Governor of Washington
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/john-r-batiste-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-memorial-day-2027-05-31@flagregister.com
-DTSTAMP:20261222T175137Z
+DTSTAMP:20261222T202553Z
 DTSTART:20270531T000000
 DTEND:20270531T120000
 SUMMARY:Memorial Day — 4 U.S.C. § 7(m) — by statute
@@ -33,7 +33,7 @@ URL:https://flagregister.com/event/memorial-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-patriot-day-2027-09-11@flagregister.com
-DTSTAMP:20261222T175137Z
+DTSTAMP:20261222T202553Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Patriot Day — 36 U.S.C. § 144 — by statute
@@ -42,7 +42,7 @@ URL:https://flagregister.com/event/patriot-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:obs-us-pearl-harbor-remembrance-day-2027-12-07@flagregister.com
-DTSTAMP:20261222T175137Z
+DTSTAMP:20261222T202553Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day — 36 U.S.C. § 129 — by statute
