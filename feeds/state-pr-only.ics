@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — PR Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.com
-DTSTAMP:20261222T015114Z
+DTSTAMP:20261222T015233Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/alfredo-el-salsero-escalera-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-jos-e-serrano-former-congressman-territorial-governor-@flagregister.com
-DTSTAMP:20261222T015114Z
+DTSTAMP:20261222T015233Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261223
 SUMMARY:José E. Serrano — Governor of Puerto Rico
