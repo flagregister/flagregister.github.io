@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-joseph-m-mendiola-former-senate-president-territorial-governor-2026-12-22",
+    "title": "Joseph M. Mendiola",
+    "subtitle": "former Senate President",
+    "authority": "Governor of the Northern Mariana Islands",
+    "jurisdiction": "MP",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": "2026-12-22",
+    "startTime": null,
+    "endDate": "2026-12-22",
+    "endTime": "sunset on the day of interment",
+    "effectiveEndDate": "2026-12-22",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": true,
+    "honoree": "Joseph M. Mendiola — former Senate President",
+    "notes": "Governor David M. Apatang on Tuesday, December 22, 2026 ordered U.S. and CNMI flags throughout the Commonwealth flown at half-staff in honor of former Senate President Joseph M. Mendiola, who has died. Flags are to remain at half-staff until sunset on the day of Mendiola's interment; the governor's proclamation did not give a date for the interment. Verified by opening the Guam Headlines CNMI page reproducing the Marianas Variety report (Dec 22, 2026 section); no gov.mp proclamation page for this order surfaced in search.",
+    "sourceUrl": "https://guamheadlines.com/category/cnmi",
+    "announcements": [
+      {
+        "authority": "Governor of the Northern Mariana Islands",
+        "jurisdiction": "MP",
+        "startDate": "2026-12-22",
+        "endDate": null,
+        "sourceUrl": "https://guamheadlines.com/category/cnmi"
+      }
+    ]
+  },
+  {
     "id": "watch-john-caleb-juba-diez-sr-former-state-representative-governor-2026-12-22",
     "title": "John Caleb “Juba” Diez, Sr.",
     "subtitle": "Former State Representative",
@@ -144,7 +173,7 @@
         "authority": "Governor of New York",
         "jurisdiction": "NY",
         "startDate": "2026-12-22",
-        "endDate": null,
+        "endDate": "2026-12-22",
         "sourceUrl": "https://www.einnews.com/pr_news/964135257/flags-half-staff-to-honor-congressman-jos-serrano"
       },
       {
