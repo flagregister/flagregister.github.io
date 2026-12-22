@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-john-caleb-juba-diez-sr-former-state-representative-governor-2026-12-22",
+    "title": "John Caleb “Juba” Diez, Sr.",
+    "subtitle": "Former State Representative",
+    "authority": "Governor of Louisiana",
+    "jurisdiction": "LA",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": "2026-12-22",
+    "startTime": "sunrise",
+    "endDate": "2026-12-22",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-12-22",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "John Caleb “Juba” Diez, Sr. — Former State Representative",
+    "notes": "Executive Order JML 26-121, signed December 21, 2026 in Baton Rouge: flags of the United States and the State of Louisiana at half-staff over the State Capitol and all state buildings from sunrise until sunset on Tuesday, December 22, 2026, in honor of former State Representative John Caleb 'Juba' Diez, Sr., who passed away December 18, 2026 at age 82; he represented District 59 for 28 years (1976–2004). Verified by opening the official executive order document on doa.la.gov.",
+    "sourceUrl": "https://www.doa.la.gov/media/y3qnnize/jml-26-121-flags-at-half-staff-former-state-rep-john-caleb-juba-diez-sr.docx",
+    "announcements": [
+      {
+        "authority": "Governor of Louisiana",
+        "jurisdiction": "LA",
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-22",
+        "sourceUrl": "https://www.doa.la.gov/media/y3qnnize/jml-26-121-flags-at-half-staff-former-state-rep-john-caleb-juba-diez-sr.docx"
+      }
+    ]
+  },
+  {
     "id": "watch-william-wick-haylon-firefighter-east-lyme-firefighter-who-died-in-the-line-of-duty-following-a-medical-emergency-governo",
     "title": "William “Wick” Haylon",
     "subtitle": "Firefighter; East Lyme firefighter who died in the line of duty following a medical emergency",
@@ -111,6 +140,13 @@
     "notes": "End resolved this run. The original Dec 14, 2026 announcement was event-anchored: two days of mourning to be decreed once the family announced funeral arrangements. A La Fortaleza release dated Dec 17, 2026 (opened and read) decreed the two days of official mourning for Monday Dec 21 and Tuesday Dec 22, 2026, with flags at half-staff in all government agencies; the same release notes the viewing on Dec 21 and the funeral Mass on Dec 22 at St. Jerome Church, Bronx, New York. No start/end times were stated in the release. Corroborated on the official Fortaleza page (fortaleza.pr.gov/en-record), which shows flag status 'Media Asta' and repeats the Dec 21-22 decree.",
     "sourceUrl": "https://mailchi.mp/42e2bb8f5f77/gobernadora-decreta-dos-das-de-duelo-oficiales-por-el-fallecimiento-de-jos-serrano",
     "announcements": [
+      {
+        "authority": "Governor of New York",
+        "jurisdiction": "NY",
+        "startDate": "2026-12-22",
+        "endDate": null,
+        "sourceUrl": "https://www.einnews.com/pr_news/964135257/flags-half-staff-to-honor-congressman-jos-serrano"
+      },
       {
         "authority": "Governor of Puerto Rico",
         "jurisdiction": "PR",
@@ -3223,21 +3259,21 @@
     "category": "law_enforcement",
     "startDate": "2026-09-28",
     "startTime": null,
-    "endDate": "2026-09-28",
-    "endTime": null,
-    "effectiveEndDate": "2026-10-04",
+    "endDate": "2026-10-13",
+    "endTime": "sunset",
+    "effectiveEndDate": "2026-10-13",
     "endAssumed": false,
-    "endUnconfirmed": true,
-    "endOpenEnded": true,
-    "honoree": "CHP Officer Brian Liles — killed September 28, 2026, in an on-duty collision",
-    "notes": "Liles, 44, a 16+ year CHP motorcycle officer, killed on SR-99 near Tipton; first CHP line-of-duty loss since 2020. The opened release gives no end date.",
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Brian Liles — CHP Officer; killed September 28, 2026, in an on-duty collision",
+    "notes": "End RESOLVED this run. Liles, 44, a 16+ year CHP motorcycle officer, killed on SR-99 near Tipton; the original Sep. 28, 2026 release gave no end date and the order was saved open-ended. A Visalia Police Department news release dated October 12, 2026 — the last day of the Sep. 28–Oct. 12 obituary window — announced memorial services for Officer Liles on Tuesday, October 13, 2026 (11:00 a.m., Visalia First Assembly, with processions from Salser & Dillard Funeral Home); that memorial date is saved as the verified end, through sunset Oct. 13, 2026. Resolution source opened and read: https://www.visalia.gov/DocumentCenter/View/4744/2026-10-12-Community-Notice-Memorial-Services-for-CHP-Officer-Brian-Liles-Traffic-Impacts-and-Road-Closures-PDF — the record keeps the original proclamation sourceUrl.",
     "sourceUrl": "https://www.gov.ca.gov/2026/09/28/governor-newsom-honors-fallen-california-highway-patrol-officer-brian-liles/",
     "announcements": [
       {
         "authority": "Governor of California",
         "jurisdiction": "CA",
         "startDate": "2026-09-28",
-        "endDate": "2026-10-04",
+        "endDate": "2026-10-13",
         "sourceUrl": "https://www.gov.ca.gov/2026/09/28/governor-newsom-honors-fallen-california-highway-patrol-officer-brian-liles/"
       }
     ]

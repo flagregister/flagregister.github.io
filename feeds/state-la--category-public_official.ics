@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — LA · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:watch-john-caleb-juba-diez-sr-former-state-representative-governor-2026-12-22@flagregister.com
+DTSTAMP:20261222T014110Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:John Caleb “Juba” Diez\, Sr. — Governor of Louisiana
+DESCRIPTION:Former State Representative. Half-staff: 2026-12-22 to 2026-12-22. Ordered by Governor of Louisiana. Event: https://flagregister.com/event/john-caleb-juba-diez-sr-2026 Official proclamation: https://www.doa.la.gov/media/y3qnnize/jml-26-121-flags-at-half-staff-former-state-rep-john-caleb-juba-diez-sr.docx
+URL:https://flagregister.com/event/john-caleb-juba-diez-sr-2026
+END:VEVENT
 END:VCALENDAR
