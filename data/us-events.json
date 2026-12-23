@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-jack-diamond-former-mayor-of-glens-falls-mayor-2026-12-23",
+    "title": "Jack Diamond",
+    "subtitle": "former Mayor of Glens Falls",
+    "authority": "Mayor of Glens Falls, New York",
+    "jurisdiction": "NY",
+    "level": "local",
+    "category": "public_official",
+    "startDate": "2026-12-23",
+    "startTime": null,
+    "endDate": "2026-12-23",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-23",
+    "endAssumed": true,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Jack Diamond — former Mayor of Glens Falls",
+    "notes": "93.5 Lake FM report published December 23, 2026: Mayor Diana Palmer ordered flags at city facilities flown at half-staff in honor of former Mayor Jack Diamond, who served nine years as mayor and also served on the Common Council, Warren County Board of Supervisors and Abraham Wing Board of Education. The report states no start date, end date or duration, so the record is saved with the publication date as its date anchor and a one-day assumed end per policy. Full name John “Jack” Diamond per Warren County Board of Supervisors statement.",
+    "sourceUrl": "https://www.lakefm.com/local/news/local-news/former-glens-falls-mayor-jack-diamond-dies/",
+    "announcements": [
+      {
+        "authority": "Mayor of Glens Falls, New York",
+        "jurisdiction": "NY",
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-23",
+        "sourceUrl": "https://www.lakefm.com/local/news/local-news/former-glens-falls-mayor-jack-diamond-dies/"
+      }
+    ]
+  },
+  {
     "id": "watch-eric-joseph-rosado-officer-franklin-lakes-police-department-governor-2026-12-23",
     "title": "Eric Joseph Rosado",
     "subtitle": "Officer; Franklin Lakes Police Department",
