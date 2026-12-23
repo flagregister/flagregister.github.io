@@ -92,6 +92,35 @@
     ]
   },
   {
+    "id": "watch-doug-harless-remembrance-day-annual-december-23-observance-established-by-london-city-council-resolution-2026-46-harless",
+    "title": "Doug Harless Remembrance Day",
+    "subtitle": "annual December 23 observance established by London City Council Resolution 2026-46; Harless was killed during a police raid in 2024",
+    "authority": "London City Council, City of London, Kentucky",
+    "jurisdiction": "KY",
+    "level": "local",
+    "category": "remembrance_day",
+    "startDate": "2026-12-23",
+    "startTime": null,
+    "endDate": "2026-12-23",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-23",
+    "endAssumed": true,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Doug Harless Remembrance Day — annual December 23 observance established by London City Council Resolution 2026-46; Harless was killed during a police raid in 2024",
+    "notes": "Verified by opening the United Herald report (published 2026-12-22), corroborated by a second opened report: the London City Council unanimously approved Resolution 2026-46 at a special called meeting on Monday, December 21, 2026, making December 23 Doug Harless Remembrance Day; city flags fly at half-staff and a moment of reflection is observed at noon each year. First observance is Wednesday, December 23, 2026. Harless, 63, was shot and killed by London police inside his home on December 23, 2024 during a search-warrant raid at the wrong address. The report names only the day (Dec. 23) with no stated end time, so endDate is null and endOpenEnded is false per the one-day assumed-end policy. This order was issued before the last check but was missing from the store, so it is saved now.",
+    "sourceUrl": "https://kentucky.unitedherald.org/en/posts/london-will-lower-its-flags-every-dec-23-for-doug-harless-killed-in-a-wrong-house-police-raid-7846763",
+    "announcements": [
+      {
+        "authority": "London City Council, City of London, Kentucky",
+        "jurisdiction": "KY",
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-23",
+        "sourceUrl": "https://kentucky.unitedherald.org/en/posts/london-will-lower-its-flags-every-dec-23-for-doug-harless-killed-in-a-wrong-house-police-raid-7846763"
+      }
+    ]
+  },
+  {
     "id": "watch-joseph-m-mendiola-former-senate-president-territorial-governor-2026-12-22",
     "title": "Joseph M. Mendiola",
     "subtitle": "former Senate President",
