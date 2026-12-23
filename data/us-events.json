@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-eric-joseph-rosado-officer-franklin-lakes-police-department-governor-2026-12-23",
+    "title": "Eric Joseph Rosado",
+    "subtitle": "Officer; Franklin Lakes Police Department",
+    "authority": "Governor of New Jersey",
+    "jurisdiction": "NJ",
+    "level": "state_provincial",
+    "category": "law_enforcement",
+    "startDate": "2026-12-23",
+    "startTime": null,
+    "endDate": "2026-12-23",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-23",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Eric Joseph Rosado — Officer; Franklin Lakes Police Department",
+    "notes": "Governor Mikie Sherrill signed Executive Order No. 35 on Tuesday, December 22, 2026 (release timestamped Dec. 22, 2026, 5:15 p.m., source: Office of New Jersey Governor; page opened this run — nj.gov press archive and NJ flag-status page had not yet posted the EO 35 release when checked). The order directs U.S. and New Jersey flags to fly at half-staff on Wednesday, December 23, 2026, in recognition and mourning of Officer Eric Joseph Rosado of the Franklin Lakes Police Department.",
+    "sourceUrl": "https://newsroomamerica.com/a/24XUT14cYjfeG07KgZsrQCS2UWP/new_jersey_governor_mikie_sherrill_signed_executive_order_no_35_directing_u_s_and_state_flags_to_fly_at_half_staff_on_december_23_in_mourning_of_franklin_lakes_police_officer_eric_joseph_rosado.html",
+    "announcements": [
+      {
+        "authority": "Governor of New Jersey",
+        "jurisdiction": "NJ",
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-23",
+        "sourceUrl": "https://newsroomamerica.com/a/24XUT14cYjfeG07KgZsrQCS2UWP/new_jersey_governor_mikie_sherrill_signed_executive_order_no_35_directing_u_s_and_state_flags_to_fly_at_half_staff_on_december_23_in_mourning_of_franklin_lakes_police_officer_eric_joseph_rosado.html"
+      }
+    ]
+  },
+  {
     "id": "watch-joseph-m-mendiola-former-senate-president-territorial-governor-2026-12-22",
     "title": "Joseph M. Mendiola",
     "subtitle": "former Senate President",
