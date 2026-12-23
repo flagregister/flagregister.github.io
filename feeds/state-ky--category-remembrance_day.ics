@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — KY · Remembrance day Half-Staff Events
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261223T121037Z
+DTSTAMP:20261223T122140Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-doug-harless-remembrance-day-annual-december-23-observance-established-by-london-city-council-resolution-2026-46-harless@flagregister.com
-DTSTAMP:20261223T121037Z
+DTSTAMP:20261223T122140Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Doug Harless Remembrance Day — London City Council\, City of London\, Kentucky
