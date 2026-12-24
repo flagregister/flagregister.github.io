@@ -5,17 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MI Half-Staff Events (state orders only)
 BEGIN:VEVENT
-UID:watch-former-state-representative-and-lansing-mayor-david-hollister-governor-2026-11-23@flagregister.com
-DTSTAMP:20261224T015134Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:David Hollister — Governor of Michigan
-DESCRIPTION:RELEASE: Gov. Whitmer Lowers Flags to Honor Former State Representative and Lansing Mayor David Hollister. Half-staff: 2026-11-23 to 2026-11-23. Ordered by Governor of Michigan. Event: https://flagregister.com/event/david-hollister-2026 Official proclamation: https://politicalemails.org/messages/2522716
-URL:https://flagregister.com/event/david-hollister-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:watch-glenn-anderson-former-state-senator-and-wayne-county-commissioner-governor-2026-12-08@flagregister.com
-DTSTAMP:20261224T015134Z
+DTSTAMP:20261224T121052Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Glenn Anderson — Governor of Michigan
