@@ -1667,7 +1667,7 @@
     "id": "ca-2026-dolores-huerta",
     "title": "Dolores Huerta",
     "subtitle": "Governor Newsom, Acting Governor Limón lower flags as Dolores Huerta is laid to rest",
-    "authority": "Governor of California",
+    "authority": "Governor of California (Gavin Newsom)",
     "jurisdiction": "CA",
     "level": "state_provincial",
     "category": "cultural_figure",
@@ -1679,8 +1679,8 @@
     "endAssumed": false,
     "endUnconfirmed": false,
     "endOpenEnded": false,
-    "honoree": "Dolores Huerta — civil rights leader (order for her laying to rest)",
-    "notes": "An earlier California order on Huerta's passing (October 28, 2026) also exists; this record is the November 16 laying-to-rest order.",
+    "honoree": "Dolores Huerta — day she was laid to rest",
+    "notes": "Release dated Nov. 15, 2026 (URL date) from Governor Gavin Newsom and Acting Governor Monique Limón ordering flags at the State Capitol and all state buildings flown at half-staff on Monday, November 16, 2026, in honor of civil rights leader Dolores Huerta as her family and the state prepare to lay her to rest; public memorial services, including a vehicle procession and public viewing, held at the State Capitol on Monday. The release names the single day with no end date or open-ended language, so saved as a one-day event per policy. Found on the Dec. 24 re-check of the still-open Oct. 28, 2026 Huerta order; this release does not explicitly state an end date for that earlier order.",
     "sourceUrl": "https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/",
     "announcements": [
       {
@@ -1691,7 +1691,7 @@
         "sourceUrl": "https://www.gov.ca.gov/2026/11/15/governor-newsom-acting-governor-limon-lower-flags-as-dolores-huerta-is-laid-to-rest/"
       },
       {
-        "authority": "Governor of California",
+        "authority": "Governor of California (Gavin Newsom)",
         "jurisdiction": "CA",
         "startDate": "2026-11-16",
         "endDate": "2026-11-16",
