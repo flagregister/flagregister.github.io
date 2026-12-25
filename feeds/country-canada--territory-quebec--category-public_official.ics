@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Canada · Quebec · Public official Half-mast Events
 BEGIN:VEVENT
 UID:intl-l-yves-fortier-former-federal-cabinet-minister-died-december-6-2026-2026-12-09@flagregister.com
-DTSTAMP:20261225T203649Z
+DTSTAMP:20261225T203700Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261215
 SUMMARY:L. Yves Fortier — Canadian Heritage
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/l-yves-fortier-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-paul-edgar-philippe-martin-jr-former-prime-minister-of-canada-passed-away-on-december-13-2026-2026-12-13@flagregister.com
-DTSTAMP:20261225T203649Z
+DTSTAMP:20261225T203700Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261221
 SUMMARY:Paul Edgar Philippe Martin\, Jr. — Canadian Heritage
