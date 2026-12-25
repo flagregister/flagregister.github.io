@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — South Korea Half-mast Events
 BEGIN:VEVENT
 UID:obs-kr-memorial-day-2027-06-06@flagregister.com
-DTSTAMP:20261225T121055Z
+DTSTAMP:20261225T122112Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Memorial Day (Hyeonchung-il) — Standing rule
