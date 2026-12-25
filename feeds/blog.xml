@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Flag Register — Stories from the Register</title>
+<link>https://flagregister.com/blog.html</link>
+<atom:link href="https://flagregister.com/feeds/blog.xml" rel="self" type="application/rss+xml"/>
+<description>Occasional stories drawn from the Flag Register records.</description>
+<lastBuildDate>Fri, 25 Dec 2026 14:10:03 +0000</lastBuildDate>
+<item>
+<title>Who can lower a flag? A president, a governor — and a primary school</title>
+<link>https://flagregister.com/blog/who-can-lower-a-flag</link>
+<guid isPermaLink="true">https://flagregister.com/blog/who-can-lower-a-flag</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+<description>Governors and presidents give most of the orders in the Register, but the authority to lower a flag also reaches a New Zealand primary school, a Greek fire service chief, the heralds of the College of Arms, and two New Jersey boroughs — stories drawn from real lowerings on the record.</description>
+</item>
+</channel>
+</rss>
