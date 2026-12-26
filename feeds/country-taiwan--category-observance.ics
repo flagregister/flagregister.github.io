@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Taiwan · Annual observance Half-mast Events
 BEGIN:VEVENT
 UID:obs-tw-peace-memorial-day-2027-02-28@flagregister.com
-DTSTAMP:20261226T203525Z
+DTSTAMP:20261226T203630Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Peace Memorial Day — Standing rule
