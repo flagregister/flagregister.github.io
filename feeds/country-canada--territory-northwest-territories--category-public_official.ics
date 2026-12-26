@@ -6,11 +6,20 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Canada · Northwest Territories · Public official Half-mast Events
 BEGIN:VEVENT
 UID:intl-paul-edgar-philippe-martin-jr-former-prime-minister-of-canada-passed-away-on-december-13-2026-2026-12-13@flagregister.com
-DTSTAMP:20261226T123559Z
+DTSTAMP:20261226T174135Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261221
 SUMMARY:Paul Edgar Philippe Martin\, Jr. — Canadian Heritage
 DESCRIPTION:former Prime Minister of Canada\; passed away on December 13\, 2026. Half-mast: 2026-12-13 to 2026-12-20. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/paul-edgar-philippe-martin-jr-2026 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
 URL:https://flagregister.com/event/paul-edgar-philippe-martin-jr-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:intl-paul-edgar-philippe-martin-jr-former-prime-minister-of-canada-state-funeral-day-2027-01-30@flagregister.com
+DTSTAMP:20261226T174135Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Paul Edgar Philippe Martin\, Jr. — Canadian Heritage
+DESCRIPTION:former Prime Minister of Canada\; state funeral day. Half-mast: 2027-01-30 to 2027-01-30. Ordered by Government of Canada — Department of Canadian Heritage. Event: https://flagregister.com/event/paul-edgar-philippe-martin-jr-2027 Official proclamation: https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+URL:https://flagregister.com/event/paul-edgar-philippe-martin-jr-2027
 END:VEVENT
 END:VCALENDAR
