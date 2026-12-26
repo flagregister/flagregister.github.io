@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Democratic Republic of the Congo Half-staff Events
+BEGIN:VEVENT
+UID:intl-victims-of-the-kinshasa-flooding-at-least-115-people-killed-in-flooding-and-landslides-in-kinshasa-december-21-24-2026-2@flagregister.com
+DTSTAMP:20261226T202541Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Victims of the Kinshasa flooding — Government of the Democratic Republic of the Congo
+DESCRIPTION:at least 115 people killed in flooding and landslides in Kinshasa\, December 21-24\, 2026. Half-staff: 2026-12-24 to open-ended (no end date announced). Ordered by Government of the Democratic Republic of the Congo. Event: https://flagregister.com/event/victims-of-the-kinshasa-flooding-2026 Official proclamation: https://weather.com/2026/12/26/news/weather/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa
+URL:https://flagregister.com/event/victims-of-the-kinshasa-flooding-2026
+END:VEVENT
+END:VCALENDAR
