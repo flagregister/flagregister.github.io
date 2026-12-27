@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Montenegro Half-staff Events
+BEGIN:VEVENT
+UID:intl-bogdan-kalu-erovi-16-year-old-fk-mornar-footballer-bar-municipal-day-of-mourning-following-his-death-in-a-traffic-accide@flagregister.com
+DTSTAMP:20261227T174136Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Bogdan Kaluđerović — President of the Municipality of Bar
+DESCRIPTION:16-year-old FK Mornar footballer\; Bar municipal day of mourning following his death in a traffic accident on December 25. Half-staff: 2026-12-27 to 2026-12-27. Ordered by President of the Municipality of Bar. Event: https://flagregister.com/event/bogdan-kalu-erovi-2026 Official proclamation: https://budva.life/bar-day-of-mourning-27-december-2026/
+URL:https://flagregister.com/event/bogdan-kalu-erovi-2026
+END:VEVENT
+END:VCALENDAR
