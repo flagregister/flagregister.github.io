@@ -291,9 +291,9 @@
     "startTime": null,
     "endDate": "2026-12-20",
     "endTime": null,
-    "effectiveEndDate": "2026-12-20",
+    "effectiveEndDate": "2026-12-26",
     "endAssumed": false,
-    "endUnconfirmed": false,
+    "endUnconfirmed": true,
     "endOpenEnded": true,
     "honoree": "Karson Wheeler — California Highway Patrol Officer; killed December 20, 2026, in an on-duty collision",
     "notes": "Governor Newsom statement issued December 20, 2026: Officer Karson Wheeler, 23, was struck by a passing vehicle on December 20 at approximately 3:41 a.m. while responding to a disabled vehicle on State Route 4 in Contra Costa County and succumbed to his injuries. The statement says flags at the State Capitol and Capitol Annex Swing Space will be flown at half-staff in his honor and states no end date or end time.",
@@ -303,7 +303,7 @@
         "authority": "Governor of California",
         "jurisdiction": "CA",
         "startDate": "2026-12-20",
-        "endDate": null,
+        "endDate": "2026-12-26",
         "sourceUrl": "https://www.gov.ca.gov/2026/12/20/governor-newsom-honors-fallen-california-highway-patrol-officer-karson-wheeler/"
       }
     ]
