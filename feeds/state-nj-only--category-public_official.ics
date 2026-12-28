@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — NJ · Public official Half-Staff Events (state orders only)
+BEGIN:VEVENT
+UID:watch-bernard-o-brien-former-mayor-local-2026-12-28@flagregister.com
+DTSTAMP:20261228T202550Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Bernard O'Brien — Township Committee of Holland Township\, New Jersey
+DESCRIPTION:former Mayor. Half-staff: 2026-12-28 to 2026-12-28. Ordered by Township Committee of Holland Township\, New Jersey. Event: https://flagregister.com/event/bernard-o-brien-2026 Official proclamation: https://www.hollandtownshipnj.gov/News/View/93/in-memoriam
+URL:https://flagregister.com/event/bernard-o-brien-2026
+END:VEVENT
 END:VCALENDAR

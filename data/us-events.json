@@ -63,6 +63,35 @@
     "announcements": []
   },
   {
+    "id": "watch-bernard-o-brien-former-mayor-local-2026-12-28",
+    "title": "Bernard O'Brien",
+    "subtitle": "former Mayor",
+    "authority": "Township Committee of Holland Township, New Jersey",
+    "jurisdiction": "NJ",
+    "level": "local",
+    "category": "public_official",
+    "startDate": "2026-12-28",
+    "startTime": null,
+    "endDate": "2026-12-28",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-28",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Bernard O'Brien — former Mayor",
+    "notes": "Township announcement posted December 21, 2026, extending condolences on the death of former Mayor Bernard O'Brien; it states: 'All Municipal Flags will be flown at half-staff until Monday, December 28, 2026.' No start date or end time is stated on the page. Page opened and read this run; the announcement predates the last-check window but was missing from the record.",
+    "sourceUrl": "https://www.hollandtownshipnj.gov/News/View/93/in-memoriam",
+    "announcements": [
+      {
+        "authority": "Township Committee of Holland Township, New Jersey",
+        "jurisdiction": "NJ",
+        "startDate": null,
+        "endDate": "2026-12-28",
+        "sourceUrl": "https://www.hollandtownshipnj.gov/News/View/93/in-memoriam"
+      }
+    ]
+  },
+  {
     "id": "watch-jack-diamond-former-mayor-of-glens-falls-mayor-2026-12-23",
     "title": "Jack Diamond",
     "subtitle": "former Mayor of Glens Falls",
