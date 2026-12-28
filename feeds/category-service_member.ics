@@ -5,26 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Service member Half-Staff Events
 BEGIN:VEVENT
-UID:intl-delio-g-mez-ochoa-dominican-national-hero-and-commander-of-the-14-june-1959-constanza-maim-n-and-estero-hondo-expedition@flagregister.com
-DTSTAMP:20261228T015214Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261128
-SUMMARY:Delio Gómez Ochoa — President of the Dominican Republic
-DESCRIPTION:Presidente Luis Abinader dispone tres días de duelo por fallecimiento del héroe nacional Delio Gómez Ochoa. Half-staff: 2026-11-25 to 2026-11-27. Ordered by President of the Dominican Republic. Event: https://flagregister.com/event/delio-g-mez-ochoa-2026 Official proclamation: https://presidencia.gob.do/noticias/presidente-luis-abinader-dispone-tres-dias-de-duelo-por-fallecimiento-del-heroe-nacional
-URL:https://flagregister.com/event/delio-g-mez-ochoa-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:watch-sgt-sarah-beckstrom-and-staff-sgt-andrew-wolfe-wv-national-guard-governor-2026-11-26@flagregister.com
-DTSTAMP:20261228T015214Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261128
-SUMMARY:Sarah Beckstrom and Andrew Wolfe — Governor of West Virginia
-DESCRIPTION:Governor Morrisey Orders Flags to Half-Staff in Honor of Sarah Beckstrom and Andrew Wolfe. Half-staff: 2026-11-26 to 2026-11-27. Ordered by Governor of West Virginia. Event: https://flagregister.com/event/sarah-beckstrom-and-andrew-wolfe-2026 Official proclamation: https://governor.wv.gov/article/governor-morrisey-orders-flags-half-staff-honor-sarah-beckstrom-and-andrew-wolfe
-URL:https://flagregister.com/event/sarah-beckstrom-and-andrew-wolfe-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:wi-2026-kenneth-gift@flagregister.com
-DTSTAMP:20261228T015214Z
+DTSTAMP:20261228T121044Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Kenneth Mace Gift — Governor of Wisconsin
@@ -33,7 +15,7 @@ URL:https://flagregister.com/event/kenneth-mace-gift-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-william-a-gervais-jr-pfc-u-s-army-wwii-ranger-mia-december-7-1944-laid-to-rest-december-7-2026-in-bourne-governor-2026-1@flagregister.com
-DTSTAMP:20261228T015214Z
+DTSTAMP:20261228T121044Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:William A. Gervais Jr. — Governor of Massachusetts
@@ -42,7 +24,7 @@ URL:https://flagregister.com/event/william-a-gervais-jr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-thomas-begay-navajo-code-talker-governor-2026-12-16@flagregister.com
-DTSTAMP:20261228T015214Z
+DTSTAMP:20261228T121044Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261220
 SUMMARY:Thomas H. Begay — Governor of New Mexico
