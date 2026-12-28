@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flag Register//Half-Staff Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flag Register — Federated States of Micronesia · Public official Half-staff Events
+BEGIN:VEVENT
+UID:intl-andrew-robert-yatilman-senator-official-period-of-mourning-in-yap-state-2026-12-23@flagregister.com
+DTSTAMP:20261228T174145Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Andrew Robert Yatilman — Governor of Yap State
+DESCRIPTION:Senator\; official period of mourning in Yap State. Half-staff: 2026-12-23 to open-ended (no end date announced). Ordered by Governor of Yap State. Event: https://flagregister.com/event/andrew-robert-yatilman-2026 Official proclamation: https://yapstate.gov.fm/post/governor-itimai-proclaims-official-mourning-for-late-senator-andrew-r-yatilman-directs-yap-state-f
+URL:https://flagregister.com/event/andrew-robert-yatilman-2026
+END:VEVENT
+END:VCALENDAR
