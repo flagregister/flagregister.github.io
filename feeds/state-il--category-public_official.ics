@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — IL · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:watch-james-beifuss-former-alderman-mayor-2026-12-23@flagregister.com
+DTSTAMP:20261228T210100Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261229
+SUMMARY:James Beifuss — Mayor of West Chicago\, Illinois
+DESCRIPTION:former Alderman. Half-staff: 2026-12-23 to 2026-12-28. Ordered by Mayor of West Chicago\, Illinois. Event: https://flagregister.com/event/james-beifuss-2026 Official proclamation: https://westchicago.org/news/city-flag-at-half-staff-in-remembrance-of-former-alderman-james-beifuss/
+URL:https://flagregister.com/event/james-beifuss-2026
+END:VEVENT
 END:VCALENDAR
