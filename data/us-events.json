@@ -92,6 +92,35 @@
     ]
   },
   {
+    "id": "watch-jared-hendrix-state-representative-governor-",
+    "title": "Jared Hendrix",
+    "subtitle": "State Representative",
+    "authority": "Governor of North Dakota",
+    "jurisdiction": "ND",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": "2027-01-02",
+    "startTime": "dawn",
+    "endDate": "2027-01-02",
+    "endTime": "dusk",
+    "effectiveEndDate": "2027-01-02",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Jared Hendrix — State Representative",
+    "notes": "Resolution of the date-pending Dec. 13, 2026 order (end was 'dusk on the day of interment'): Governor Armstrong's updated flag advisory published Wednesday, December 30, 2026 at 10:05am, opened and read this run, directs all U.S. and North Dakota flags to be flown at half-staff from dawn to dusk Saturday, Jan. 2, 2027, in honor and remembrance of state Rep. Jared Hendrix of Fargo, who died Dec. 13 at age 43. A memorial service is scheduled for 1 p.m. CT Saturday, Jan. 2 at Hope Lutheran Church's South Campus, Fargo. Saved with the original issuedDate 2026-12-13 per the date-pending rule so it updates the pending record in place.",
+    "sourceUrl": "https://www.governor.nd.gov/news/armstrong-directs-flags-flown-half-staff-saturday-honor-and-remembrance-state-rep-jared",
+    "announcements": [
+      {
+        "authority": "Governor of North Dakota",
+        "jurisdiction": "ND",
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "sourceUrl": "https://www.governor.nd.gov/news/armstrong-directs-flags-flown-half-staff-saturday-honor-and-remembrance-state-rep-jared"
+      }
+    ]
+  },
+  {
     "id": "watch-daniel-h-raley-former-commissioner-local-2026-12-29",
     "title": "Daniel H. Raley",
     "subtitle": "former Commissioner",
@@ -732,35 +761,6 @@
         "startDate": "2026-12-14",
         "endDate": "2026-12-21",
         "sourceUrl": "https://www.mycentraljersey.com/story/news/local/union-county/2026/12/15/charles-booker-plainfield-civil-rights-activist-dies/93237848007/"
-      }
-    ]
-  },
-  {
-    "id": "watch-jared-hendrix-state-representative-governor-",
-    "title": "Jared Hendrix",
-    "subtitle": "State Representative",
-    "authority": "Governor of North Dakota",
-    "jurisdiction": "ND",
-    "level": "state_provincial",
-    "category": "public_official",
-    "startDate": null,
-    "startTime": "dawn",
-    "endDate": null,
-    "endTime": "dusk on the day of interment",
-    "effectiveEndDate": "2026-12-13",
-    "endAssumed": false,
-    "endUnconfirmed": false,
-    "endOpenEnded": true,
-    "honoree": "Jared Hendrix — State Representative",
-    "notes": "Gov. Kelly Armstrong directed all U.S. and North Dakota flags to be flown at half-staff from dawn to dusk on the day of interment for Rep. Jared Hendrix of Fargo, who represented District 10 in the North Dakota House since 2025. The interment date has not yet been announced; the governor's office will issue an updated flag advisory when funeral arrangements are announced.",
-    "sourceUrl": "https://www.governor.nd.gov/news/armstrong-issues-statement-passing-rep-jared-hendrix-flags-fly-half-staff-day-interment",
-    "announcements": [
-      {
-        "authority": "Governor of North Dakota",
-        "jurisdiction": "ND",
-        "startDate": null,
-        "endDate": null,
-        "sourceUrl": "https://www.governor.nd.gov/news/armstrong-issues-statement-passing-rep-jared-hendrix-flags-fly-half-staff-day-interment"
       }
     ]
   },
