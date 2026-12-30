@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — IL Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261230T175123Z
+DTSTAMP:20261230T180627Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/pearl-harbor-remembrance-day-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-james-beifuss-former-alderman-mayor-2026-12-23@flagregister.com
-DTSTAMP:20261230T175123Z
+DTSTAMP:20261230T180627Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261229
 SUMMARY:James Beifuss — Mayor of West Chicago\, Illinois
