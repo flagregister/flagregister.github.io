@@ -63,6 +63,64 @@
     "announcements": []
   },
   {
+    "id": "watch-nathaniel-j-birdsong-jr-city-commissioner-winter-haven-governor-2027-01-09",
+    "title": "Nathaniel J. Birdsong, Jr.",
+    "subtitle": "City Commissioner; Winter Haven",
+    "authority": "Governor of Florida",
+    "jurisdiction": "FL",
+    "level": "state_provincial",
+    "category": "public_official",
+    "startDate": "2027-01-09",
+    "startTime": "sunrise",
+    "endDate": "2027-01-09",
+    "endTime": "sunset",
+    "effectiveEndDate": "2027-01-09",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Nathaniel J. Birdsong, Jr. — City Commissioner; Winter Haven",
+    "notes": "Memorandum dated Tuesday, December 29, 2026, from Governor Ron DeSantis, opened and read this run on flgov.com: flags of the United States and the State of Florida to be flown at half-staff from sunrise to sunset on Saturday, January 9, 2027, to honor the memory of Winter Haven City Commissioner Nathaniel J. Birdsong, Jr.",
+    "sourceUrl": "https://www.flgov.com/eog/news/press/2026/memorandum-flags-half-staff-honor-city-commissioner-nathaniel-j-birdsong-jr",
+    "announcements": [
+      {
+        "authority": "Governor of Florida",
+        "jurisdiction": "FL",
+        "startDate": "2027-01-09",
+        "endDate": "2027-01-09",
+        "sourceUrl": "https://www.flgov.com/eog/news/press/2026/memorandum-flags-half-staff-honor-city-commissioner-nathaniel-j-birdsong-jr"
+      }
+    ]
+  },
+  {
+    "id": "watch-daniel-h-raley-former-commissioner-local-2026-12-29",
+    "title": "Daniel H. Raley",
+    "subtitle": "former Commissioner",
+    "authority": "Commissioner President of St. Mary's County, Maryland",
+    "jurisdiction": "MD",
+    "level": "local",
+    "category": "public_official",
+    "startDate": "2026-12-29",
+    "startTime": null,
+    "endDate": "2027-01-09",
+    "endTime": "sunset",
+    "effectiveEndDate": "2027-01-09",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Daniel H. Raley — former Commissioner",
+    "notes": "St. Mary's County Government press release dated December 29, 2026, reproduced in full on the page opened and read this run: Commissioner President Roy H. Alvey ordered the Maryland and St. Mary's County flags flown at half-staff in St. Mary's County effective immediately (December 29, 2026), remaining at half-staff until sunset on the day of former Commissioner Raley's interment, January 9, 2027. Raley served as District 4 Commissioner from 1998 to 2010.",
+    "sourceUrl": "https://somdfeed.com/maryland-and-st-marys-county-flags-lowered-to-half-staff-for-daniel-h-raley/",
+    "announcements": [
+      {
+        "authority": "Commissioner President of St. Mary's County, Maryland",
+        "jurisdiction": "MD",
+        "startDate": "2026-12-29",
+        "endDate": "2027-01-09",
+        "sourceUrl": "https://somdfeed.com/maryland-and-st-marys-county-flags-lowered-to-half-staff-for-daniel-h-raley/"
+      }
+    ]
+  },
+  {
     "id": "watch-bernard-o-brien-former-mayor-local-2026-12-28",
     "title": "Bernard O'Brien",
     "subtitle": "former Mayor",

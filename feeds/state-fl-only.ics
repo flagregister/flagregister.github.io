@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — FL Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:fl-2026-nas-pensacola@flagregister.com
-DTSTAMP:20261230T015109Z
+DTSTAMP:20261230T121052Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Naval Air Station Pensacola Remembrance Day — Governor of Florida
@@ -15,11 +15,20 @@ URL:https://flagregister.com/event/naval-air-station-pensacola-remembrance-day-2
 END:VEVENT
 BEGIN:VEVENT
 UID:us-2026-pearl-harbor@flagregister.com
-DTSTAMP:20261230T015109Z
+DTSTAMP:20261230T121052Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day — President
 DESCRIPTION:National Pearl Harbor Remembrance Day\, 2026. Half-staff: 2026-12-07 to 2026-12-07. Ordered by President of the United States. Event: https://flagregister.com/event/pearl-harbor-remembrance-day-2026 Official proclamation: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
 URL:https://flagregister.com/event/pearl-harbor-remembrance-day-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-nathaniel-j-birdsong-jr-city-commissioner-winter-haven-governor-2027-01-09@flagregister.com
+DTSTAMP:20261230T121052Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Nathaniel J. Birdsong\, Jr. — Governor of Florida
+DESCRIPTION:City Commissioner\; Winter Haven. Half-staff: 2027-01-09 to 2027-01-09. Ordered by Governor of Florida. Event: https://flagregister.com/event/nathaniel-j-birdsong-jr-2027 Official proclamation: https://www.flgov.com/eog/news/press/2026/memorandum-flags-half-staff-honor-city-commissioner-nathaniel-j-birdsong-jr
+URL:https://flagregister.com/event/nathaniel-j-birdsong-jr-2027
 END:VEVENT
 END:VCALENDAR

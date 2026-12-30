@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MD · Public official Half-Staff Events
+BEGIN:VEVENT
+UID:watch-daniel-h-raley-former-commissioner-local-2026-12-29@flagregister.com
+DTSTAMP:20261230T121052Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270110
+SUMMARY:Daniel H. Raley — Commissioner President of St. Mary's County\, Maryland
+DESCRIPTION:former Commissioner. Half-staff: 2026-12-29 to 2027-01-09. Ordered by Commissioner President of St. Mary's County\, Maryland. Event: https://flagregister.com/event/daniel-h-raley-2026 Official proclamation: https://somdfeed.com/maryland-and-st-marys-county-flags-lowered-to-half-staff-for-daniel-h-raley/
+URL:https://flagregister.com/event/daniel-h-raley-2026
+END:VEVENT
 END:VCALENDAR
