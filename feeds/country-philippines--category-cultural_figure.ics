@@ -4,4 +4,13 @@ PRODID:-//Flag Register//Half-Staff Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Philippines · Cultural figure Half-mast Events
+BEGIN:VEVENT
+UID:intl-alfredo-s-buenaventura-national-artist-for-music-day-of-national-mourning-died-december-23-2026-2026-12-29@flagregister.com
+DTSTAMP:20261230T014106Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Alfredo S. Buenaventura — President of the Philippines
+DESCRIPTION:National Artist for Music\; Day of National Mourning\, died December 23\, 2026. Half-mast: 2026-12-29 to 2026-12-29. Ordered by President of the Philippines. Event: https://flagregister.com/event/alfredo-s-buenaventura-2026 Official proclamation: https://pco.gov.ph/news_releases/president-marcos-declares-dec-29-a-day-of-national-mourning-honoring-national-artist-for-music-alfredo-s-buenaventura/
+URL:https://flagregister.com/event/alfredo-s-buenaventura-2026
+END:VEVENT
 END:VCALENDAR
