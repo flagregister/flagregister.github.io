@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — Cultural figure Half-Staff Events
 BEGIN:VEVENT
 UID:pr-2026-alfredo-escalera@flagregister.com
-DTSTAMP:20261231T122131Z
+DTSTAMP:20261231T122159Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Alfredo “El Salsero” Escalera — Governor of Puerto Rico
@@ -15,7 +15,7 @@ URL:https://flagregister.com/event/alfredo-el-salsero-escalera-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-charles-booker-plainfield-civil-rights-activist-mayor-2026-12-14@flagregister.com
-DTSTAMP:20261231T122131Z
+DTSTAMP:20261231T122159Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261222
 SUMMARY:Charles Booker — Mayor of Plainfield\, New Jersey
@@ -24,7 +24,7 @@ URL:https://flagregister.com/event/charles-booker-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-alfredo-s-buenaventura-national-artist-for-music-day-of-national-mourning-died-december-23-2026-2026-12-29@flagregister.com
-DTSTAMP:20261231T122131Z
+DTSTAMP:20261231T122159Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Alfredo S. Buenaventura — President of the Philippines
