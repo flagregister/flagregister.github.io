@@ -121,6 +121,42 @@
     ]
   },
   {
+    "id": "watch-carl-francis-lieutenant-former-joplin-police-department-lieutenant-webb-city-police-chief-and-city-administrator-local-2",
+    "title": "Carl Francis",
+    "subtitle": "Lieutenant; former Joplin Police Department lieutenant, Webb City Police Chief and City Administrator",
+    "authority": "City of Webb City, Missouri",
+    "jurisdiction": "MO",
+    "level": "local",
+    "category": "law_enforcement",
+    "startDate": "2026-12-30",
+    "startTime": "08:00",
+    "endDate": "2026-12-30",
+    "endTime": "17:00",
+    "effectiveEndDate": "2026-12-30",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "Carl Francis — Lieutenant; former Joplin Police Department lieutenant, Webb City Police Chief and City Administrator",
+    "notes": "Webb City Sentinel obituary page for Carl Russell Francis, published 2026-12-23 and updated 2026-12-26, opened and read this run. It states: 'Flags on city property will be flown at half-staff from 8 a.m. – 5 p.m. on Wednesday, Dec. 30.' Francis retired as a lieutenant from the Joplin Police Department after 20 years, then served as Webb City Police Chief and, for 16 years, Webb City Administrator. Funeral services were held at 10 a.m. Wednesday, Dec. 30, 2026, at the Ronald R. Barton Performing Arts Center, with interment following at Webb City Cemetery. City offices closed 9 a.m.–1 p.m. that day for employees attending the funeral.",
+    "sourceUrl": "https://webbcity.net/carl-francis/",
+    "announcements": [
+      {
+        "authority": "Mayor of Joplin, Missouri",
+        "jurisdiction": "MO",
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "sourceUrl": "https://www.joplinmo.gov/government/news/city-honors-former-jpd-lt-carl-francis"
+      },
+      {
+        "authority": "City of Webb City, Missouri",
+        "jurisdiction": "MO",
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "sourceUrl": "https://webbcity.net/carl-francis/"
+      }
+    ]
+  },
+  {
     "id": "watch-daniel-h-raley-former-commissioner-local-2026-12-29",
     "title": "Daniel H. Raley",
     "subtitle": "former Commissioner",

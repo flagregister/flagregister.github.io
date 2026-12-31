@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Flag Register — MO Half-Staff Events (state orders only)
 BEGIN:VEVENT
 UID:mo-2026-joshua-kerr@flagregister.com
-DTSTAMP:20261231T023259Z
+DTSTAMP:20261231T121050Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Joshua Phillip Kerr — Governor of Missouri
@@ -15,11 +15,20 @@ URL:https://flagregister.com/event/joshua-phillip-kerr-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:watch-joshua-kerr-corporal-raytown-police-department-killed-in-the-line-of-duty-november-24-2026-local-2026-12-15@flagregister.com
-DTSTAMP:20261231T023259Z
+DTSTAMP:20261231T121050Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Joshua Kerr — Jackson County Executive\, Missouri
 DESCRIPTION:Corporal\, Raytown Police Department\; killed in the line of duty November 24\, 2026. Half-staff: 2026-12-15 to 2026-12-15. Ordered by Jackson County Executive\, Missouri. Event: https://flagregister.com/event/joshua-kerr-2026 Official proclamation: https://www.wvlt.tv/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/
 URL:https://flagregister.com/event/joshua-kerr-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:watch-carl-francis-lieutenant-former-joplin-police-department-lieutenant-webb-city-police-chief-and-city-administrator-local-2@flagregister.com
+DTSTAMP:20261231T121050Z
+DTSTART:20261230T080000
+DTEND:20261230T170000
+SUMMARY:Carl Francis — City of Webb City\, Missouri
+DESCRIPTION:Lieutenant\; former Joplin Police Department lieutenant\, Webb City Police Chief and City Administrator. Half-staff: 2026-12-30 to 2026-12-30. Ordered by City of Webb City\, Missouri. Event: https://flagregister.com/event/carl-francis-2026 Official proclamation: https://webbcity.net/carl-francis/
+URL:https://flagregister.com/event/carl-francis-2026
 END:VEVENT
 END:VCALENDAR
