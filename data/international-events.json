@@ -1,5 +1,28 @@
 [
   {
+    "id": "obs-de-victims-of-national-socialism-2028-01-27",
+    "title": "Day of Remembrance for the Victims of National Socialism",
+    "subtitle": "Annual observance — January 27",
+    "authority": "Standing rule — Beflaggungserlass der Bundesregierung, §II(2)",
+    "country": "Germany",
+    "territory": null,
+    "territories": [],
+    "level": "national",
+    "category": "observance",
+    "startDate": "2028-01-27",
+    "startTime": null,
+    "endDate": "2028-01-27",
+    "endTime": null,
+    "effectiveEndDate": "2028-01-27",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": false,
+    "honoree": "",
+    "notes": "Recurring annual observance, entered from the standing rule (Standing rule — Beflaggungserlass der Bundesregierung, §II(2)) rather than from a single year's announcement. When an announced order for this observance is on record covering this date, that record is the one the register shows instead.",
+    "sourceUrl": "https://www.landtag-bw.de/resource/blob/214772/f51619d7a692f8d9b582f0b29453209c/Beflaggungserlass.pdf",
+    "announcements": []
+  },
+  {
     "id": "obs-ca-violence-against-women-remembrance-day-2027-12-06",
     "title": "National Day of Remembrance and Action on Violence Against Women",
     "subtitle": "Annual observance — December 6",
