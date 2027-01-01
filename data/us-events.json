@@ -121,6 +121,42 @@
     ]
   },
   {
+    "id": "watch-jose-helo-tulare-county-fire-department-fire-captain-succumbed-december-30-2026-to-injuries-while-responding-to-a-reside",
+    "title": "Jose Helo",
+    "subtitle": "Tulare County Fire Department Fire Captain; succumbed December 30, 2026, to injuries while responding to a residential structure fire",
+    "authority": "Governor of California",
+    "jurisdiction": "CA",
+    "level": "state_provincial",
+    "category": "firefighters",
+    "startDate": "2026-12-31",
+    "startTime": null,
+    "endDate": "2026-12-31",
+    "endTime": null,
+    "effectiveEndDate": "2026-12-31",
+    "endAssumed": false,
+    "endUnconfirmed": false,
+    "endOpenEnded": true,
+    "honoree": "Jose Helo — Tulare County Fire Department Fire Captain; succumbed December 30, 2026, to injuries while responding to a residential structure fire",
+    "notes": "Governor Newsom statement dated December 31, 2026 (page URL gov.ca.gov/2026/12/31), opened and read this run: Fire Captain Jose Helo, 49, a 20-year veteran of the Tulare County Fire Department, succumbed December 30, 2026 to injuries while responding to a residential structure fire; survived by his wife and four children. Statement says flags at the State Capitol and Capitol Annex Swing Space will be flown at half-staff in his honor and states no end date or end time.",
+    "sourceUrl": "https://www.gov.ca.gov/2026/12/31/governor-newsom-honors-fallen-tulare-county-fire-department-captain-jose-helo/",
+    "announcements": [
+      {
+        "authority": "Governor of California",
+        "jurisdiction": "CA",
+        "startDate": "2026-12-31",
+        "endDate": null,
+        "sourceUrl": "https://www.gov.ca.gov/2026/12/31/governor-newsom-honors-fallen-tulare-county-fire-department-captain-jose-helo/"
+      },
+      {
+        "authority": "Tulare County Board of Supervisors, California",
+        "jurisdiction": "CA",
+        "startDate": "2026-12-31",
+        "endDate": null,
+        "sourceUrl": "https://www.visaliatimesdelta.com/story/news/local/2026/12/31/tulare-county-honors-fallen-fire-captain-jose-helo-flags-half-staff/93439088007/"
+      }
+    ]
+  },
+  {
     "id": "watch-carl-francis-lieutenant-former-joplin-police-department-lieutenant-webb-city-police-chief-and-city-administrator-local-2",
     "title": "Carl Francis",
     "subtitle": "Lieutenant; former Joplin Police Department lieutenant, Webb City Police Chief and City Administrator",
